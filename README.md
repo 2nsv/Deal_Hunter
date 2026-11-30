@@ -3,620 +3,109 @@
 Data-Driven Product Intelligence & Deal Verification Platform
 
 <p align="center">
-  <strong>Collect. Match. Track. Verify. Predict. Alert.</strong>
-</p><p align="center">
-  A modern data engineering platform that transforms fragmented e-commerce data into reliable purchasing intelligence.
+  <b>Don't Just Find the Lowest Price. Find the Real Deal.</b>
 </p>---
-
-📌 Table of Contents
-
-- "Overview" (#-overview)
-- "The Problem" (#-the-problem)
-- "Our Solution" (#-our-solution)
-- "How It Works" (#-how-it-works)
-- "System Architecture" (#-system-architecture)
-- "Technology Stack" (#-technology-stack)
-- "Core Features" (#-core-features)
-- "Data Engineering Pipeline" (#-data-engineering-pipeline)
-- "Database & Data Warehouse" (#-database--data-warehouse)
-- "Implementation Timeline" (#-implementation-timeline)
-- "Expected Deliverables" (#-expected-deliverables)
-- "Project Structure" (#-project-structure)
-- "Team Members" (#-team-members)
-- "Future Improvements" (#-future-improvements)
-
----
 
 🚀 Overview
 
-Deal Hunter is a data-driven Product Intelligence and Deal Verification Platform designed to help online shoppers determine whether a product offer is genuinely worth buying.
+Deal Hunter is a data-driven platform that helps online shoppers identify genuine deals by analyzing product prices, historical trends, sellers, and customer reviews across multiple marketplaces.
 
-Online marketplaces contain thousands of products, sellers, discounts, and customer reviews. However, finding the lowest price does not necessarily mean finding the best deal.
+Instead of simply comparing prices, Deal Hunter uses Data Engineering, Analytics, and Machine Learning to determine whether an offer is actually worth buying.
 
-The same product can appear across multiple marketplaces with different names, descriptions, prices, and sellers. Moreover, advertised discounts may be misleading when there is no historical price information available.
+🎯 Core Workflow
 
-Deal Hunter addresses these challenges by collecting, processing, matching, and analyzing e-commerce data from multiple sources.
-
-The platform combines modern Data Engineering, Analytics, and Machine Learning techniques to transform raw marketplace data into meaningful and explainable purchasing insights.
-
-🎯 Main Objective
-
-To build an automated data pipeline that enables users to:
-
-- Compare the same product across different marketplaces.
-- Track historical product prices.
-- Verify whether advertised discounts are genuine.
-- Evaluate seller reliability and customer review signals.
-- Identify unusual pricing behavior.
-- Predict potential short-term price movements.
-- Receive alerts when meaningful deals are detected.
-
----
-
-⚠️ The Problem
-
-Traditional price comparison platforms mainly answer:
-
-«Where can I buy this product at the lowest price?»
-
-But this does not necessarily answer whether the offer is actually good.
-
-Consider the following example:
-
-Advertised Price| Original Price| Discount
-15,000 EGP| 20,000 EGP| 25% OFF
-
-At first glance, this looks like a great offer.
-
-However, what if the product was already selling for 15,000 EGP before the discount was announced?
-
-Without historical price information, customers cannot reliably determine whether the discount represents a genuine opportunity.
-
-Other challenges include:
-
-- Fragmented product information across marketplaces.
-- Inconsistent product names and descriptions.
-- Lack of historical price transparency.
-- Difficulty evaluating seller reliability.
-- Large volumes of customer reviews.
-- Rapid price changes that make manual monitoring difficult.
-
-The real challenge is not finding more data. It is transforming fragmented data into trustworthy intelligence.
-
----
-
-💡 Our Solution
-
-Deal Hunter introduces a unified platform that connects multiple e-commerce data sources and analyzes them through an automated data engineering pipeline.
-
-Instead of simply comparing prices, the platform evaluates an offer using multiple signals:
-
-Intelligence Layer| Purpose
-Product Intelligence| Identify and match the same product across marketplaces.
-Price Intelligence| Track historical prices and market trends.
-Deal Verification| Detect genuine and potentially misleading discounts.
-Seller Intelligence| Analyze seller ratings, behavior, and reliability signals.
-Review Intelligence| Extract sentiment, recurring complaints, and suspicious patterns.
-Predictive Analytics| Estimate potential short-term price movements.
-Deal Scoring| Generate explainable product and deal scores.
-
-The result is a platform that helps users make purchasing decisions based on evidence rather than advertised discounts alone.
-
----
-
-🔄 How It Works
-
-The core concept behind Deal Hunter is:
-
-COLLECT → MATCH → TRACK → VERIFY → PREDICT → ALERT
-
-Workflow
-
-1. Collect: Gather product listings, prices, seller information, and reviews from multiple marketplaces.
-2. Match: Identify listings that represent the same physical product.
-3. Track: Store historical price snapshots and monitor price changes.
-4. Verify: Compare current offers against historical and market pricing behavior.
-5. Predict: Apply analytical and machine learning models to identify trends and potential price movements.
-6. Alert: Notify users when significant price drops or meaningful deals are detected.
-
----
+flowchart LR
+    A["Collect"] --> B["Match"]
+    B --> C["Track"]
+    C --> D["Verify"]
+    D --> E["Predict"]
+    E --> F["Alert"]
 
 🏗️ System Architecture
 
-Deal Hunter follows a layered data architecture, separating ingestion, processing, storage, analytics, and application services.
-
-High-Level Architecture
-
 flowchart TD
     A["E-Commerce Marketplaces"] --> B["Data Ingestion"]
-    B --> C["Python Connectors"]
-    B --> D["APIs & Web Scraping"]
+    B --> C["Raw Data Lake"]
+    C --> D["Data Cleaning & Validation"]
+    D --> E["Product Matching"]
+    E --> F["Data Warehouse"]
+    F --> G["Analytics & Machine Learning"]
+    G --> H["Deal Intelligence"]
+    H --> I["Web Application"]
+    H --> J["Power BI Dashboard"]
+    H --> K["Price Alerts"]
 
-    C --> E["Kafka - Streaming"]
-    D --> E
-    C --> F["Airflow - Orchestration"]
-    D --> F
+✨ Key Features
 
-    E --> G["Raw Data Lake"]
-    F --> G
-
-    G --> H["Data Quality & Validation"]
-    H --> I["Spark / PySpark Processing"]
-    I --> J["Product Matching & Transformation"]
-
-    J --> K["Data Warehouse"]
-    K --> L["Analytics & Machine Learning"]
-
-    L --> M["Deal Verification"]
-    L --> N["Price Prediction"]
-    L --> O["Seller & Review Analysis"]
-
-    M --> P["FastAPI / Flask"]
-    N --> P
-    O --> P
-
-    P --> Q["Web Application"]
-    P --> R["Power BI Dashboard"]
-    P --> S["User Alerts"]
-
-Architecture Layers
-
-Layer| Responsibility
-Data Sources| Collect marketplace products, prices, sellers, and reviews.
-Ingestion| Extract data using APIs, scraping, and streaming.
-Orchestration| Schedule and monitor recurring pipeline executions.
-Data Lake| Preserve raw and semi-structured source data.
-Processing| Clean, validate, standardize, and transform records.
-Data Warehouse| Store structured historical and analytical data.
-Analytics & ML| Perform product matching, deal scoring, and predictions.
-Application| Expose insights through APIs, dashboards, and alerts.
-
----
+Feature| Description
+🔍 Product Matching| Identify identical products across marketplaces.
+📈 Price Tracking| Monitor historical prices and trends.
+🛡️ Deal Verification| Detect genuine and misleading discounts.
+⭐ Seller Intelligence| Analyze seller reliability signals.
+💬 Review Analysis| Extract insights from customer reviews.
+🧠 Deal Scoring| Generate explainable deal scores.
+🔮 Price Prediction| Estimate potential price movements.
+🔔 Smart Alerts| Notify users about meaningful deals.
 
 🛠️ Technology Stack
 
-The project uses modern technologies selected for specific responsibilities across the data engineering lifecycle.
+Category| Technologies
+Programming| Python
+Ingestion| APIs, Web Scraping, Apache Kafka
+Orchestration| Apache Airflow
+Processing| PySpark, Pandas, NumPy
+Storage| Data Lake, PostgreSQL / SQL Server
+Data Warehouse| Dimensional Modeling
+Machine Learning| Scikit-learn, NLP
+Backend| FastAPI / Flask
+Visualization| Power BI
+Cloud| Microsoft Azure
+Deployment| Docker
 
-1. Data Collection & Ingestion
+🗓️ Project Timeline
 
-Technology| Role
-Python| Main programming language for ingestion and transformation.
-Marketplace APIs| Retrieve product and marketplace information.
-Web Scraping| Collect listings and information from supported websites.
-Apache Airflow| Schedule, orchestrate, and monitor pipelines.
-Apache Kafka| Capture frequent price and availability updates.
-
-2. Data Processing & Quality
-
-Technology| Role
-Apache Spark / PySpark| Distributed processing of large datasets.
-Pandas| Data cleaning, transformation, and analysis.
-NumPy| Numerical operations and analytical computations.
-Data Validation| Detect missing, inconsistent, and unreliable records.
-
-3. Data Storage
-
-Technology| Role
-Data Lake| Store raw and semi-structured marketplace data.
-PostgreSQL / SQL Server| Store operational data and application information.
-Data Warehouse| Maintain structured historical and analytical datasets.
-Dimensional Modeling| Organize facts and dimensions for analytical queries.
-
-4. Analytics & Machine Learning
-
-Technology| Role
-Scikit-learn| Develop matching, scoring, and prediction models.
-Entity Resolution| Match identical products across different marketplaces.
-NLP| Extract useful signals from customer reviews.
-Anomaly Detection| Identify unusual and potentially misleading price behavior.
-Price Trend Analysis| Evaluate historical and market price movements.
-
-5. Application & Visualization
-
-Technology| Role
-FastAPI / Flask| Expose backend services and application endpoints.
-Web Application| Provide product search, comparison, and watchlists.
-Power BI| Present market and category-level insights.
-Figma| Design the user interface.
-Docker| Containerize services and standardize environments.
-
-6. Cloud Infrastructure
-
-Microsoft Azure will be considered for cloud-based deployment and data management.
-
-Azure Service| Role
-Azure Data Lake| Host raw and processed data zones.
-Azure Data Factory| Manage scheduled data movement.
-Azure Databricks| Execute distributed Spark workloads and model training.
-Microsoft Fabric| Support unified analytics and reporting.
-
----
-
-✨ Core Features
-
-1. 🔍 Product Intelligence
-
-- Search for products across supported marketplaces.
-- Match identical products despite differences in names and descriptions.
-- Consolidate multiple listings into a unified product view.
-
-2. 📈 Price Intelligence
-
-- Maintain historical price records.
-- Track price changes over time.
-- Visualize historical price trends.
-- Compare current prices across marketplaces.
-
-3. 🛡️ Deal Verification
-
-- Compare advertised prices with historical prices.
-- Evaluate discounts against current market prices.
-- Detect unusual price increases before advertised discounts.
-- Provide supporting evidence behind each deal assessment.
-
-4. ⭐ Seller Intelligence
-
-- Analyze seller ratings and available review signals.
-- Examine seller pricing behavior.
-- Include historical marketplace activity as additional context.
-
-5. 💬 Review Intelligence
-
-- Process customer reviews using NLP techniques.
-- Extract sentiment and recurring complaints.
-- Identify suspicious review patterns.
-
-The system identifies suspicious signals rather than claiming that individual reviews are definitively fake.
-
-6. 🧠 Explainable Deal Scoring
-
-Each product or offer receives an explainable score based on multiple factors:
-
-- Price relative to the current market.
-- Historical price behavior.
-- Market price distribution.
-- Seller-related signals.
-- Customer review signals.
-- Deal authenticity indicators.
-
-The score will be accompanied by the signals that contributed to it, rather than being presented as an unexplained number.
-
-7. 🔮 Price Trend & Prediction
-
-- Analyze historical pricing behavior.
-- Identify upward and downward trends.
-- Estimate possible short-term price movements when sufficient historical data is available.
-
-8. 🔔 Watchlists & Alerts
-
-Users will be able to follow products and receive notifications when:
-
-- A significant price drop occurs.
-- A meaningful deal is detected.
-- A predefined target price is reached.
-- Other important price changes happen.
-
-9. 📊 Market Intelligence Dashboard
-
-An analytical dashboard will provide insights into:
-
-- Product price movements.
-- Category-level trends.
-- Seller activity.
-- Product popularity.
-- Market price distributions.
-- Unusual pricing behavior.
-
----
-
-⚙️ Data Engineering Pipeline
-
-The pipeline is the foundation of Deal Hunter. It transforms raw marketplace information into structured, validated, and analytics-ready data.
-
-Pipeline Overview
+Proposed 12-Week Development Roadmap
 
 flowchart TD
-    A["1. Data Extraction"] --> B["2. Raw Data Storage"]
-    B --> C["3. Data Cleaning"]
-    C --> D["4. Data Validation"]
-    D --> E["5. Data Standardization"]
-    E --> F["6. Product Matching"]
-    F --> G["7. Data Transformation"]
-    G --> H["8. Data Warehouse Loading"]
-    H --> I["9. Analytics & ML"]
-    I --> J["10. Applications & Alerts"]
+    A["Weeks 1–2<br/>Planning & Architecture"] --> B["Weeks 3–4<br/>Data Collection"]
+    B --> C["Weeks 5–6<br/>Data Processing"]
+    C --> D["Weeks 7–8<br/>Data Warehouse"]
+    D --> E["Weeks 9–10<br/>Analytics & ML"]
+    E --> F["Week 11<br/>Application Integration"]
+    F --> G["Week 12<br/>Testing & Deployment"]
 
-    D -.-> K["Data Quality Issues"]
-    K -.-> C
+Phase| Deliverable
+Planning| System architecture & database design
+Ingestion| Data collection pipelines
+Processing| Cleaned & matched datasets
+Warehouse| Historical price database
+Analytics| Deal scoring & ML models
+Integration| Web application & dashboards
+Finalization| Testing & documentation
 
-Pipeline Stages Explained
+📊 Expected Output
 
-Stage| Description
-Extraction| Retrieve listings, prices, sellers, and reviews.
-Raw Storage| Preserve original source data for future processing.
-Cleaning| Handle duplicates, missing values, and invalid records.
-Validation| Enforce schemas and detect inconsistent information.
-Standardization| Normalize currencies, units, and product attributes.
-Product Matching| Identify identical products across marketplaces.
-Transformation| Generate structured records and analytical features.
-Warehouse Loading| Load curated data into analytical storage.
-Analytics & ML| Calculate scores, identify anomalies, and analyze trends.
-Delivery| Make insights available through dashboards and alerts.
+An integrated platform featuring:
 
-Data Flow
-
-Multiple Marketplaces
-        |
-        v
-   Raw Data Layer
-        |
-        v
-  Clean & Validate
-        |
-        v
- Product Matching
-        |
-        v
-  Processed Data
-        |
-        v
-  Data Warehouse
-        |
-        v
- Analytics & Machine Learning
-        |
-        v
- Product Intelligence Platform
-
----
-
-🗄️ Database & Data Warehouse
-
-The analytical foundation of Deal Hunter will use a dimensional data warehouse.
-
-The warehouse will organize historical price information alongside descriptive dimensions, allowing efficient analytical queries.
-
-Proposed Fact Table
-
-Fact_Price_History
-
-Contains measurable price-related events and observations.
-
-Potential attributes:
-
-- Product ID
-- Seller ID
-- Marketplace ID
-- Date ID
-- Current Price
-- Original / Advertised Price
-- Availability Status
-
-Proposed Dimension Tables
-
-Dimension| Description
-Dim_Product| Product name, brand, category, and specifications.
-Dim_Seller| Seller information and available reputation signals.
-Dim_Marketplace| Marketplace details and source information.
-Dim_Date| Date attributes for historical analysis.
-
-Simplified Star Schema
-
-flowchart TD
-    F["Fact_Price_History"]
-
-    P["Dim_Product"] --> F
-    S["Dim_Seller"] --> F
-    M["Dim_Marketplace"] --> F
-    D["Dim_Date"] --> F
-
-The operational database will separately support application functionality such as matched products, user watchlists, and alert configurations.
-
----
-
-🗓️ Implementation Timeline
-
-The project will be developed through 12 proposed weeks, following a structured implementation roadmap.
-
-Each phase builds on the previous one to ensure that the data pipeline is established before advanced analytics and application development.
-
-Project Roadmap
-
-flowchart TD
-    A["Phase 1<br/>Planning & Design<br/>Weeks 1–2"] --> B["Phase 2<br/>Data Collection<br/>Weeks 3–4"]
-    B --> C["Phase 3<br/>Data Processing<br/>Weeks 5–6"]
-    C --> D["Phase 4<br/>Data Warehouse<br/>Weeks 7–8"]
-    D --> E["Phase 5<br/>Analytics & ML<br/>Weeks 9–10"]
-    E --> F["Phase 6<br/>Application & Integration<br/>Week 11"]
-    F --> G["Phase 7<br/>Testing & Delivery<br/>Week 12"]
-
-Detailed Timeline
-
-Phase| Timeline| Main Activities| Expected Deliverable
-1. Planning & Design| Weeks 1–2| Requirements, source selection, architecture, database design, and UI planning.| Project design and architecture.
-2. Data Collection| Weeks 3–4| API integration, web scraping, ingestion scripts, and initial data collection.| Working data ingestion layer.
-3. Data Processing| Weeks 5–6| Cleaning, validation, standardization, transformation, and product matching.| Clean and unified datasets.
-4. Data Warehouse| Weeks 7–8| Data modeling, fact and dimension tables, historical price storage, and loading pipelines.| Operational database and analytical warehouse.
-5. Analytics & ML| Weeks 9–10| Deal scoring, anomaly detection, review analysis, and price trend modeling.| Analytical and ML components.
-6. Application & Integration| Week 11| Backend API, product search, dashboards, watchlists, and alerts integration.| Integrated application prototype.
-7. Testing & Delivery| Week 12| Pipeline testing, data quality checks, integration testing, documentation, and final presentation.| Final tested project and documentation.
-
-Development Milestones
-
-- Milestone 1: Architecture and data sources finalized.
-- Milestone 2: Initial marketplace ingestion working.
-- Milestone 3: Cleaned and matched product datasets available.
-- Milestone 4: Historical price warehouse operational.
-- Milestone 5: Deal verification and analytical models implemented.
-- Milestone 6: Application integrated with backend services.
-- Milestone 7: Final testing and project delivery completed.
-
-Note: This is a proposed development schedule. Actual durations and milestone completion will depend on implementation progress, data availability, and team decisions.
-
----
-
-📦 Expected Deliverables
-
-The final project is expected to deliver an interactive Product Intelligence and Deal Verification Platform supported by an automated data engineering system.
-
-Deliverable| Expected Outcome
-Data Ingestion System| Automated collection from supported marketplaces.
-Data Lake| Centralized raw and processed data storage.
-Data Quality Framework| Validated and standardized product information.
-Product Matching Engine| Unified product listings across sources.
-Data Warehouse| Historical and analytical data storage.
-Analytics & ML Models| Deal scoring, anomaly detection, and price analysis.
-Backend Services| APIs for accessing product intelligence.
-Web Application| Product search, price history, and watchlists.
-Power BI Dashboard| Aggregated market intelligence.
-Documentation| Technical documentation and project guide.
-
----
-
-📁 Suggested Project Structure
-
-The following is a proposed repository organization. It may evolve as implementation progresses.
-
-Deal-Hunter/
-│
-├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── curated/
-│
-├── ingestion/
-│   ├── api_connectors/
-│   ├── scrapers/
-│   └── streaming/
-│
-├── orchestration/
-│   └── dags/
-│
-├── processing/
-│   ├── cleaning/
-│   ├── validation/
-│   ├── standardization/
-│   └── matching/
-│
-├── warehouse/
-│   ├── models/
-│   ├── schemas/
-│   └── sql/
-│
-├── analytics/
-│   ├── price_analysis/
-│   ├── deal_scoring/
-│   └── anomaly_detection/
-│
-├── machine_learning/
-│   ├── product_matching/
-│   ├── price_prediction/
-│   └── review_analysis/
-│
-├── backend/
-│   ├── api/
-│   ├── services/
-│   └── models/
-│
-├── frontend/
-│
-├── dashboards/
-│
-├── tests/
-│
-├── docker/
-│
-├── docs/
-│
-├── .env.example
-├── .gitignore
-├── requirements.txt
-└── README.md
-
----
-
-🌍 Project Impact
-
-Deal Hunter aims to move online shopping beyond simple price comparison and toward evidence-based purchasing intelligence.
-
-Currently, a user evaluating an offer may need to:
-
-1. Search multiple marketplaces.
-2. Compare available prices.
-3. Confirm that listings represent the same product.
-4. Investigate historical prices.
-5. Verify advertised discounts.
-6. Evaluate sellers.
-7. Read customer reviews.
-8. Continue monitoring prices.
-
-Deal Hunter aims to automate and unify these activities through a single platform.
-
-Core Value Proposition
-
-Traditional Price Comparison| Deal Hunter
-Finds the lowest available price.| Evaluates the actual value of an offer.
-Focuses on current prices.| Uses historical and market price behavior.
-Compares individual listings.| Matches the same product across marketplaces.
-Displays advertised discounts.| Verifies discount authenticity.
-Limited seller context.| Includes seller and review signals.
-Requires manual monitoring.| Supports automated tracking and alerts.
-
-Our goal is not simply to find cheaper products. It is to help users understand whether a deal is genuinely worth buying, and why.
-
----
-
-🔮 Future Improvements
-
-Potential future extensions include:
-
-- Supporting additional e-commerce marketplaces.
-- Expanding real-time price monitoring.
-- Improving product matching using advanced ML models.
-- Enhancing short-term price prediction.
-- Developing personalized deal recommendations.
-- Extending cloud deployment and scalability.
-- Adding more advanced market intelligence and business analytics.
-
----
+- Multi-marketplace product comparison.
+- Historical price visualization.
+- Deal authenticity assessment.
+- Product and seller intelligence.
+- Predictive price analytics.
+- Automated price notifications.
+- Market intelligence dashboard.
 
 👥 Team Members
 
-Deal Hunter is developed collaboratively by:
-
-Team Member
-Anas Ahmed Sobhy
-Mazen Sabry Ahmed
-Ibrahiem Montaser Fathy
-Kareem Mohamed Emara
-Moustafa Taha Mohamed
+- Anas Ahmed Sobhy
+- Mazen Sabry Ahmed
+- Ibrahiem Montaser Fathy
+- Kareem Mohamed Emara
+- Moustafa Taha Mohamed
 
 ---
 
-🏁 Final Vision
-
-Deal Hunter combines Data Engineering, Data Analytics, and Machine Learning into one integrated platform.
-
-The core of the project is a reliable data pipeline that transforms multi-source e-commerce information into structured, meaningful, and explainable insights.
-
-Multi-Source Data
-       ↓
-Automated Ingestion
-       ↓
-Data Quality & Validation
-       ↓
-Product Matching
-       ↓
-Data Lake
-       ↓
-Distributed Processing
-       ↓
-Data Warehouse
-       ↓
-Analytics & Machine Learning
-       ↓
-Product Intelligence
-       ↓
-User Alerts & Better Decisions
-
-Deal Hunter — Don't Just Find the Lowest Price. Find the Real Deal.
+<p align="center">
+  <b>Deal Hunter 🏹</b><br/>
+  Turning E-Commerce Data Into Smarter Buying Decisions.
+</p>
