@@ -1,0 +1,3237 @@
+id_part_1,model_name,brand_name,category,subcategory
+asus_90ar00e1_m000j0,90AR00E1-M000J0,ASUS,Desktops,Minis
+asus_90ar00p3_m00080,90AR00P3-M00080,ASUS,Desktops,Minis
+asus_aio_v440vat_wlc15w,AiO V440VAT-WLC15W,ASUS,Desktops,All_in_one
+asus_aio_v440vat_wlc17w,AiO V440VAT-WLC17W,ASUS,Desktops,All_in_one
+asus_aio_v470vak_wpe1617w,AiO V470VAK-WPE1617W,ASUS,Desktops,All_in_one
+asus_pn_52_b,PN-52-B,ASUS,Desktops,Minis
+asus_thunderboltex_5_pcie_4_0_x4_expansion_card,ThunderboltEX 5 PCIe 4.0 x4 Expansion Card,ASUS,Desktops,Minis
+asus_v500_mini_tower_v501mv_05210h068w,V500 Mini Tower V501MV-05210H068W,ASUS,Desktops,All_in_one
+apple_2024_mac_mini,2024 Mac mini,Apple,Desktops,Minis
+apple_customize_mac_mini,Customize Mac mini,Apple,Desktops,Minis
+apple_mac_mini_m4_10c_10c,MAC MINI M4 /10C/10C,Apple,Desktops,Minis
+apple_mac_mini,Mac Mini,Apple,Desktops,Minis
+apple_mac_mini_m6_chip_12_core_gpu_12_core_gpu_processor,Mac Mini M6 Chip 12-core GPU 12-core GPU Processor,Apple,Desktops,Minis
+apple_mac_mini_mu9e3,Mac Mini MU9E3,Apple,Desktops,Minis
+apple_mac_mini_mac_mini,Mac Mini Mac Mini,Apple,Desktops,Minis
+dell_desktop_optiplex_5000_micro_arabic_arabic,Desktop OptiPlex 5000 Micro Arabic Arabic,Dell,Desktops,All_in_one
+dell_g5_5000_gaming_desktop,G5 5000 Gaming Desktop,Dell,Desktops,All_in_one
+dell_inspiron_5400_all_in_one_desktop,INSPIRON 5400 All In One Desktop,Dell,Desktops,All_in_one
+dell_inspiron_5400_all_in_one_desktop_computer,Inspiron 5400 All In One Desktop Computer,Dell,Desktops,All_in_one
+dell_optiplex_7470_all_in_one_desktop,OPTIPLEX 7470 All In One Desktop,Dell,Desktops,All_in_one
+dell_opt_9020_sff,Opt 9020 Sff,Dell,Desktops,All_in_one
+dell_optiplex_3050_mini_tower_pc_desktop_with,OptiPlex 3050 Mini Tower PC Desktop WithÂ,Dell,Desktops,Minis
+dell_optiplex_7060_micro_tower_pc_with,OptiPlex 7060 Micro Tower PC With,Dell,Desktops,Minis
+dell_optiplex_7070,OptiPlex 7070,Dell,Desktops,Minis
+dell_optiplex_7080_micro_form_factor_mini_business_desktop,OptiPlex 7080 Micro Form Factor Mini Business Desktop,Dell,Desktops,Minis
+dell_optiplex_9010,OptiPlex 9010,Dell,Desktops,All_in_one
+dell_optiplex_7040_micro_form_desktop_6th_gen,Optiplex 7040 Micro Form Desktop 6th Gen,Dell,Desktops,Minis
+gmktec_g3_plus,G3 Plus,GMKtec,Desktops,Minis
+gmktec_m5_ultra,M5 Ultra,GMKtec,Desktops,Minis
+gmktec_m7_ultra,M7 Ultra,GMKtec,Desktops,Minis
+gmktec_nucbox_m2_pro,Nucbox M2 Pro,GMKtec,Desktops,Minis
+geekom_gt1_mega_ai,GT1 Mega AI,Geekom,Desktops,Minis
+hp_260_g2_ultra_slim,260 G2 Ultra Slim,HP,Desktops,Minis
+hp_260_g3_ultra_slim,260 G3 Ultra Slim,HP,Desktops,Minis
+hp_800g3,800G3,HP,Desktops,Minis
+hp_all_in_one_200_g4_22_pc,All-In-One 200 G4 22 PC,HP,Desktops,All_in_one
+hp_all_in_one_pc_27_cr0086nh,All-in-One PC 27-CR0086nh,HP,Desktops,All_in_one
+hp_elite_800g5_all_in_one_desktop,ELITE 800G5 All In One Desktop,HP,Desktops,All_in_one
+hp_elitebook_705_g3_ultra_slim,EliteBook 705 G3 Ultra Slim,HP,Desktops,Minis
+hp_elitedesk_705_g4,EliteDesk 705 G4,HP,Desktops,Minis
+hp_elitedesk_800_35w_g3_desktop,EliteDesk 800 35W G3 Desktop,HP,Desktops,Minis
+hp_elitedesk_800_g1_mini_pc_k1b18aw_a2n,EliteDesk 800 G1 Mini PC_K1B18AW_A2N,HP,Desktops,Minis
+hp_elitedesk_800_g3,EliteDesk 800 G3,HP,Desktops,Minis
+hp_eliteone_800_g4_all_in_one_desktop,EliteOne 800 G4 All-In-One Desktop,HP,Desktops,All_in_one
+hp_pro_all_in_one_240_g10,Pro All in One 240 G10,HP,Desktops,All_in_one
+hp_proone_240_g10,ProOne 240 G10,HP,Desktops,All_in_one
+hp_z2_mini_g4_workstation,Z2 Mini G4 Workstation,HP,Desktops,Minis
+khadas_mind_2s,Mind 2s,Khadas,Desktops,Minis
+lenovo_ideacentre_aio_24irh9,IdeaCentre AIO 24IRH9,Lenovo,Desktops,All_in_one
+lenovo_ideacentre_aio_24irh9_23_8,"IdeaCentre AIO 24IRH9 23.8""",Lenovo,Desktops,All_in_one
+lenovo_ideacentre_aio_24irh9_f0hn00n9ax,IdeaCentre AIO 24IRH9 F0HN00N9AX,Lenovo,Desktops,All_in_one
+lenovo_ideacentre_aio_27,"IdeaCentre AIO 27""",Lenovo,Desktops,All_in_one
+lenovo_ideacentre_aio_24irh9_f0hn00n7ax,IdeaCentre AIO-24IRH9-F0HN00N7AX,Lenovo,Desktops,All_in_one
+lenovo_pc_lenovo_ideacentre_aio_24irh9_f0hn00maak,PC Lenovo IdeaCentre AIO-24IRH9-F0HN00MAAK,Lenovo,Desktops,All_in_one
+lenovo_thinkcentre_neo_50q,ThinKCentre Neo 50q,Lenovo,Desktops,Minis
+lenovo_thinkcenter_m720q_tower_pc,ThinkCenter M720q Tower PC,Lenovo,Desktops,Minis
+lenovo_thinkcentre,ThinkCentre,Lenovo,Desktops,Minis
+lenovo_thinkcentre_m910x_tiny_pc,ThinkCentre M910x Tiny PC,Lenovo,Desktops,Minis
+minix_fanless,Fanless,Minix,Desktops,Minis
+minix_z100_fanless_pc,Z100 Fanless PC,Minix,Desktops,Minis
+trycoo_wi6,WI6,Trycoo,Desktops,Minis
+asus_laptop_s5408qa_tm1552w,ASUS LAPTOP S5408QA-TM1552W,ASUS,Laptops,
+asus_laptop_x1504ma_bq853w,ASUS LAPTOP X1504MA-BQ853W,ASUS,Laptops,
+asus_rog_strix_g16_g614pm_ts659w,ASUS ROG Strix G16 G614PM-TS659W,ASUS,Laptops,
+asus_tuf_a16_fa608pm,ASUS TUF A16 FA608PM,ASUS,Laptops,
+asus_tuf_gaming_a16,ASUS TUF Gaming A16,ASUS,Laptops,
+asus_vivobook_x1504ma_bq8515w,ASUS Vivobook X1504MA-BQ8515W,ASUS,Laptops,
+asus_vivobook_x1504ma_bq853w,ASUS Vivobook X1504MA-BQ853W,ASUS,Laptops,
+asus_chromebook_c523,Chromebook C523,ASUS,Laptops,
+asus_expertbook_b1_b1503cva_i785120d_business,ExpertBook B1 B1503CVA-I785120D Business,ASUS,Laptops,
+asus_expertbook_b1_p1503cva_s72825_business,ExpertBook B1 P1503CVA-S72825 Business,ASUS,Laptops,
+asus_f16_fx607vu_rl007w,F16 FX607VU- RL007W,ASUS,Laptops,
+asus_fa401km_rg014w_asus_tuf_gaming_a14,FA401KM-RG014W ASUS TUF Gaming A14,ASUS,Laptops,
+asus_fa506ncg_hn857w,FA506NCG-HN857W,ASUS,Laptops,
+asus_fx608jmi_tu657w,FX608JMI-TU657W,ASUS,Laptops,
+asus_g614fp_gr169w,G614FP GR169W,ASUS,Laptops,
+asus_g614pr_rv161w_rog_strix_g16,G614PR-RV161W ROG Strix G16,ASUS,Laptops,
+asus_g615lw_rv132w_rog_strix_g16,G615LW-RV132W ROG Strix G16,ASUS,Laptops,
+asus_g835lr_ai3201w_rog_strix_scar_18,G835LR-AI3201W ROG Strix SCAR 18,ASUS,Laptops,
+asus_m5406ua_qd055w_vivobook_s,M5406UA-QD055W Vivobook S,ASUS,Laptops,
+asus_proart,ProArt,ASUS,Laptops,
+asus_proart_p16_h7606wp_sr319w,ProArt P16 H7606WP-SR319W,ASUS,Laptops,
+asus_proart_p16_h7607ba_se11ew,ProArt P16 H7607BA-SE11EW,ASUS,Laptops,
+asus_rog_ally,ROG Ally,ASUS,Laptops,
+asus_rog_flow_z13,ROG Flow Z13,ASUS,Laptops,
+asus_rog_strix_16,ROG Strix 16,ASUS,Laptops,
+asus_rog_strix_g16,ROG Strix G16,ASUS,Laptops,
+asus_rog_strix_g16_g614ph_rv161w,ROG Strix G16 G614PH-RV161W,ASUS,Laptops,
+asus_rog_strix_g16_g614pr_rv132w,ROG Strix G16 G614PR-RV132W,ASUS,Laptops,
+asus_rog_strix_g16_g614pw_ts161w,ROG Strix G16 G614PW-TS161W,ASUS,Laptops,
+asus_rog_strix_g16_g615lm_ts161w,ROG Strix G16 G615LM-TS161W,ASUS,Laptops,
+asus_rog_strix_g16_g615lr,ROG Strix G16 G615LR,ASUS,Laptops,
+asus_rog_strix_g16_g615lw_ts132w,ROG Strix G16 G615LW-TS132W,ASUS,Laptops,
+asus_rog_strix_g16_ultra_9,ROG Strix G16 Ultra 9,ASUS,Laptops,
+asus_rog_strix_g16_g614ph_rv659w,ROG Strix G16 [G614PH-RV659W],ASUS,Laptops,
+asus_rog_strix_g16_g615lm_rv009w_u9_275hx_ddr5,ROG Strix G16 [G615LM-RV009W] U9-275HX / DDR5,ASUS,Laptops,
+asus_rog_strix_scar_18_g835lr_ai3201w,ROG Strix SCAR 18 G835LR-AI3201W,ASUS,Laptops,
+asus_rog_strix_scar_18,ROG Strix Scar 18,ASUS,Laptops,
+asus_rog_xbox_ally,ROG XBOX ALLY,ASUS,Laptops,
+asus_rog_zephyrus_duo_16,ROG Zephyrus Duo 16,ASUS,Laptops,
+asus_rog_zephyrus_g16_gu606ar_tb321w,ROG Zephyrus G16 GU606AR-TB321W,ASUS,Laptops,
+asus_rog_zephyrus_g16_gu606ax_pl321w,ROG Zephyrus G16 GU606AX-PL321W,ASUS,Laptops,
+asus_tn3402qa_lz005w_r5_5600h_ddr4,TN3402QA-LZ005W R5-5600H DDR4,ASUS,Laptops,
+asus_tuf_a14,TUF A14,ASUS,Laptops,
+asus_tuf_a15_gaming,TUF A15 Gaming,ASUS,Laptops,
+asus_tuf_a16,TUF A16,ASUS,Laptops,
+asus_tuf_a16_16_in_wuxga_144hz,TUF A16 16 in WUXGA 144Hz,ASUS,Laptops,
+asus_tuf_f16,TUF F16,ASUS,Laptops,
+asus_tuf_f16_fx610jh_tu657w,TUF F16 FX610JH-TU657W,ASUS,Laptops,
+asus_tuf_f16_fx607vjb_rl165w,TUF F16 [FX607VJB-RL165W],ASUS,Laptops,
+asus_tuf_f16_fx608jhr_rv057w,TUF F16 [FX608JHR-RV057W],ASUS,Laptops,
+asus_tuf_f16_fx608jmr_rv057w,TUF F16 [FX608JMR-RV057W],ASUS,Laptops,
+asus_tuf_fx608jhi_tu657w_gaming_f16,TUF FX608JHI-TU657W Gaming F16,ASUS,Laptops,
+asus_tuf_gaming,TUF Gaming,ASUS,Laptops,
+asus_tuf_gaming_16,TUF Gaming 16,ASUS,Laptops,
+asus_tuf_gaming_a15_fa506ncg_hn857w,TUF Gaming A15 FA506NCG-HN857W,ASUS,Laptops,
+asus_tuf_gaming_a15_fa506ncg_hn807w,TUF Gaming A15 [FA506NCG-HN807W],ASUS,Laptops,
+asus_tuf_gaming_a16_fa608pm_rv169w,TUF Gaming A16 FA608PM-RV169W,ASUS,Laptops,
+asus_tuf_gaming_a16_fa608pm_rv659w,TUF Gaming A16 FA608PM-RV659W,ASUS,Laptops,
+asus_tuf_gaming_a18_fa808uh_ec657w,TUF Gaming A18 FA808UH-EC657W,ASUS,Laptops,
+asus_tuf_gaming_f15_fx607vu_rl167w_core_7_240h_ddr5,TUF Gaming F15 [FX607VU-RL167W] Core™ 7-240H / DDR5,ASUS,Laptops,
+asus_tuf_gaming_f16,TUF Gaming F16,ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vjb_rl165w,TUF Gaming F16 FX607VJB RL165W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vjr_tu165w,TUF Gaming F16 FX607VJR-TU165W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vu_b0dt7263hw,TUF Gaming F16 FX607VU#B0DT7263HW,ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vu_rl167w,TUF Gaming F16 FX607VU-RL167W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx608jhi_tu657w,TUF Gaming F16 FX608JHI-TU657W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx608jmr_rv057w,TUF Gaming F16 FX608JMR-RV057W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx610jh_tu655w,TUF Gaming F16 FX610JH-TU655W,ASUS,Laptops,
+asus_tuf_gaming_f16_fx610jh_tu657w,TUF Gaming F16 FX610JH-TU657W,ASUS,Laptops,
+asus_tuf_gaming_f16_fa608uhi_tu657w,TUF Gaming F16 [FA608UHI-TU657W],ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vjb_rl805w,TUF Gaming F16 [FX607VJB-RL805W],ASUS,Laptops,
+asus_tuf_gaming_f16_fx607vjr_tu855w,TUF Gaming F16 [FX607VJR-TU855W],ASUS,Laptops,
+asus_tuf_gaming_f16_fx608jmr_rv017w_i7_14650hx_ddr5,TUF Gaming F16 [FX608JMR-RV017W] i7-14650HX / DDR5,ASUS,Laptops,
+asus_tu_f_gaming_a15_fa506ncq_hn167w,TUِF Gaming A15 FA506NCQ-HN167W,ASUS,Laptops,
+asus_tuf_gaming_16_fx610jh_tu655w,Tuf Gaming 16 FX610JH-TU655W,ASUS,Laptops,
+asus_tuf_gaming_a16_fa608uhi_tu657w,Tuf Gaming A16 FA608UHI-TU657W,ASUS,Laptops,
+asus_v16_v3607vh_rp007w,V16 V3607VH-RP007W,ASUS,Laptops,
+asus_vivobook,Vivobook,ASUS,Laptops,
+asus_vivobook_14,Vivobook 14,ASUS,Laptops,
+asus_vivobook_14_flip,Vivobook 14 Flip,ASUS,Laptops,
+asus_vivobook_14_flip_tp3407aa_sg157w,Vivobook 14 Flip TP3407AA-SG157W,ASUS,Laptops,
+asus_vivobook_14_flip_tp5408qa_sg155w,Vivobook 14 Flip TP5408QA-SG155W,ASUS,Laptops,
+asus_vivobook_15,Vivobook 15,ASUS,Laptops,
+asus_vivobook_15_m1502naq_bq855w,Vivobook 15 M1502NAQ-BQ855W,ASUS,Laptops,
+asus_vivobook_15_x1504aa_bqnf857w,Vivobook 15 X1504AA-BQNF857W,ASUS,Laptops,
+asus_vivobook_15_x1504ma_bq8515w,Vivobook 15 X1504MA-BQ8515W,ASUS,Laptops,
+asus_vivobook_15_x1504ma_bq853w,Vivobook 15 X1504MA-BQ853W,ASUS,Laptops,
+asus_vivobook_15_x1504ma_bq857w,Vivobook 15 X1504MA-BQ857W,ASUS,Laptops,
+asus_vivobook_15_x1504va_bl823w,Vivobook 15 X1504VA-BL823W,ASUS,Laptops,
+asus_vivobook_15_x1504va_bq4615w,Vivobook 15 X1504VA-BQ4615W,ASUS,Laptops,
+asus_vivobook_15_x1504va_bqc157w,Vivobook 15 X1504VA-BQC157W,ASUS,Laptops,
+asus_vivobook_15_x1504va_bqc857w,Vivobook 15 X1504VA-BQC857W,ASUS,Laptops,
+asus_vivobook_15_x1504ma_bql855w,Vivobook 15 [X1504MA-BQL855W],ASUS,Laptops,
+asus_vivobook_15_x1504va_bq857w,Vivobook 15 [X1504VA-BQ857W],ASUS,Laptops,
+asus_vivobook_15_x1504va_bqnf857w,Vivobook 15 [X1504VA-BQNF857W],ASUS,Laptops,
+asus_vivobook_16,Vivobook 16,ASUS,Laptops,
+asus_vivobook_16_x1607qa_mb054w,Vivobook 16 X1607QA-MB054W,ASUS,Laptops,
+asus_vivobook_16_x1607qa_mb155w,Vivobook 16 X1607QA-MB155W,ASUS,Laptops,
+asus_vivobook_go,Vivobook Go,ASUS,Laptops,
+asus_vivobook_go_15,Vivobook Go 15,ASUS,Laptops,
+asus_vivobook_go_15_e1504fa_bq8233w,Vivobook Go 15 E1504FA-BQ8233W,ASUS,Laptops,
+asus_vivobook_go_e1504fa_bq825w,Vivobook Go E1504FA-BQ825W,ASUS,Laptops,
+asus_vivobook_s,Vivobook S,ASUS,Laptops,
+asus_vivobook_s_s3407aa_sf155w,Vivobook S S3407AA-SF155W,ASUS,Laptops,
+asus_vivobook_s_s3407aa_sf157w,Vivobook S S3407AA-SF157W,ASUS,Laptops,
+asus_vivobook_s14,Vivobook S14,ASUS,Laptops,
+asus_vivobook_s14_flip_tp5408qa_sg155w,Vivobook S14 Flip TP5408QA-SG155W,ASUS,Laptops,
+asus_vivobook_s14_flip_tp5408qa_sg155w_2_in_1_copilot_plus_pc,Vivobook S14 Flip TP5408QA-SG155W 2-in-1 Copilot+ PC,ASUS,Laptops,
+asus_vivobook_s14_m3407ka_sfo155w,Vivobook S14 M3407KA-SFO155W,ASUS,Laptops,
+asus_vivobook_s14_s3407aa_sf117w,Vivobook S14 S3407AA-SF117W,ASUS,Laptops,
+asus_vivobook_s14_s3407aa_sf155w,Vivobook S14 S3407AA-SF155W,ASUS,Laptops,
+asus_vivobook_s14_s3407aa_sf157w,Vivobook S14 S3407AA-SF157W,ASUS,Laptops,
+asus_vivobook_s14_s3407ca_ly065w,Vivobook S14 S3407CA-LY065W,ASUS,Laptops,
+asus_vivobook_s14_s5408qa_tm1552w,Vivobook S14 S5408QA-TM1552W,ASUS,Laptops,
+asus_vivobook_s14_s5408qa_tm8552w,Vivobook S14 S5408QA-TM8552W,ASUS,Laptops,
+asus_vivobook_s14_s5452ma_tm857w,Vivobook S14 S5452MA-TM857W,ASUS,Laptops,
+asus_vivobook_s14_tp5408qa_sg155w,Vivobook S14 TP5408QA-SG155W,ASUS,Laptops,
+asus_vivobook_s14_s3407qa_sf067w,Vivobook S14 [S3407QA-SF067W],ASUS,Laptops,
+asus_vivobook_s16_m3607ga_sh157w,Vivobook S16 [M3607GA-SH157W],ASUS,Laptops,
+asus_vivobook_x1607aa_mb155w,Vivobook X1607AA-MB155W,ASUS,Laptops,
+asus_x1407qa_ly045w_vivobook,X1407QA-LY045W Vivobook,ASUS,Laptops,
+asus_x1504ma_bql855w,X1504MA-BQL855W,ASUS,Laptops,
+asus_zenbook,Zenbook,ASUS,Laptops,
+asus_zenbook_14,Zenbook 14,ASUS,Laptops,
+asus_zenbook_14_ux3405ca_su157w,Zenbook 14 UX3405CA-SU157W,ASUS,Laptops,
+asus_zenbook_14_ultra_7,Zenbook 14 Ultra 7,ASUS,Laptops,
+asus_zenbook_14_ultra_9,Zenbook 14 Ultra 9,ASUS,Laptops,
+asus_zenbook_14_ux3405ca_su159w,Zenbook 14 [UX3405CA-SU159W],ASUS,Laptops,
+asus_zenbook_a14,Zenbook A14,ASUS,Laptops,
+asus_zenbook_a14_ux3407na_qd15cw,Zenbook A14 [UX3407NA-QD15CW],ASUS,Laptops,
+asus_zenbook_a14_ux3407qa_qd155w,Zenbook A14 [UX3407QA-QD155W],ASUS,Laptops,
+asus_zenbook_a16,Zenbook A16,ASUS,Laptops,
+asus_zenbook_a16_ux36070a_sq245w,Zenbook A16 UX36070A-SQ245W,ASUS,Laptops,
+asus_zenbook_a16_ux36070a_sq485w,Zenbook A16 UX36070A-SQ485W,ASUS,Laptops,
+asus_zenbook_duo_ux807aa_sn319w,Zenbook DUO UX807AA-SN319W,ASUS,Laptops,
+asus_zenbook_duo,Zenbook Duo,ASUS,Laptops,
+asus_zenbook_duo_ux8407aa_snl319w,Zenbook Duo UX8407AA-SNL319W,ASUS,Laptops,
+asus_zenbook_duo_ultra_9,Zenbook Duo Ultra 9,ASUS,Laptops,
+asus_zenbook_duo_ux8406ca_ql319w_core_u9_285h_lpddr5x,Zenbook Duo [UX8406CA-QL319W] CORE U9-285H / LPDDR5X,ASUS,Laptops,
+asus_zenbook_s_14,Zenbook S 14,ASUS,Laptops,
+asus_zenbook_s_14_ux5406aa_sw317w,Zenbook S 14 UX5406AA-SW317W,ASUS,Laptops,
+asus_zenbook_s_14_ux5406aa_sw317w_core_u7_355_lpddr5x,Zenbook S 14 [UX5406AA-SW317W] CORE U7-355 / LPDDR5X,ASUS,Laptops,
+asus_zenbook_s14_ux5406aa_sw319w,Zenbook S14 UX5406AA-SW319W,ASUS,Laptops,
+asus_zenbook_s14_ultra_9,Zenbook S14 Ultra 9,ASUS,Laptops,
+asus_zenbook_s16_um5606wa,Zenbook S16 UM5606WA,ASUS,Laptops,
+asus_zenbook_ux5406aa_sw319w,Zenbook UX5406AA-SW319W,ASUS,Laptops,
+aavatar_adjustable,Adjustable,Aavatar,Laptops,
+acer_2023_flagship_chromebook_14,"2023 Flagship Chromebook 14""",Acer,Laptops,
+acer_aspire_5_15_slim,Aspire 5 15 Slim,Acer,Laptops,
+acer_aspire_go_15,Aspire Go 15,Acer,Laptops,
+acer_aspire_go_16,Aspire Go 16,Acer,Laptops,
+acer_aspire_premium,Aspire Premium,Acer,Laptops,
+acer_chromebook_315,Chromebook 315,Acer,Laptops,
+acer_latest_2022_acer_chromebook_spin_311_3h_plus_stylus_pen,Latest 2022 Acer Chromebook Spin 311 3H + Stylus Pen,Acer,Laptops,
+acer_nitro_17,Nitro 17,Acer,Laptops,
+acer_nitro_5,Nitro 5,Acer,Laptops,
+acer_nitro_v_15,Nitro V 15,Acer,Laptops,
+acer_nitro_v_slim_16,Nitro V Slim 16,Acer,Laptops,
+acer_predator_triton_300_se_14,Predator Triton 300 SE 14,Acer,Laptops,
+alienware_16_aurora_ac16250,16 Aurora AC16250,Alienware,Laptops,
+aovuyck_store_adjustable_aluminium,Adjustable Aluminium,Aovuyck Store,Laptops,
+apple_15_inch_macbook_air,15-inch MacBook Air,Apple,Laptops,
+apple_16_inch_macbook_pro,16-inch MacBook Pro,Apple,Laptops,
+apple_2022_apple_macbook_air,2022 Apple MacBook Air,Apple,Laptops,
+apple_2022_macbook_air,2022 MacBook Air,Apple,Laptops,
+apple_2023_macbook_air,2023 MacBook Air,Apple,Laptops,
+apple_2023_newest_macbook_pro_mrw23,2023 Newest MacBook Pro MRW23,Apple,Laptops,
+apple_2023_newest_macbook_pro_mrx53,2023 Newest MacBook Pro MRX53,Apple,Laptops,
+apple_2024_15_macbook_air,"2024 15"" MacBook Air",Apple,Laptops,
+apple_2024_macbook_air,2024 MacBook Air,Apple,Laptops,
+apple_2024_macbook_air_13_inch,2024 MacBook Air 13-inch,Apple,Laptops,
+apple_2024_macbook_pro,2024 MacBook Pro,Apple,Laptops,
+apple_2025_macbook_air,2025 MacBook Air,Apple,Laptops,
+apple_2025_macbook_air_13_inch,2025 MacBook Air 13-inch,Apple,Laptops,
+apple_2025_macbook_air_15_inch,2025 MacBook Air 15-inch,Apple,Laptops,
+apple_2025_macbook_pro,2025 MacBook Pro,Apple,Laptops,
+apple_2026_macbook_air_13_inch,2026 MacBook Air 13-inch,Apple,Laptops,
+apple_2026_macbook_air_15_inch,2026 MacBook Air 15-inch,Apple,Laptops,
+apple_2026_macbook_neo_13,"2026 MacBook Neo 13""",Apple,Laptops,
+apple_2026_macbook_neo_13_inch,2026 MacBook Neo 13-inch,Apple,Laptops,
+apple_2026_macbook_pro,2026 MacBook Pro,Apple,Laptops,
+apple_macbook_air_13_m3_8c_cpu_10c_gpu,"MacBooK Air 13"" M3/8C CPU/10C GPU",Apple,Laptops,
+apple_macbook_air_13_m3_8c_cpu_8c_gpu,"MacBooK Air 13"" M3/8C CPU/8C GPU",Apple,Laptops,
+apple_macbook,MacBook,Apple,Laptops,
+apple_macbook_air,MacBook Air,Apple,Laptops,
+apple_macbook_air_13,MacBook Air 13,Apple,Laptops,
+apple_macbook_air_13_inch,MacBook Air 13-inch,Apple,Laptops,
+apple_macbook_air_15,MacBook Air 15,Apple,Laptops,
+apple_macbook_air_15_inch,MacBook Air 15-inch,Apple,Laptops,
+apple_macbook_air_2020_model,MacBook Air 2020 Model,Apple,Laptops,
+apple_macbook_air_mc6l4,MacBook Air MC6L4,Apple,Laptops,
+apple_macbook_air_mc6t4,MacBook Air MC6T4,Apple,Laptops,
+apple_macbook_air_mdh74,MacBook Air MDH74,Apple,Laptops,
+apple_macbook_air_mdhe4,MacBook Air MDHE4,Apple,Laptops,
+apple_macbook_air_mdhh4,MacBook Air MDHH4,Apple,Laptops,
+apple_macbook_air_mlxw3_13_inch_display,MacBook Air MLXW3 13-Inch Display,Apple,Laptops,
+apple_macbook_air_mlxy3,MacBook Air MLXY3,Apple,Laptops,
+apple_macbook_air_mly13,MacBook Air MLY13,Apple,Laptops,
+apple_macbook_air_mly23_13_inch_display,MacBook Air MLY23 13-Inch Display,Apple,Laptops,
+apple_macbook_air_mly33,MacBook Air MLY33,Apple,Laptops,
+apple_macbook_air_mrym3,MacBook Air MRYM3,Apple,Laptops,
+apple_macbook_air_mryn3,MacBook Air MRYN3,Apple,Laptops,
+apple_macbook_air_mw0w3,MacBook Air MW0W3,Apple,Laptops,
+apple_macbook_air_mw0x3,MacBook Air MW0X3,Apple,Laptops,
+apple_macbook_air_mw103,MacBook Air MW103,Apple,Laptops,
+apple_macbook_air_mw133,MacBook Air MW133,Apple,Laptops,
+apple_macbook_air_mw1g3,MacBook Air MW1G3,Apple,Laptops,
+apple_macbook_air_mw1j3,MacBook Air MW1J3,Apple,Laptops,
+apple_macbook_air_mw1l3,MacBook Air MW1L3,Apple,Laptops,
+apple_macbook_air_mw1m3,MacBook Air MW1M3,Apple,Laptops,
+apple_macbook_neo,MacBook Neo,Apple,Laptops,
+apple_macbook_neo_13_inch_a18_pro_chip_with_6_core_cpu_5_core_gpu,MacBook Neo 13-inch A18 pro Chip with 6-Core CPU 5-Core GPU,Apple,Laptops,
+apple_macbook_pro,MacBook Pro,Apple,Laptops,
+apple_macbook_pro_14,MacBook Pro 14,Apple,Laptops,
+apple_macbook_pro_14_inch,MacBook Pro 14-inch,Apple,Laptops,
+apple_macbook_pro_16_m2,MacBook Pro 16 M2,Apple,Laptops,
+apple_macbook_pro_16_inch,MacBook Pro 16-Inch,Apple,Laptops,
+apple_macbook_pro_a1990,MacBook Pro A1990,Apple,Laptops,
+apple_macbook_pro_a2141,MacBook Pro A2141,Apple,Laptops,
+apple_macbook_pro_mde04,MacBook Pro MDE04,Apple,Laptops,
+apple_macbook_pro_mde14,MacBook Pro MDE14,Apple,Laptops,
+apple_macbook_pro_mde44,MacBook Pro MDE44,Apple,Laptops,
+apple_macbook_pro_mde54,MacBook Pro MDE54,Apple,Laptops,
+apple_macbook_pro_mde64,MacBook Pro MDE64,Apple,Laptops,
+apple_macbook_pro_mrw23,MacBook Pro MRW23,Apple,Laptops,
+apple_macbook_pro_mw2u3,MacBook Pro MW2U3,Apple,Laptops,
+apple_macbook_pro_mw2v3_liquid_xdr_retina_14_inch_display,MacBook Pro MW2V3 Liquid XDR Retina 14-Inch Display,Apple,Laptops,
+apple_macbook_pro_mw2w3,MacBook Pro MW2W3,Apple,Laptops,
+apple_macbook_pro_mw2x3,MacBook Pro MW2X3,Apple,Laptops,
+apple_macbook_pro_mw2x3_liquid_xdr_retina_14_inch_display,MacBook Pro MW2X3 Liquid XDR Retina 14-Inch Display,Apple,Laptops,
+apple_macbook_pro_mx2f3,MacBook Pro MX2F3,Apple,Laptops,
+apple_macbook_pro_mx2h3_liquid_xdr_retina_14_inch_display,MacBook Pro MX2H3 Liquid XDR Retina 14-Inch Display,Apple,Laptops,
+apple_macbook_pro_mx2j3_liquid_xdr_retina_14_inch_display,MacBook Pro MX2J3 Liquid XDR Retina 14-Inch Display,Apple,Laptops,
+apple_macbook_pro_mx2k3,MacBook Pro MX2K3,Apple,Laptops,
+apple_macbook_pro_mx303_liquid_xdr_retina_16_inch_display,MacBook Pro MX303 Liquid XDR Retina 16-Inch Display,Apple,Laptops,
+apple_macbook_pro_with_touch_bar,MacBook Pro With Touch Bar,Apple,Laptops,
+apple_notebook_computer,NOTEBOOK_COMPUTER,Apple,Laptops,
+apple_new_2024_macbook_air_15_inch,New 2024 MacBook Air 15-inch,Apple,Laptops,
+apple_new_2024_macbook_air_15_inch_display,New 2024 MacBook Air 15-inch Display,Apple,Laptops,
+apple_new_2024_macbook_air_mryp3_15_inch_display,New 2024 MacBook Air MRYP3 15-inch Display,Apple,Laptops,
+apple_new_2024_macbook_air_mryr3_15_inch_display,New 2024 MacBook Air MRYR3 15-inch Display,Apple,Laptops,
+apple_new_2024_macbook_air_mryu3_15_inch_display,New 2024 MacBook Air MRYU3 15-inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_13_inch_display,New 2025 MacBook Air 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_15_inch_display,New 2025 MacBook Air 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc6c4_13_inch_display,New 2025 MacBook Air MC6C4 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc6l4_15_inch_display,New 2025 MacBook Air MC6L4 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc6t4_13_inch_display,New 2025 MacBook Air MC6T4 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc6u4_13_inch_display,New 2025 MacBook Air MC6U4 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc7a4_15_inch_display,New 2025 MacBook Air MC7A4 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mc7c4_15_inch_display,New 2025 MacBook Air MC7C4 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw0w3_13_inch_display,New 2025 MacBook Air MW0W3 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw0x3_13_inch_display,New 2025 MacBook Air MW0X3 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw0y3_13_inch_display,New 2025 MacBook Air MW0Y3 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw103_13_inch_display,New 2025 MacBook Air MW103 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw123_13_inch_display,New 2025 MacBook Air MW123 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw133_13_inch_display,New 2025 MacBook Air MW133 13-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw1g3_15_inch_display,New 2025 MacBook Air MW1G3 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw1h3_15_inch_display,New 2025 MacBook Air MW1H3 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw1k3_15_inch_display,New 2025 MacBook Air MW1K3 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw1l3_15_inch_display,New 2025 MacBook Air MW1L3 15-Inch Display,Apple,Laptops,
+apple_new_2025_macbook_air_mw1m3_15_inch_display,New 2025 MacBook Air MW1M3 15-Inch Display,Apple,Laptops,
+apple_new_2026_macbook_air_mdh74,New 2026 MacBook Air MDH74,Apple,Laptops,
+apple_new_2026_macbook_air_mdh74_13_inch_display,New 2026 MacBook Air MDH74 13 Inch Display,Apple,Laptops,
+apple_new_2026_macbook_air_mdh84,New 2026 MacBook Air MDH84,Apple,Laptops,
+apple_new_2026_macbook_air_mdh94,New 2026 MacBook Air MDH94,Apple,Laptops,
+apple_new_2026_macbook_air_mdha4,New 2026 MacBook Air MDHA4,Apple,Laptops,
+apple_new_2026_macbook_air_mdha4_13_inch_display,New 2026 MacBook Air MDHA4 13 Inch Display,Apple,Laptops,
+apple_new_2026_macbook_air_mdhc4,New 2026 MacBook Air MDHC4,Apple,Laptops,
+apple_new_2026_macbook_air_mdhe4,New 2026 MacBook Air MDHE4,Apple,Laptops,
+apple_new_2026_macbook_air_mdhe4_13_inch_display,New 2026 MacBook Air MDHE4 13 Inch Display,Apple,Laptops,
+apple_new_2026_macbook_air_mdhf4,New 2026 MacBook Air MDHF4,Apple,Laptops,
+apple_new_2026_macbook_air_mdhg4,New 2026 MacBook Air MDHG4,Apple,Laptops,
+apple_new_2026_macbook_air_mdhh4,New 2026 MacBook Air MDHH4,Apple,Laptops,
+apple_new_2026_macbook_air_mdhj4,New 2026 MacBook Air MDHJ4,Apple,Laptops,
+apple_new_2026_macbook_air_mdv94,New 2026 MacBook Air MDV94,Apple,Laptops,
+apple_new_2026_macbook_air_mdva4,New 2026 MacBook Air MDVA4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvd4,New 2026 MacBook Air MDVD4,Apple,Laptops,
+apple_new_2026_macbook_air_mdve4,New 2026 MacBook Air MDVE4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvf4,New 2026 MacBook Air MDVF4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvh4,New 2026 MacBook Air MDVH4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvk4,New 2026 MacBook Air MDVK4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvn4,New 2026 MacBook Air MDVN4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvq4,New 2026 MacBook Air MDVQ4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvt4,New 2026 MacBook Air MDVT4,Apple,Laptops,
+apple_new_2026_macbook_air_mdvu4,New 2026 MacBook Air MDVU4,Apple,Laptops,
+apple_new_2026_macbook_pro,New 2026 MacBook Pro,Apple,Laptops,
+apple_new_2026_macbook_pro_mgdn4,New 2026 MacBook Pro MGDN4,Apple,Laptops,
+apple_new_2026_macbook_pro_mgdp4,New 2026 MacBook Pro MGDP4,Apple,Laptops,
+apple_new_2026_macbook_pro_mgdq4,New 2026 MacBook Pro MGDQ4,Apple,Laptops,
+apple_new_2026_macbook_pro_mgdr4,New 2026 MacBook Pro MGDR4,Apple,Laptops,
+apple_new_2026_macbook_pro_mge44,New 2026 MacBook Pro MGE44,Apple,Laptops,
+apple_new_2026_macbook_pro_mge64,New 2026 MacBook Pro MGE64,Apple,Laptops,
+apple_new_2026_macbook_pro_mge94,New 2026 MacBook Pro MGE94,Apple,Laptops,
+apple_new_2026_macbook_pro_mgea4,New 2026 MacBook Pro MGEA4,Apple,Laptops,
+apple_new_2026_macbook_pro_mgec4,New 2026 MacBook Pro MGEC4,Apple,Laptops,
+apple_new_2026_macbook_pro_mged4,New 2026 MacBook Pro MGED4,Apple,Laptops,
+apple_new_2026_macbook_pro_mgee4,New 2026 MacBook Pro MGEE4,Apple,Laptops,
+apple_new_2026_macbook_pro_mj3e4,New 2026 MacBook Pro MJ3E4,Apple,Laptops,
+apple_new_2026_macbook_pro_mjlw4,New 2026 MacBook Pro MJLW4,Apple,Laptops,
+arqiz_unknown,unknown,Arqiz,Laptops,
+babacom_unknown,unknown,Babacom,Laptops,
+bcom_adjustable_computer_stand_with_360_rotating_base,Adjustable Computer Stand with 360° Rotating Base,Bcom,Laptops,
+chuwi_2_in_1,2-in-1,Chuwi,Laptops,
+chuwi_freebook,FreeBook,Chuwi,Laptops,
+chuwi_minibook_x_2_in_1,MiniBook X 2-in-1,Chuwi,Laptops,
+dell_2025_dell_15,2025 Dell 15,Dell,Laptops,
+dell_2n7j164,2N7J164,Dell,Laptops,
+dell_5530,5530,Dell,Laptops,
+dell_alienware_16_aurora,Alienware 16 Aurora,Dell,Laptops,
+dell_alienware_16x,Alienware 16X,Dell,Laptops,
+dell_alienware_16x_aurora_gaming_ai,Alienware 16X Aurora Gaming AI,Dell,Laptops,
+dell_dc15250,DC15250,Dell,Laptops,
+dell_inspiron,DELL INSPIRON,Dell,Laptops,
+dell_lap_vostro_3530,DELL LAP VOSTRO 3530,Dell,Laptops,
+dell_latitude_5450,DELL latitude 5450,Dell,Laptops,
+dell_precision_3550,Dell Precision 3550,Dell,Laptops,
+dell_pro_pc14250_core_5_120u,Dell Pro PC14250 Core 5 120U,Dell,Laptops,
+dell_vostro_3530_i5_1334u,Dell Vostro 3530 i5-1334U,Dell,Laptops,
+dell_g15_5530,G15 5530,Dell,Laptops,
+dell_inspiron_14_7440_2n1,Inspiron 14-7440 2n1,Dell,Laptops,
+dell_inspiron_15_3530,Inspiron 15 3530,Dell,Laptops,
+dell_inspiron_15_laptop,Inspiron 15 Laptop,Dell,Laptops,
+dell_inspiron_7573_convertible_2_in_1,Inspiron 7573 Convertible 2-In-1,Dell,Laptops,
+dell_latitude,Latitude,Dell,Laptops,
+dell_latitude_13_5300_2_in_1_8th_gen,Latitude 13 5300 2-in-1 8th Gen.,Dell,Laptops,
+dell_latitude_3410,Latitude 3410,Dell,Laptops,
+dell_latitude_3450,Latitude 3450,Dell,Laptops,
+dell_latitude_3540,Latitude 3540,Dell,Laptops,
+dell_latitude_3550,Latitude 3550,Dell,Laptops,
+dell_latitude_5000_5420,Latitude 5000 5420,Dell,Laptops,
+dell_latitude_5300,Latitude 5300,Dell,Laptops,
+dell_latitude_5310_2_in_1,Latitude 5310 2 in 1,Dell,Laptops,
+dell_latitude_5320,Latitude 5320,Dell,Laptops,
+dell_latitude_5400,Latitude 5400,Dell,Laptops,
+dell_latitude_5400_business,Latitude 5400 Business,Dell,Laptops,
+dell_latitude_5410,Latitude 5410,Dell,Laptops,
+dell_latitude_5420,Latitude 5420,Dell,Laptops,
+dell_latitude_5430,Latitude 5430,Dell,Laptops,
+dell_latitude_5440,Latitude 5440,Dell,Laptops,
+dell_latitude_5490_notebook,Latitude 5490 Notebook,Dell,Laptops,
+dell_latitude_5500,Latitude 5500,Dell,Laptops,
+dell_latitude_5510,Latitude 5510,Dell,Laptops,
+dell_latitude_5520,Latitude 5520,Dell,Laptops,
+dell_latitude_5521,Latitude 5521,Dell,Laptops,
+dell_latitude_5540,Latitude 5540,Dell,Laptops,
+dell_latitude_5550,Latitude 5550,Dell,Laptops,
+dell_latitude_5580,Latitude 5580,Dell,Laptops,
+dell_latitude_5590,Latitude 5590,Dell,Laptops,
+dell_latitude_5591,Latitude 5591,Dell,Laptops,
+dell_latitude_7290,Latitude 7290,Dell,Laptops,
+dell_latitude_7320,Latitude 7320,Dell,Laptops,
+dell_latitude_7320_2_in_1,Latitude 7320 2-in-1,Dell,Laptops,
+dell_latitude_7390_convertible_2_in_1,Latitude 7390 Convertible 2-In-1,Dell,Laptops,
+dell_latitude_7400,Latitude 7400,Dell,Laptops,
+dell_latitude_7400_convertible_2_in_1,Latitude 7400 Convertible 2-In-1,Dell,Laptops,
+dell_latitude_7410,Latitude 7410,Dell,Laptops,
+dell_latitude_7420,Latitude 7420,Dell,Laptops,
+dell_latitude_7430,Latitude 7430,Dell,Laptops,
+dell_latitude_7440,Latitude 7440,Dell,Laptops,
+dell_latitude_7480,Latitude 7480,Dell,Laptops,
+dell_latitude_7490,Latitude 7490,Dell,Laptops,
+dell_latitude_dell_e6420,Latitude Dell E6420,Dell,Laptops,
+dell_latitude_e_5550,Latitude E 5550,Dell,Laptops,
+dell_latitude_e5540,Latitude E5540,Dell,Laptops,
+dell_ltitude_5490_8th_generation_business_notebook,Ltitude 5490 8th Generation Business Notebook,Dell,Laptops,
+dell_optiplex_3060_tower_pc,Optiplex 3060 Tower PC,Dell,Laptops,
+dell_pv15250,PV15250,Dell,Laptops,
+dell_precision_3530_mobile_workstation,Precision 3530 Mobile Workstation,Dell,Laptops,
+dell_precision_3541,Precision 3541,Dell,Laptops,
+dell_precision_3561,Precision 3561,Dell,Laptops,
+dell_precision_5530,Precision 5530,Dell,Laptops,
+dell_precision_7530,Precision 7530,Dell,Laptops,
+dell_precision_7550,Precision 7550,Dell,Laptops,
+dell_precision_7560,Precision 7560,Dell,Laptops,
+dell_precision_7680,Precision 7680,Dell,Laptops,
+dell_precision_7740_mobile_workstation,Precision 7740 Mobile Workstation,Dell,Laptops,
+dell_pro,Pro,Dell,Laptops,
+dell_pro_14,Pro 14,Dell,Laptops,
+dell_pro_14_pc14250,Pro 14 PC14250,Dell,Laptops,
+dell_pro_14_pc14250_ultra_5_235u,Pro 14 PC14250 Ultra 5 235U,Dell,Laptops,
+dell_pro_15_essential,Pro 15 Essential,Dell,Laptops,
+dell_pro_15_essential_e003,Pro 15 Essential E003,Dell,Laptops,
+dell_pro_15_essential_pv15250,Pro 15 Essential PV15250,Dell,Laptops,
+dell_pro_16,Pro 16,Dell,Laptops,
+dell_pro_16_pc16250,Pro 16 PC16250,Dell,Laptops,
+dell_pro_16_pc16250_ultra_5_235u,Pro 16 PC16250 Ultra 5 235U,Dell,Laptops,
+dell_pro_16_pc16250_ultra_7_255u,Pro 16 PC16250 Ultra 7 255U,Dell,Laptops,
+dell_pro_16_plus,Pro 16 Plus,Dell,Laptops,
+dell_pro_16_plus_pb16250,Pro 16 Plus PB16250,Dell,Laptops,
+dell_pro14_pc14250_ultra_5_235u,Pro14 PC14250 Ultra 5 235U,Dell,Laptops,
+dell_refurbished,Refurbished,Dell,Laptops,
+dell_refurbished_dell_latitude_7420,Refurbished Dell Latitude 7420,Dell,Laptops,
+dell_vostro,Vostro,Dell,Laptops,
+dell_vostro_15_3515,Vostro 15 3515,Dell,Laptops,
+dell_vostro_3000_3500,Vostro 3000 3500,Dell,Laptops,
+dell_vostro_3500,Vostro 3500,Dell,Laptops,
+dell_vostro_3500_ci5_1135g7,Vostro 3500 Ci5-1135G7,Dell,Laptops,
+dell_vostro_3500_11th_gen,Vostro 3500-11th Gen,Dell,Laptops,
+dell_vostro_3510,Vostro 3510,Dell,Laptops,
+dell_vostro_3515,Vostro 3515,Dell,Laptops,
+dell_vostro_3520,Vostro 3520,Dell,Laptops,
+dell_vostro_3530,Vostro 3530,Dell,Laptops,
+dell_vostro3530_plus_upgraded03,Vostro3530+Upgraded03,Dell,Laptops,
+dell_xps_13_9310_performance_ultrabook,XPS 13 9310 Performance Ultrabook,Dell,Laptops,
+dell_xps_15_7590_2096_sl,XPS-15-7590-2096-SL,Dell,Laptops,
+dell_alienware_16_aurora_ac16250,alienware 16 aurora ac16250,Dell,Laptops,
+ecvv_aluminum,Aluminum,Ecvv,Laptops,
+fujitsu_lifebook_u7311,LIFEBOOK U7311,Fujitsu,Laptops,
+fujitsu_lifebook_u7411,LIFEBOOK U7411,Fujitsu,Laptops,
+fujitsu_lifebook_u9311_red_33_8_cm,LIFEBOOK U9311 red- 33.8 cm,Fujitsu,Laptops,
+fujitsu_llifebook_u7311,LlIFEBOOK U7311,Fujitsu,Laptops,
+generic_2012_light,2012 Light,Generic,Laptops,
+generic_2015_light,2015 Light,Generic,Laptops,
+generic_2017_light,2017 Light,Generic,Laptops,
+generic_360_rotating,360° Rotating,Generic,Laptops,
+generic_7d_led_optical_usb_wired_gaming_mouse_3200_dpi_for,7d Led Optical Usb Wired Gaming Mouse 3200 Dpi For,Generic,Laptops,
+generic_elitebook_835_g8,EliteBook 835 G8,Generic,Laptops,
+generic_gooly_crazy_jumping_car_toys_remote_control_car_2023_new_wireless_stunt_dancing_car_with_led_light_music_rocking_tumbling_rechargeable_rc_car_gifts_for_3_4_5_6_7_8_12_year_old_boys_girls_kids_red,GOOLY Crazy Jumping Car Toys Remote Control Car 2023 New Wireless Stunt Dancing Car with LED Light Music Rocking Tumbling Rechargeable RC Car Gifts for 3 4 5 6 7 8 12 Year Old Boys Girls Kids Red,Generic,Laptops,
+generic_hb_elitebook_840_g1,Hb EliteBook 840 G1,Generic,Laptops,
+generic_hb_elitebook_840_g7,Hb EliteBook 840 G7,Generic,Laptops,
+generic_hb_elitebook_840_g6,Hb-EliteBook 840 G6,Generic,Laptops,
+generic_hb_pro_x2_612_g2_12_2_in_1,"Hb-Pro X2 612 G2 12"" 2-in-1",Generic,Laptops,
+generic_portable_aluminum,Portable Aluminum,Generic,Laptops,
+gigabyte_gaming_a16,Gaming A16,Gigabyte,Laptops,
+gigabyte_gaming_a16_cthi3ae894sd,Gaming A16 CTHI3AE894SD,Gigabyte,Laptops,
+gigabyte_gaming_a16_cvh,Gaming A16 CVH,Gigabyte,Laptops,
+gigabyte_gaming_a16_cvhi3ae894sd,Gaming A16 CVHI3AE894SD,Gigabyte,Laptops,
+hp_victus_15_fa1097ne_gaming,"""Hp Victus 15-fa1097ne Gaming",HP,Laptops,
+hp_13_3in_elitebook_x360_1030_g2_multi_touch_2_in_1_notebook,13.3in EliteBook x360 1030 G2 Multi-Touch 2-in-1 Notebook,HP,Laptops,
+hp_14_em0004ne,14-Em0004Ne,HP,Laptops,
+hp_14_ha0000ne,14-ha0000ne,HP,Laptops,
+hp_15_fd1063ne,15 FD1063ne,HP,Laptops,
+hp_15_fd2022ne,15 FD2022ne,HP,Laptops,
+hp_15_fa2104ne,15-FA2104NE,HP,Laptops,
+hp_15_fc0071ne,15-FC0071NE,HP,Laptops,
+hp_15_fd0557nia,15-FD0557NIA,HP,Laptops,
+hp_15_fa2082wm,15-fa2082wm,HP,Laptops,
+hp_15_fa2787nr_victus,15-fa2787nr Victus,HP,Laptops,
+hp_15_fb3231nw,15-fb3231nw,HP,Laptops,
+hp_15_fc0063ne,15-fc0063ne,HP,Laptops,
+hp_15_fc0069ne,15-fc0069ne,HP,Laptops,
+hp_15_fd0015ne,15-fd0015ne,HP,Laptops,
+hp_15_fd0021nx,15-fd0021nx,HP,Laptops,
+hp_15_fd1062ne,15-fd1062ne,HP,Laptops,
+hp_15_fd2000ne,15-fd2000ne,HP,Laptops,
+hp_15s_eq2014ne,15s-EQ2014NE,HP,Laptops,
+hp_16_ak0007ne_omen_max,16-ak0007ne-OMEN MAX,HP,Laptops,
+hp_2024_newest_probook_440_g11,2024 Newest ProBook 440 G11,HP,Laptops,
+hp_2024_newest_probook_460_g11,2024 Newest ProBook 460 G11,HP,Laptops,
+hp_240_g9,240 G9,HP,Laptops,
+hp_245_g9,245 G9,HP,Laptops,
+hp_4_g1ir_16,4 G1iR 16,HP,Laptops,
+hp_8b2e7ea,8B2E7EA,HP,Laptops,
+hp_a23bcea_plus_bag,A23BCEA+BAG,HP,Laptops,
+hp_ai_15_fd2001ne_c53h7ea,AI 15-fd2001ne (C53H7EA),HP,Laptops,
+hp_ai_15_fd2002ne,AI 15-fd2002ne,HP,Laptops,
+hp_b9zf1et,B9ZF1ET,HP,Laptops,
+hp_cd7d8es,CD7D8ES,HP,Laptops,
+hp_elitebook_840_g7_english_arabic,ELITEBOOK 840 G7 English/Arabic,HP,Laptops,
+hp_envy_14_es1013dx,ENVY 14-ES1013DX,HP,Laptops,
+hp_elitebook_850_g3,EliteBOOK 850 G3,HP,Laptops,
+hp_elitebook_1040_g7,EliteBook 1040 G7,HP,Laptops,
+hp_elitebook_630_g9,EliteBook 630 G9,HP,Laptops,
+hp_elitebook_645_g10,EliteBook 645 G10,HP,Laptops,
+hp_elitebook_645_g9,EliteBook 645 G9,HP,Laptops,
+hp_elitebook_745_g6,EliteBook 745 G6,HP,Laptops,
+hp_elitebook_830_g6,EliteBook 830 G6,HP,Laptops,
+hp_elitebook_830_g8,EliteBook 830 G8,HP,Laptops,
+hp_elitebook_835_g8,EliteBook 835 G8,HP,Laptops,
+hp_elitebook_840_g4_business,EliteBook 840 G4 Business,HP,Laptops,
+hp_elitebook_840_g6,EliteBook 840 G6,HP,Laptops,
+hp_elitebook_840_g6_business,EliteBook 840 G6 Business,HP,Laptops,
+hp_elitebook_840_g6_notebook,EliteBook 840 G6 Notebook,HP,Laptops,
+hp_elitebook_840_g7,EliteBook 840 G7,HP,Laptops,
+hp_elitebook_840_g7_notebook,EliteBook 840 G7 Notebook,HP,Laptops,
+hp_elitebook_840_g8,EliteBook 840 G8,HP,Laptops,
+hp_elitebook_845_g7,EliteBook 845 G7,HP,Laptops,
+hp_elitebook_845_g8,EliteBook 845 G8,HP,Laptops,
+hp_elitebook_850_g5_i5,EliteBook 850 G5 i5,HP,Laptops,
+hp_elitebook_850_g6,EliteBook 850 G6,HP,Laptops,
+hp_elitebook_850_g8,EliteBook 850 G8,HP,Laptops,
+hp_elitebook_835_g7_business,Elitebook 835 G7 Business,HP,Laptops,
+hp_elitebook_840g5,Elitebook 840G5,HP,Laptops,
+hp_elitebook_850_g7,Elitebook 850 G7,HP,Laptops,
+hp_envy_x360_14_es1013dx_2_in_1,Envy X360 14-es1013dx 2-in-1,HP,Laptops,
+hp_fd2040,FD2040,HP,Laptops,
+hp_laptop_6l8k3ea,HP Laptop / 6L8K3EA,HP,Laptops,
+hp_omnibook,HP OMNIBOOK,HP,Laptops,
+hp_probook_4_g1ir,HP ProBook 4 G1iR,HP,Laptops,
+hp_probook_445_g8,HP Probook 445 G8,HP,Laptops,
+hp_laptop_15_fd1052ne,Hp Laptop 15-fd1052ne,HP,Laptops,
+hp_laptop_15_fd1062ne,Hp Laptop 15-fd1062ne,HP,Laptops,
+hp_laptop_15_fd1063ne,Hp Laptop 15-fd1063ne,HP,Laptops,
+hp_laptop,Laptop,HP,Laptops,
+hp_nb_victus_gaming_16,NB Victus Gaming 16,HP,Laptops,
+hp_notebook_15_dw2058ne,NoteBook 15-dw2058ne,HP,Laptops,
+hp_omen,OMEN,HP,Laptops,
+hp_omen_max,OMEN MAX,HP,Laptops,
+hp_omen_max_16,OMEN MAX 16,HP,Laptops,
+hp_omen_max_16_ah0017ne,OMEN MAX 16-ah0017ne,HP,Laptops,
+hp_omen_max_16_ak0009ne,OMEN MAX 16-ak0009ne,HP,Laptops,
+hp_omen_16_am0054ne,Omen 16-am0054ne,HP,Laptops,
+hp_omnibook_3_14_inch,OmniBook 3 14-Inch,HP,Laptops,
+hp_omnibook_3_14_hs0002ne,OmniBook 3 14-hs0002ne,HP,Laptops,
+hp_omnibook_3_14_hu0004ne,OmniBook 3 14-hu0004ne,HP,Laptops,
+hp_omnibook_3_14_hy0007ne,OmniBook 3 14-hy0007ne,HP,Laptops,
+hp_omnibook_3_15_fn0002ne,OmniBook 3 15-fn0002ne,HP,Laptops,
+hp_omnibook_3_16_inch,OmniBook 3 16-Inch,HP,Laptops,
+hp_omnibook_3_16_bu0041ne,OmniBook 3 16-bu0041ne,HP,Laptops,
+hp_omnibook_3_16_bw0001ne,OmniBook 3 16-bw0001ne,HP,Laptops,
+hp_omnibook_3_ai,OmniBook 3 AI,HP,Laptops,
+hp_omnibook_3_ai_pc15_fn0001ne,OmniBook 3 AI PC15-fn0001ne,HP,Laptops,
+hp_omnibook_5_14_he0004ne,OmniBook 5 14-he0004ne,HP,Laptops,
+hp_omnibook_5_14_he0005ne,OmniBook 5 14-he0005ne,HP,Laptops,
+hp_omnibook_5_14_he0006ne,OmniBook 5 14-he0006ne,HP,Laptops,
+hp_omnibook_5_flip,OmniBook 5 Flip,HP,Laptops,
+hp_omnibook_5_flip_14,OmniBook 5 Flip 14,HP,Laptops,
+hp_omnibook_5_flip_14_fp0023dx,OmniBook 5 Flip 14-fp0023dx,HP,Laptops,
+hp_omnibook_5_flip_14_fp0051ne,OmniBook 5 Flip 14-fp0051ne,HP,Laptops,
+hp_omnibook_5_flip_14_km0006ne,OmniBook 5 Flip 14-km0006ne,HP,Laptops,
+hp_omnibook_5_flip_14_km0007ne_2_in_1,OmniBook 5 Flip 14-km0007ne 2-in-1,HP,Laptops,
+hp_omnibook_5_flip_14_km0009ne_2_in_1,OmniBook 5 Flip 14-km0009ne 2-in-1,HP,Laptops,
+hp_omnibook_5_flip14_fp0051ne_2_in_1,OmniBook 5 Flip14-fp0051ne 2-in-1,HP,Laptops,
+hp_omnibook_5_next_gen_ai_14_he0005ne,OmniBook 5 Next Gen AI 14-he0005ne,HP,Laptops,
+hp_omnibook_7_aero_13_bg1003ne,OmniBook 7 Aero 13-bg1003ne,HP,Laptops,
+hp_omnibook_7_bh0004ne,OmniBook 7 BH0004NE,HP,Laptops,
+hp_omnibook_x_14_inch,OmniBook X 14-Inch,HP,Laptops,
+hp_omnibook_x_14_ka0000ne,OmniBook X 14-ka0000ne,HP,Laptops,
+hp_omnibook_x_14_ka0003ne,OmniBook X 14-ka0003ne,HP,Laptops,
+hp_omnibook_x_flip,OmniBook X Flip,HP,Laptops,
+hp_omnibook_x_flip_14_kc0000ne,OmniBook X Flip 14-KC0000NE,HP,Laptops,
+hp_omnibook_x_flip_14_kc0001ne,OmniBook X Flip 14-KC0001NE,HP,Laptops,
+hp_omnibook_x_flip_14_kb0000ne,OmniBook X Flip 14-kb0000ne,HP,Laptops,
+hp_omnibook_x_flip_14_kb0000ne_2_in_1,OmniBook X Flip 14-kb0000ne 2-in-1,HP,Laptops,
+hp_omnibook_x_flip_14_kc0001ne_2_in_1,OmniBook X Flip 14-kc0001ne 2-in-1,HP,Laptops,
+hp_omnibook_x_flip_16,OmniBook X Flip 16,HP,Laptops,
+hp_omnibook_x_flip_16_cb0000ne,OmniBook X Flip 16-cb0000ne,HP,Laptops,
+hp_omnibook_x_flip_16_cb0000ne_2_in_1,OmniBook X Flip 16-cb0000ne 2-in-1,HP,Laptops,
+hp_omnibook_x_flip_2_in_1_14_kc0000ne,OmniBook X Flip 2-in-1 14-kc0000ne,HP,Laptops,
+hp_omnibook_x_flip_2_in_1_14_kc0001ne,OmniBook X Flip 2-in-1 14-kc0001ne,HP,Laptops,
+hp_omnibook_x_flip_14_fm0013dx,Omnibook X-Flip 14-FM0013DX,HP,Laptops,
+hp_pro_book_450_g5,Pro Book 450 G5,HP,Laptops,
+hp_pro_x360_fortis_11_g11_notebook,Pro x360 Fortis 11 G11 Notebook,HP,Laptops,
+hp_probook,ProBook,HP,Laptops,
+hp_probook_4,ProBook 4,HP,Laptops,
+hp_probook_4_g1i_ai_pc,ProBook 4 G1i AI PC,HP,Laptops,
+hp_probook_4_g1i_business,ProBook 4 G1i Business,HP,Laptops,
+hp_probook_4_g1ir_16,ProBook 4 G1iR 16,HP,Laptops,
+hp_probook_430_g6,ProBook 430 G6,HP,Laptops,
+hp_probook_445_g7,ProBook 445 G7,HP,Laptops,
+hp_probook_450_g9,ProBook 450 G9,HP,Laptops,
+hp_probook_460,ProBook 460,HP,Laptops,
+hp_probook_460_g11,ProBook 460 G11,HP,Laptops,
+hp_probook_460_g11_16_notebook,"ProBook 460 G11 16"" Notebook",HP,Laptops,
+hp_probook_460_g11_business,ProBook 460 G11 Business,HP,Laptops,
+hp_probook_460_notebook,ProBook 460 Notebook,HP,Laptops,
+hp_probook_640_g8,ProBook 640 G8,HP,Laptops,
+hp_probook_645_g4,ProBook 645 G4,HP,Laptops,
+hp_probook_645_g9,ProBook 645 G9,HP,Laptops,
+hp_probook_650_g2,ProBook 650 G2,HP,Laptops,
+hp_probook_650_g3,ProBook 650 G3,HP,Laptops,
+hp_probook_650_g5,ProBook 650 G5,HP,Laptops,
+hp_probook_4_g1i_ai,Probook 4 G1i AI,HP,Laptops,
+hp_probook_430_g8,Probook 430 G8,HP,Laptops,
+hp_probook_440g7,Probook 440G7,HP,Laptops,
+hp_probook_640_g3,Probook 640 G3,HP,Laptops,
+hp_spectre_x360_2_in_1_convertible,Spectre x360 2-In-1 Convertible,HP,Laptops,
+hp_vctus_15_fa1018nia,VCTUS 15 FA1018NIA,HP,Laptops,
+hp_vctus_15_fa1036ne,VCTUS 15 FA1036NE,HP,Laptops,
+hp_vctus_15_fa1082wm,VCTUS 15 FA1082wm,HP,Laptops,
+hp_vctus_16_r1029,VCTUS 16 r1029,HP,Laptops,
+hp_vctus_16_r1032,VCTUS 16 r1032,HP,Laptops,
+hp_vctus_16_r1066,VCTUS 16 r1066,HP,Laptops,
+hp_victus_16_r1051,VICTUS 16- R1051,HP,Laptops,
+hp_victus16_r0046ne,VICTUS16-R0046NE,HP,Laptops,
+hp_victus,Victus,HP,Laptops,
+hp_victus_15,Victus 15,HP,Laptops,
+hp_victus_15_gaming,Victus 15 Gaming,HP,Laptops,
+hp_victus_15_fa2392tx,Victus 15 fa2392TX,HP,Laptops,
+hp_victus_15_fa0089ne,Victus 15-fa0089ne,HP,Laptops,
+hp_victus_15_fa1015nia,Victus 15-fa1015nia,HP,Laptops,
+hp_victus_15_fa1032ne,Victus 15-fa1032ne,HP,Laptops,
+hp_victus_15_fa1033ne,Victus 15-fa1033NE,HP,Laptops,
+hp_victus_15_fa1033ne_gaming,Victus 15-fa1033ne Gaming,HP,Laptops,
+hp_victus_15_fa1035ne,Victus 15-fa1035ne,HP,Laptops,
+hp_victus_15_fa1036ne,Victus 15-fa1036ne,HP,Laptops,
+hp_victus_15_fa1038ne,Victus 15-fa1038ne,HP,Laptops,
+hp_victus_15_fa1039ne,Victus 15-fa1039ne,HP,Laptops,
+hp_victus_15_fa1041ne,Victus 15-fa1041ne,HP,Laptops,
+hp_victus_15_fa1042ne,Victus 15-fa1042ne,HP,Laptops,
+hp_victus_15_fa1043_nia,Victus 15-fa1043 nia,HP,Laptops,
+hp_victus_15_fa1043ne,Victus 15-fa1043ne,HP,Laptops,
+hp_victus_15_fa1067ne_gaming,Victus 15-fa1067ne Gaming,HP,Laptops,
+hp_victus_15_fa1082wm,Victus 15-fa1082wm,HP,Laptops,
+hp_victus_15_fa1093dx,Victus 15-fa1093dx,HP,Laptops,
+hp_victus_15_fa1093dx_gaming,Victus 15-fa1093dx Gaming,HP,Laptops,
+hp_victus_15_fa1096_ne,Victus 15-fa1096 ne,HP,Laptops,
+hp_victus_15_fa1096ne,Victus 15-fa1096ne,HP,Laptops,
+hp_victus_15_fa1097ne,Victus 15-fa1097ne,HP,Laptops,
+hp_victus_15_fa1103ne_gaming,Victus 15-fa1103ne Gaming,HP,Laptops,
+hp_victus_15_fa1106ne,Victus 15-fa1106ne,HP,Laptops,
+hp_victus_15_fa2013dx,Victus 15-fa2013dx,HP,Laptops,
+hp_victus_15_fa2025nia,Victus 15-fa2025nia,HP,Laptops,
+hp_victus_15_fa2035ne,Victus 15-fa2035ne,HP,Laptops,
+hp_victus_15_fa2038ne_gaming,Victus 15-fa2038ne Gaming,HP,Laptops,
+hp_victus_15_fa2103ne,Victus 15-fa2103ne,HP,Laptops,
+hp_victus_15_fa2104ne,Victus 15-fa2104ne,HP,Laptops,
+hp_victus_15_fb3021ne,Victus 15-fb3021ne,HP,Laptops,
+hp_victus_15_fb3031ne,Victus 15-fb3031ne,HP,Laptops,
+hp_victus_16,Victus 16,HP,Laptops,
+hp_victus_16_gaming_16_inch,Victus 16 Gaming 16-Inch,HP,Laptops,
+hp_victus_16_r0073cl_gaming,Victus 16-R0073cl Gaming,HP,Laptops,
+hp_victus_16_r1052ne,Victus 16-R1052ne,HP,Laptops,
+hp_victus_16_r1082ne,Victus 16-R1082ne,HP,Laptops,
+hp_victus_16_r1083ne_gaming,Victus 16-R1083ne Gaming,HP,Laptops,
+hp_victus_16_d1058ne,Victus 16-d1058ne,HP,Laptops,
+hp_victus_16_e1002ne,Victus 16-e1002ne,HP,Laptops,
+hp_victus_16_e1011ne,Victus 16-e1011ne,HP,Laptops,
+hp_victus_16_e1026ne,Victus 16-e1026ne,HP,Laptops,
+hp_victus_16_e1027ne,Victus 16-e1027ne,HP,Laptops,
+hp_victus_16_r0022ne,Victus 16-r0022ne,HP,Laptops,
+hp_victus_16_r0045ne,Victus 16-r0045ne,HP,Laptops,
+hp_victus_16_r0045ne_gaming_13th_i7_13700h_14_cores,Victus 16-r0045ne Gaming 13th I7-13700H 14-Cores,HP,Laptops,
+hp_victus_16_r0046ne,Victus 16-r0046ne,HP,Laptops,
+hp_victus_16_r0059wm,Victus 16-r0059wm,HP,Laptops,
+hp_victus_gaming_15_fa1096ne,Victus Gaming 15-fa1096ne,HP,Laptops,
+hp_zbook_15_g3_xeon_e3_1505m,ZBOOK 15 G3 Xeon E3-1505M,HP,Laptops,
+hp_zbook_15_g5_mobile_workstation,ZBook 15 G5 Mobile Workstation,HP,Laptops,
+hp_zbook_15_g6,ZBook 15 G6,HP,Laptops,
+hp_zbook_17_g5_mobile_workstation,ZBook 17 G5 Mobile Workstation,HP,Laptops,
+hp_zbook_firefly_14_g10,ZBook Firefly 14 G10,HP,Laptops,
+hp_zbook_firefly_14_g7_workstation,ZBook Firefly 14 G7 Workstation,HP,Laptops,
+hp_zbook_firefly_14_g8,ZBook Firefly 14 G8,HP,Laptops,
+hp_zbook_firefly_15_g7,ZBook Firefly 15 G7,HP,Laptops,
+hp_zbook_firefly_15_g8,ZBook Firefly 15 G8,HP,Laptops,
+hp_zbook_fury_15_g8_renewed_mobile_workstation,ZBook Fury 15 G8 Renewed Mobile Workstation,HP,Laptops,
+hp_zbook_fury_g7,ZBook Fury G7,HP,Laptops,
+hp_zbook_fury_g8,ZBook Fury G8,HP,Laptops,
+hp_zbook_hp,ZBook HP,HP,Laptops,
+hp_zbook_power_g10,ZBook Power G10,HP,Laptops,
+hp_zbook_power_g8_mobile_workstation,ZBook Power G8 Mobile Workstation,HP,Laptops,
+hp_zbook_14u_g4,Zbook 14u G4,HP,Laptops,
+hp_zbook_15_g5,Zbook 15 G5,HP,Laptops,
+hp_zbook_firefly_14_g7,Zbook Firefly 14 G7,HP,Laptops,
+hp_zbook_firefly_g8,Zbook Firefly G8,HP,Laptops,
+hp_zbook_firfly_14_g8,Zbook Firfly 14 G8,HP,Laptops,
+hp_zbook_power_15_g9_i7_16_n_sr_w11p_6b8a3eaabd,Zbook Power 15 G9 i7 16 N sr W11P 6B8A3EAABD,HP,Laptops,
+hp_fd1062ne,fd1062ne,HP,Laptops,
+hp_fd2003,fd2003,HP,Laptops,
+hp_fd2002ne,hp fd2002ne,HP,Laptops,
+hp_fd2003ne,hp fd2003ne,HP,Laptops,
+hp_fd2022ne,hp fd2022ne,HP,Laptops,
+hp_fd2040ne,hp fd2040ne,HP,Laptops,
+honor_magicbook_art_14,MagicBook Art 14,Honor,Laptops,
+infinix_infinx_inbook_x1,Infinx INBook X1,Infinix,Laptops,
+lenovo_21ma003rge,21MA003RGE,Lenovo,Laptops,
+lenovo_21sr001nad,21SR001NAD,Lenovo,Laptops,
+lenovo_21sx001tgp,21SX001TGP,Lenovo,Laptops,
+lenovo_83dv012aed,83DV012AED,Lenovo,Laptops,
+lenovo_83dv01bcax,83DV01BCAX,Lenovo,Laptops,
+lenovo_83em0081ed,83EM0081ED,Lenovo,Laptops,
+lenovo_83gs00sked,83GS00SKED,Lenovo,Laptops,
+lenovo_83k100f0ed,83K100F0ED,Lenovo,Laptops,
+lenovo_83k100fled,83K100FLED,Lenovo,Laptops,
+lenovo_83k100qqed,83K100QQED,Lenovo,Laptops,
+lenovo_83ly0033ax,83LY0033AX,Lenovo,Laptops,
+lenovo_83ly0077ps,83LY0077PS,Lenovo,Laptops,
+lenovo_b0cjmp3xd5,B0CJMP3XD5,Lenovo,Laptops,
+lenovo_e590,E590,Lenovo,Laptops,
+lenovo_flex_5i_2_in_1,Flex 5i 2-in-1,Lenovo,Laptops,
+lenovo_ip_slim_15irh8,IP Slim 15IRH8,Lenovo,Laptops,
+lenovo_ideapad_3_15ada6,IdeaPad 3 15Ada6,Lenovo,Laptops,
+lenovo_ideapad_3_83ur00bned,IdeaPad 3 83UR00BNED,Lenovo,Laptops,
+lenovo_ideapad_5,IdeaPad 5,Lenovo,Laptops,
+lenovo_ideapad_5_2_in_1_14iph11,IdeaPad 5 2-in-1 14IPH11,Lenovo,Laptops,
+lenovo_ideapad_5_2_in_1_14irh9,IdeaPad 5 2-in-1 14IRH9,Lenovo,Laptops,
+lenovo_ideapad_5_2_in1_83ug002qed,IdeaPad 5 2-in1 83UG002QED,Lenovo,Laptops,
+lenovo_ideapad_5_2_in1_83ug005ued,IdeaPad 5 2-in1 83UG005UED,Lenovo,Laptops,
+lenovo_ideapad_5i_2_in_1,IdeaPad 5i 2-in-1,Lenovo,Laptops,
+lenovo_ideapad_flex_5_2n1_convertible,IdeaPad Flex 5 2n1 convertible,Lenovo,Laptops,
+lenovo_ideapad_slim_3,IdeaPad Slim 3,Lenovo,Laptops,
+lenovo_ideapad_slim_3_14irh8,IdeaPad Slim 3 14IRH8,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15amn8,IdeaPad Slim 3 15AMN8,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15iph11,IdeaPad Slim 3 15IPH11,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15irh10,IdeaPad Slim 3 15IRH10,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15irh10_83k10061tr_i7_13620h,IdeaPad Slim 3 15IRH10 83K10061TR i7-13620H,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15irh10_83k100ytfu,IdeaPad Slim 3 15IRH10 83K100YTFU,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15irh8,IdeaPad Slim 3 15IRH8,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15iru8,IdeaPad Slim 3 15IRU8,Lenovo,Laptops,
+lenovo_ideapad_slim_3_82xq017led,IdeaPad Slim 3 82XQ017LED,Lenovo,Laptops,
+lenovo_ideapad_slim_3_83rq00dwed,IdeaPad Slim 3 83RQ00DWED,Lenovo,Laptops,
+lenovo_ideapad_slim_3_83ur0042ed,IdeaPad Slim 3 83UR0042ED,Lenovo,Laptops,
+lenovo_ideapad_slim_3_83ur00bked,IdeaPad Slim 3 83UR00BKED,Lenovo,Laptops,
+lenovo_ideapad_slim_3_83ur00bned,IdeaPad Slim 3 83UR00BNED,Lenovo,Laptops,
+lenovo_ideapad_slim3_15irh10,IdeaPad Slim3 15IRH10,Lenovo,Laptops,
+lenovo_ideapad_1_15igl7,Ideapad 1 15IGL7,Lenovo,Laptops,
+lenovo_ideapad_l340_15api,Ideapad L340-15API,Lenovo,Laptops,
+lenovo_ideapad_slim_3_15irh11,Ideapad Slim 3 15IRH11,Lenovo,Laptops,
+lenovo_yoga_7_14ill10_2_in_1,LENOVO YOGA 7 14ILL10 2-in-1,Lenovo,Laptops,
+lenovo_loq,LOQ,Lenovo,Laptops,
+lenovo_loq_15,LOQ 15,Lenovo,Laptops,
+lenovo_loq_15_15irx9_83dv008qed,LOQ 15 15IRX9 83DV008QED,Lenovo,Laptops,
+lenovo_loq_15ahp10,LOQ 15AHP10,Lenovo,Laptops,
+lenovo_loq_15aph8,LOQ 15APH8,Lenovo,Laptops,
+lenovo_loq_15arp9,LOQ 15ARP9,Lenovo,Laptops,
+lenovo_loq_15iax9,LOQ 15IAX9,Lenovo,Laptops,
+lenovo_loq_15iax9_83gs00p8tr_i5_12600hx,LOQ 15IAX9 83GS00P8TR i5-12600HX,Lenovo,Laptops,
+lenovo_loq_15iax9e,LOQ 15IAX9E,Lenovo,Laptops,
+lenovo_loq_15iax9e_gaming,LOQ 15IAX9E Gaming,Lenovo,Laptops,
+lenovo_loq_15iph11,LOQ 15IPH11,Lenovo,Laptops,
+lenovo_loq_15irh8,LOQ 15IRH8,Lenovo,Laptops,
+lenovo_loq_15irx10,LOQ 15IRX10,Lenovo,Laptops,
+lenovo_loq_15irx9,LOQ 15IRX9,Lenovo,Laptops,
+lenovo_loq_15irx9_83dv008red,LOQ 15IRX9 83DV008RED,Lenovo,Laptops,
+lenovo_loq_15irx9_83dv00aved,LOQ 15IRX9 83DV00AVED,Lenovo,Laptops,
+lenovo_loq_15irx9_83dv00vled,LOQ 15IRX9 83DV00VLED,Lenovo,Laptops,
+lenovo_loq_15irx9_gaming,LOQ 15IRX9 Gaming,Lenovo,Laptops,
+lenovo_loq_15irx9_gaming_14th,LOQ 15IRX9 Gaming -14th,Lenovo,Laptops,
+lenovo_loq_15irx9_i7_3050,LOQ 15IRX9 i7 3050,Lenovo,Laptops,
+lenovo_loq_83lk00c9us,LOQ 83LK00C9US,Lenovo,Laptops,
+lenovo_loq_essential,LOQ Essential,Lenovo,Laptops,
+lenovo_loq_essential_15iax9e,LOQ Essential 15IAX9E,Lenovo,Laptops,
+lenovo_loq_essential_15irx11,LOQ Essential 15IRX11,Lenovo,Laptops,
+lenovo_loq_essential_83y90072ed,LOQ Essential 83Y90072ED,Lenovo,Laptops,
+lenovo_loq15iax9_83gs00pdtr,LOQ15IAX9 83GS00PDTR,Lenovo,Laptops,
+lenovo_legion_5,Legion 5,Lenovo,Laptops,
+lenovo_legion_5_15iax10,Legion 5 15IAX10,Lenovo,Laptops,
+lenovo_legion_5_15irx10,Legion 5 15IRX10,Lenovo,Laptops,
+lenovo_legion_5_16irx10,Legion 5 16IRX10,Lenovo,Laptops,
+lenovo_legion_5_16irx9_16_inch_display,Legion 5 16IRX9 16-Inch Display,Lenovo,Laptops,
+lenovo_legion_5_16irx9_gaming,Legion 5 16IRX9 Gaming,Lenovo,Laptops,
+lenovo_legion_pro_7,Legion Pro 7,Lenovo,Laptops,
+lenovo_loq_15iax9_gaming,Loq 15IAX9 Gaming,Lenovo,Laptops,
+lenovo_loq_15irx10_gaming,Loq 15IRX10 Gaming,Lenovo,Laptops,
+lenovo_oem_thinkpad_e14,OEM ThinkPad E14,Lenovo,Laptops,
+lenovo_slim_3,Slim 3,Lenovo,Laptops,
+lenovo_thinkpad_e14_g6,THINKPAD E14 G6,Lenovo,Laptops,
+lenovo_thinkbook_15_g2,ThinkBook 15 G2,Lenovo,Laptops,
+lenovo_thinkbook_15_g2_business,ThinkBook 15 G2 Business,Lenovo,Laptops,
+lenovo_thinkpad_e14,ThinkPad E14,Lenovo,Laptops,
+lenovo_thinkpad_e14_21m7001uad,ThinkPad E14 21M7001UAD,Lenovo,Laptops,
+lenovo_thinkpad_e14_g6_21m7s12000,ThinkPad E14 G6 21M7S12000,Lenovo,Laptops,
+lenovo_thinkpad_e14_g6_ultra_7_155u_32_gbddr5_1tbssd,ThinkPad E14 G6 Ultra 7-155U 32-GBDDR5 1TBSSD,Lenovo,Laptops,
+lenovo_thinkpad_e14_g6_ultra_7_155u_32_gbddr5_512gb_ssd,ThinkPad E14 G6 Ultra 7-155U 32-GBDDR5 512GB SSD,Lenovo,Laptops,
+lenovo_thinkpad_e14_g7,ThinkPad E14 G7,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_2_dos_english_arabic,ThinkPad E14 Gen 2 DOS English/Arabic,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_4_21e300bfgp,ThinkPad E14 Gen 4 21E300BFGP,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_6,ThinkPad E14 Gen 6,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_6_business,ThinkPad E14 Gen 6 Business,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_6_ultra_5_125u_32_gbddr5_1_tbssd_14,"ThinkPad E14 Gen 6 Ultra 5-125U 32-GBDDR5 1 TBSSD 14""",Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_7,ThinkPad E14 Gen 7,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_7_intel,ThinkPad E14 Gen 7 (Intel),Lenovo,Laptops,
+lenovo_thinkpad_e14_gen_7_business,ThinkPad E14 Gen 7 Business,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen4,ThinkPad E14 Gen4,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen4_21e300ajgp,ThinkPad E14 Gen4 21E300AJGP,Lenovo,Laptops,
+lenovo_thinkpad_e14_ultra7_155h,ThinkPad E14 Ultra7 155H,Lenovo,Laptops,
+lenovo_thinkpad_e16,ThinkPad E16,Lenovo,Laptops,
+lenovo_thinkpad_e16_g2_21ma003rge,ThinkPad E16 G2 21MA003RGE,Lenovo,Laptops,
+lenovo_thinkpad_e16_g3,ThinkPad E16 G3,Lenovo,Laptops,
+lenovo_thinkpad_e16_g3_business_ai,ThinkPad E16 G3 Business AI,Lenovo,Laptops,
+lenovo_thinkpad_e16_gen_2,ThinkPad E16 Gen 2,Lenovo,Laptops,
+lenovo_thinkpad_e16_gen_3,ThinkPad E16 Gen 3,Lenovo,Laptops,
+lenovo_thinkpad_e16_gen_3_business,ThinkPad E16 Gen 3 Business,Lenovo,Laptops,
+lenovo_thinkpad_e16_gen2_21ma002utx_ultra7_155h,ThinkPad E16 Gen2 21MA002UTX Ultra7-155H,Lenovo,Laptops,
+lenovo_thinkpad_l15,ThinkPad L15,Lenovo,Laptops,
+lenovo_thinkpad_x1_carbon_ultrabook,ThinkPad X1 Carbon Ultrabook,Lenovo,Laptops,
+lenovo_thinkbook_15,Thinkbook 15,Lenovo,Laptops,
+lenovo_thinkbook_15_g2_itl,Thinkbook 15 G2 ITL,Lenovo,Laptops,
+lenovo_thinkpad_e14_gen6,Thinkpad E14 Gen6,Lenovo,Laptops,
+lenovo_thinkpad_l13_yoga_gen_2,Thinkpad L13 YOGA Gen 2,Lenovo,Laptops,
+lenovo_thinkpad_l15_gen_2,Thinkpad L15 Gen 2,Lenovo,Laptops,
+lenovo_thinkpad_t14s_gen_2,Thinkpad T14S Gen 2,Lenovo,Laptops,
+lenovo_thinkpad_t490s,Thinkpad T490s,Lenovo,Laptops,
+lenovo_thinkpad_x1_yoga_14_inch_display,Thinkpad X1 Yoga 14-Inch Display,Lenovo,Laptops,
+lenovo_thinkpad_x13_gen_2,Thinkpad X13 Gen 2,Lenovo,Laptops,
+lenovo_thinkpad_x280,Thinkpad X280,Lenovo,Laptops,
+lenovo_yoga_7_14iph11,Yoga 7 14IPH11,Lenovo,Laptops,
+lenovo_yoga_7_2_in_1,Yoga 7 2-in-1,Lenovo,Laptops,
+lenovo_yoga_7i_2_in_1,Yoga 7i 2-in-1,Lenovo,Laptops,
+lenovo_yoga_pro_7,Yoga Pro 7,Lenovo,Laptops,
+lenovo_thinkpad,lenovo_thinkpad,Lenovo,Laptops,
+lenovo_unknown,unknown,Lenovo,Laptops,
+msi_claw_8_ai_plus_8_inch,Claw 8 AI+ 8-Inch,MSI,Laptops,
+msi_cyborg,Cyborg,MSI,Laptops,
+msi_cyborg_15,Cyborg 15,MSI,Laptops,
+msi_cyborg_15_a13ve,Cyborg 15 A13VE,MSI,Laptops,
+msi_cyborg_15_a13ve_i7_13620h,Cyborg 15 A13VE i7-13620H,MSI,Laptops,
+msi_cyborg_15_max_c13we,Cyborg 15 Max C13WE,MSI,Laptops,
+msi_cyborg_15_max_c13wf,Cyborg 15 Max C13WF,MSI,Laptops,
+msi_cyborg_15_max_c13wf_020eg,Cyborg 15 Max C13WF-020EG,MSI,Laptops,
+msi_cyborg_15_max_c2we,Cyborg 15 Max C2WE,MSI,Laptops,
+msi_cyborg_15_max_c2wf,Cyborg 15 Max C2WF,MSI,Laptops,
+msi_thin_15_b_13ve,MSI Thin 15 B 13VE,MSI,Laptops,
+msi_vector_16_hx_ai_a2xwhg,MSI Vector 16 HX AI A2XWHG,MSI,Laptops,
+msi_modern_15,Modern 15,MSI,Laptops,
+msi_modern_15_f1mg,Modern 15 F1MG,MSI,Laptops,
+msi_modern_15_f1mg_business,Modern 15 F1MG Business,MSI,Laptops,
+msi_summit_13_ai_plus_evo_a2vmtg,Summit 13 AI+ Evo A2VMTG,MSI,Laptops,
+msi_thin_15_b13ve,Thin 15 B13VE,MSI,Laptops,
+msi_vector_16_hx_ai_a2xwig,VECTOR 16 HX AI A2XWIG,MSI,Laptops,
+msi_vector_16_hx_ai_a2xwig_cpu,Vector 16 HX AI A2XWIG CPU,MSI,Laptops,
+microsoft_surface_pro_10,Microsoft Surface Pro 10,Microsoft,Laptops,
+microsoft_surface,Surface,Microsoft,Laptops,
+microsoft_surface_laptop_13,"Surface Laptop 13""",Microsoft,Laptops,
+microsoft_surface_pro_11_copilot_plus_pc,Surface Pro 11 Copilot+ PC,Microsoft,Laptops,
+microsoft_surface_pro_12,"Surface Pro 12""",Microsoft,Laptops,
+molegar_a156n,A156N,Molegar,Laptops,
+molegar_t156a,T156A,Molegar,Laptops,
+toshiba_portege_x20w_d,Portege X20W-D,Toshiba,Laptops,
+zg_notebook_d1_dual_screen,Notebook D1 Dual Screen,Zg,Laptops,
+apple_refurbished,Refurbished,Apple,Mobile Phones,
+apple_refurbished_iphone_12,Refurbished iPhone 12,Apple,Mobile Phones,
+apple_refurbished_iphone_12_pro,Refurbished iPhone 12 Pro,Apple,Mobile Phones,
+apple_refurbished_iphone_12_pro_max,Refurbished iPhone 12 Pro Max,Apple,Mobile Phones,
+apple_refurbished_iphone_13,Refurbished iPhone 13,Apple,Mobile Phones,
+apple_refurbished_iphone_13_pro,Refurbished iPhone 13 Pro,Apple,Mobile Phones,
+apple_refurbished_iphone_13_pro_max,Refurbished iPhone 13 Pro Max,Apple,Mobile Phones,
+apple_refurbished_iphone_14,Refurbished iPhone 14,Apple,Mobile Phones,
+apple_refurbished_iphone_14_pro,Refurbished iPhone 14 Pro,Apple,Mobile Phones,
+apple_refurbished_iphone_14_pro_max,Refurbished iPhone 14 Pro Max,Apple,Mobile Phones,
+apple_refurbished_iphone_15,Refurbished iPhone 15,Apple,Mobile Phones,
+apple_refurbished_iphone_15_plus,Refurbished iPhone 15 Plus,Apple,Mobile Phones,
+apple_refurbished_iphone_15_pro,Refurbished iPhone 15 Pro,Apple,Mobile Phones,
+apple_refurbished_iphone_15_pro_max,Refurbished iPhone 15 Pro Max,Apple,Mobile Phones,
+apple_refurbished_iphone_16,Refurbished iPhone 16,Apple,Mobile Phones,
+apple_refurbished_iphone_16_pro,Refurbished iPhone 16 Pro,Apple,Mobile Phones,
+apple_refurbished_iphone_16_pro_max,Refurbished iPhone 16 Pro Max,Apple,Mobile Phones,
+apple_upgrade,UPGRADE,Apple,Mobile Phones,
+apple_iphone_11,iPhone 11,Apple,Mobile Phones,
+apple_iphone_13,iPhone 13,Apple,Mobile Phones,
+apple_iphone_14_pro_max,iPhone 14 Pro Max,Apple,Mobile Phones,
+apple_iphone_15,iPhone 15,Apple,Mobile Phones,
+apple_iphone_15_physical,iPhone 15 Physical,Apple,Mobile Phones,
+apple_iphone_15_plus,iPhone 15 Plus,Apple,Mobile Phones,
+apple_iphone_15_plus_physical,iPhone 15 Plus Physical,Apple,Mobile Phones,
+apple_iphone_15_pro,iPhone 15 Pro,Apple,Mobile Phones,
+apple_iphone_16,iPhone 16,Apple,Mobile Phones,
+apple_iphone_16_physical,iPhone 16 Physical,Apple,Mobile Phones,
+apple_iphone_16_plus,iPhone 16 Plus,Apple,Mobile Phones,
+apple_iphone_16_plus_physical,iPhone 16 Plus Physical,Apple,Mobile Phones,
+apple_iphone_16_pro,iPhone 16 Pro,Apple,Mobile Phones,
+apple_iphone_16e,iPhone 16e,Apple,Mobile Phones,
+apple_iphone_16e_physical,iPhone 16e Physical,Apple,Mobile Phones,
+apple_iphone_17,iPhone 17,Apple,Mobile Phones,
+apple_iphone_17_physical,iPhone 17 Physical,Apple,Mobile Phones,
+apple_iphone_17_pro,iPhone 17 Pro,Apple,Mobile Phones,
+apple_iphone_17_pro_max,iPhone 17 Pro Max,Apple,Mobile Phones,
+apple_iphone_17_pro_max_physical,iPhone 17 Pro Max Physical,Apple,Mobile Phones,
+apple_iphone_17_pro_physical,iPhone 17 Pro Physical,Apple,Mobile Phones,
+apple_iphone_17_sage_green,iPhone 17 Sage Green,Apple,Mobile Phones,
+apple_iphone_17e,iPhone 17e,Apple,Mobile Phones,
+apple_iphone_17e_physical,iPhone 17e Physical,Apple,Mobile Phones,
+apple_iphone_18_pro,iPhone 18 Pro,Apple,Mobile Phones,
+apple_iphone_18_pro_max,iPhone 18 Pro Max,Apple,Mobile Phones,
+apple_iphone_18_pro_max_clear_case_with_magsafe,iPhone 18 Pro Max Clear Case with MagSafe,Apple,Mobile Phones,
+apple_iphone_18_pro_max_techwoven_case_with_magsafe,iPhone 18 Pro Max TechWoven Case with MagSafe,Apple,Mobile Phones,
+apple_iphone_air,iPhone Air,Apple,Mobile Phones,
+apple_iphone_duo,iPhone Duo,Apple,Mobile Phones,
+google_pixel_7_pro_6_7in,Pixel 7 Pro 6.7in,Google,Mobile Phones,
+google_pixel_8,Pixel 8,Google,Mobile Phones,
+honor_400_lite_5g,400 Lite 5G,Honor,Mobile Phones,
+honor_400_pro_5g,400 Pro 5G,Honor,Mobile Phones,
+honor_600,600,Honor,Mobile Phones,
+honor_600_5g,600 5G,Honor,Mobile Phones,
+honor_600_lite,600 Lite,Honor,Mobile Phones,
+honor_600_lite_5g,600 Lite 5G,Honor,Mobile Phones,
+honor_600_pro,600 Pro,Honor,Mobile Phones,
+honor_600_pro_5g,600 Pro 5G,Honor,Mobile Phones,
+honor_choice_t10,Choice T10,Honor,Mobile Phones,
+honor_magic_8_pro,Magic 8 Pro,Honor,Mobile Phones,
+honor_magic_v5,Magic V5,Honor,Mobile Phones,
+honor_magic_v6,Magic V6,Honor,Mobile Phones,
+honor_play_20a,Play 20A,Honor,Mobile Phones,
+honor_play20a,Play20A,Honor,Mobile Phones,
+honor_x5c,X5c,Honor,Mobile Phones,
+honor_x5c_plus,X5c Plus,Honor,Mobile Phones,
+honor_x6c,X6c,Honor,Mobile Phones,
+honor_x6e,X6e,Honor,Mobile Phones,
+honor_x7d,X7d,Honor,Mobile Phones,
+honor_x7d_5g,X7d 5G,Honor,Mobile Phones,
+honor_x7e,X7e,Honor,Mobile Phones,
+honor_x7e_plus,X7e Plus,Honor,Mobile Phones,
+honor_x7e_plus_5g,X7e Plus 5G,Honor,Mobile Phones,
+honor_x8,X8,Honor,Mobile Phones,
+honor_x8d,X8d,Honor,Mobile Phones,
+honor_x9b,X9b,Honor,Mobile Phones,
+honor_x9d,X9d,Honor,Mobile Phones,
+honor_x9d_5g,X9d 5G,Honor,Mobile Phones,
+honor_x9e_pro,X9e Pro,Honor,Mobile Phones,
+honor_x9e_pro_5g,X9e Pro 5G,Honor,Mobile Phones,
+honor_x9e_s,X9e S,Honor,Mobile Phones,
+huawei_nova_16s,Nova 16s,Huawei,Mobile Phones,
+huawei_nova_16s_5g,Nova 16s 5G,Huawei,Mobile Phones,
+huawei_nova_16s_pro,Nova 16s Pro,Huawei,Mobile Phones,
+huawei_nova_16s_pro_5g,Nova 16s Pro 5G,Huawei,Mobile Phones,
+huawei_nova_y74,Nova Y74,Huawei,Mobile Phones,
+huawei_nova_13_pro,nova 13 Pro,Huawei,Mobile Phones,
+huawei_nova_14i,nova 14i,Huawei,Mobile Phones,
+huawei_nova_15_max,nova 15 Max,Huawei,Mobile Phones,
+huawei_nova_16s_pro_5g_plus,nova 16s Pro 5G+,Huawei,Mobile Phones,
+infinix_gt_30_pro,GT 30 Pro,Infinix,Mobile Phones,
+infinix_gt_30_pro_5g,GT 30 Pro 5G,Infinix,Mobile Phones,
+infinix_gt_50_pro,GT 50 Pro,Infinix,Mobile Phones,
+infinix_gt_50_pro_with_earbuds_cooling_fan_and_cover,GT 50 Pro with Earbuds Cooling Fan And Cover,Infinix,Mobile Phones,
+infinix_gt30_pro,GT30 pro,Infinix,Mobile Phones,
+infinix_hot_60_5g_plus,HOT 60 5G+,Infinix,Mobile Phones,
+infinix_hot_60,Hot 60,Infinix,Mobile Phones,
+infinix_hot_60_5g,Hot 60 5G,Infinix,Mobile Phones,
+infinix_hot_60_pro,Hot 60 Pro,Infinix,Mobile Phones,
+infinix_hot_60_pro_plus,Hot 60 Pro+,Infinix,Mobile Phones,
+infinix_hot_60_pro_plus_with_earbuds,Hot 60 Pro+ With Earbuds,Infinix,Mobile Phones,
+infinix_hot_60i,Hot 60i,Infinix,Mobile Phones,
+infinix_hot_70,Hot 70,Infinix,Mobile Phones,
+infinix_hot_70_dynamic_shine_design,Hot 70 Dynamic Shine Design,Infinix,Mobile Phones,
+infinix_note_50s_5g_plus,NOTE 50S 5G+,Infinix,Mobile Phones,
+infinix_note_60_plus_5g,NOTE 60 +5G,Infinix,Mobile Phones,
+infinix_note_50_s,Note 50 S,Infinix,Mobile Phones,
+infinix_note_50s,Note 50S,Infinix,Mobile Phones,
+infinix_note_50s_5g,Note 50S 5G,Infinix,Mobile Phones,
+infinix_note_60,Note 60,Infinix,Mobile Phones,
+infinix_note_60_5g,Note 60 5G,Infinix,Mobile Phones,
+infinix_note_60_6_78_inch,Note 60 6.78-inch,Infinix,Mobile Phones,
+infinix_note_60_pro,Note 60 Pro,Infinix,Mobile Phones,
+infinix_note_60_pro_5g_x6878,Note 60 Pro 5G X6878,Infinix,Mobile Phones,
+infinix_note_edge,Note Edge,Infinix,Mobile Phones,
+infinix_note_edge_5g,Note Edge 5G,Infinix,Mobile Phones,
+infinix_note_edge_5g_curved,Note Edge 5G Curved,Infinix,Mobile Phones,
+infinix_smart_10,Smart 10,Infinix,Mobile Phones,
+infinix_smart_20,Smart 20,Infinix,Mobile Phones,
+infinix_smart_20_hd,Smart 20 HD,Infinix,Mobile Phones,
+infinix_smart_20_middle_east_edition,Smart 20 Middle East Edition,Infinix,Mobile Phones,
+infinix_smart_20_x6840b,Smart 20 X6840B,Infinix,Mobile Phones,
+itel_2160,2160,Itel,Mobile Phones,
+itel_2165,2165,Itel,Mobile Phones,
+itel_a100c_android_14_unisoc_t7100_3gb,A100C Android 14 Unisoc T7100 3GB,Itel,Mobile Phones,
+itel_a100c,A100c,Itel,Mobile Phones,
+itel_a100c_blaze_blue_2_plus,A100c Blaze Blue 2+,Itel,Mobile Phones,
+itel_a100c_pure_black_2_plus,A100c Pure Black 2+,Itel,Mobile Phones,
+itel_a100c_silk_green_2_plus,A100c Silk Green 2+,Itel,Mobile Phones,
+itel_a100c_titanium_gold_2_plus,A100c titanium Gold 2+,Itel,Mobile Phones,
+itel_a200_plus,A200 Plus,Itel,Mobile Phones,
+itel_a50,A50,Itel,Mobile Phones,
+itel_a50c,A50C,Itel,Mobile Phones,
+itel_a70,A70,Itel,Mobile Phones,
+itel_a80,A80,Itel,Mobile Phones,
+itel_a90,A90,Itel,Mobile Phones,
+itel_p55,P55,Itel,Mobile Phones,
+itel_it2160,iT2160,Itel,Mobile Phones,
+itel_it2160_1_77_inch,it2160-1.77-inch,Itel,Mobile Phones,
+itel_it2165,it2165,Itel,Mobile Phones,
+motorola_defy_satellite_link,Defy Satellite Link,Motorola,Mobile Phones,
+motorola_edge_50_fusion,Edge 50 Fusion,Motorola,Mobile Phones,
+motorola_moto_g56,Moto G56,Motorola,Mobile Phones,
+nokia_105,105,Nokia,Mobile Phones,
+nokia_105_4th_edition,105 4Th Edition,Nokia,Mobile Phones,
+nokia_105_black_mobile,105 Black Mobile,Nokia,Mobile Phones,
+nokia_105_ta_1416_ds_in,105 TA-1416 DS in,Nokia,Mobile Phones,
+nokia_106,106,Nokia,Mobile Phones,
+nokia_106_ta_1564,106 TA-1564,Nokia,Mobile Phones,
+nokia_106_4_mb_ram,106-4 MB RAM,Nokia,Mobile Phones,
+nokia_108,108,Nokia,Mobile Phones,
+nokia_108_ta_1627,108 TA-1627,Nokia,Mobile Phones,
+nokia_108_ta_1627_ds,108 TA-1627 DS,Nokia,Mobile Phones,
+nokia_108_ta_1654_ds_gcc,108 TA-1654 DS GCC,Nokia,Mobile Phones,
+nokia_110,110,Nokia,Mobile Phones,
+nokia_110_2023,110 2023,Nokia,Mobile Phones,
+nokia_110_power_ta_1751_ds,110 POWER TA-1751 DS,Nokia,Mobile Phones,
+nokia_110_power_keypad_phone,110 Power Keypad Phone,Nokia,Mobile Phones,
+nokia_110_power_y2026,110 Power Y2026,Nokia,Mobile Phones,
+nokia_125,125,Nokia,Mobile Phones,
+nokia_125_black_2024_4_mb_ram_4_mb,125 Black 2024 4 MB RAM 4 MB,Nokia,Mobile Phones,
+nokia_125_black_4mb_2g,125 Black 4MB 2G,Nokia,Mobile Phones,
+nokia_125_white_4mb_2g,125 White 4MB 2G,Nokia,Mobile Phones,
+nokia_130,130,Nokia,Mobile Phones,
+nokia_130_cell_phone,130 Cell Phone,Nokia,Mobile Phones,
+nokia_130_mobile,130 Mobile,Nokia,Mobile Phones,
+nokia_150,150,Nokia,Mobile Phones,
+nokia_210,210,Nokia,Mobile Phones,
+nokia_216,216,Nokia,Mobile Phones,
+nokia_235_ta_1614_ds_nena1_64_mb_ram,235 TA-1614 DS NENA1 64 MB RAM,Nokia,Mobile Phones,
+nokia_2720_flip,2720 Flip,Nokia,Mobile Phones,
+nokia_2720_flip_2g,2720 Flip 2G,Nokia,Mobile Phones,
+nokia_2720_fold,2720 Fold,Nokia,Mobile Phones,
+nokia_3210,3210,Nokia,Mobile Phones,
+nokia_3310,3310,Nokia,Mobile Phones,
+nokia_5310,5310,Nokia,Mobile Phones,
+nokia_5710_xa,5710 XA,Nokia,Mobile Phones,
+nokia_6300,6300,Nokia,Mobile Phones,
+nokia_6310,6310,Nokia,Mobile Phones,
+nokia_6310_phone_with_8_mb_ram_and_16_mb_internal_memory_in_black_color,6310 Phone With 8 MB RAM And 16 MB Internal Memory In Black Color,Nokia,Mobile Phones,
+nokia_6310_black_8mb_ram_16mb,6310- Black- 8MB RAM 16MB,Nokia,Mobile Phones,
+nokia_all_new_105,All-new 105,Nokia,Mobile Phones,
+nokia_c2,C2,Nokia,Mobile Phones,
+nokia_g10,G10,Nokia,Mobile Phones,
+nokia_mobile_105,Mobile 105,Nokia,Mobile Phones,
+nokia_mobile_106,Mobile 106,Nokia,Mobile Phones,
+nokia_mobile_150,Mobile 150,Nokia,Mobile Phones,
+nokia_mobile_210,Mobile 210,Nokia,Mobile Phones,
+nokia_mobile_2720_flip,Mobile 2720 Flip,Nokia,Mobile Phones,
+nokia_mobile_6310,Mobile 6310,Nokia,Mobile Phones,
+nokia_mobile_6310_black_color,Mobile 6310 Black Color,Nokia,Mobile Phones,
+nothing_phone,Phone,Nothing,Mobile Phones,
+nothing_phone_3a_pro,Phone 3a Pro,Nothing,Mobile Phones,
+nubia_blade_v70_design,Blade V70 Design,Nubia,Mobile Phones,
+nubia_zte_nubia_a36,ZTE Nubia A36,Nubia,Mobile Phones,
+oppo_a16k,A16K,Oppo,Mobile Phones,
+oppo_a2_pro_6_7_5g_phone_12gb,A2 Pro 6.7'' 5G Phone 12Gb,Oppo,Mobile Phones,
+oppo_a3,A3,Oppo,Mobile Phones,
+oppo_a6,A6,Oppo,Mobile Phones,
+oppo_a6_5g,A6 5G,Oppo,Mobile Phones,
+oppo_a6_pro,A6 Pro,Oppo,Mobile Phones,
+oppo_a6t_5g_6_128_grystal_blue,A6T 5G 6 * 128 GRYSTAL BLUE,Oppo,Mobile Phones,
+oppo_a6t_5g_6_128_grystal_violet,A6T 5G 6 * 128 GRYSTAL VIOLET,Oppo,Mobile Phones,
+oppo_a6t,A6t,Oppo,Mobile Phones,
+oppo_a6x,A6x,Oppo,Mobile Phones,
+oppo_a6x_5g,A6x 5G,Oppo,Mobile Phones,
+oppo_a7_pro,A7 Pro,Oppo,Mobile Phones,
+oppo_a7_pro_5g,A7 Pro 5G,Oppo,Mobile Phones,
+oppo_a76,A76,Oppo,Mobile Phones,
+oppo_a78,A78,Oppo,Mobile Phones,
+oppo_a79,A79,Oppo,Mobile Phones,
+oppo_find_x10,Find X10,Oppo,Mobile Phones,
+oppo_find_x10_5g,Find X10 5G,Oppo,Mobile Phones,
+oppo_find_x10_pro_max,Find X10 Pro Max,Oppo,Mobile Phones,
+oppo_find_x10_pro_max_5g,Find X10 Pro Max 5G,Oppo,Mobile Phones,
+oppo_reno_15_5g_12_256,RENO 15 5G 12 * 256,Oppo,Mobile Phones,
+oppo_reno_15_5g_12_512,RENO 15 5G 12 * 512,Oppo,Mobile Phones,
+oppo_reno_16_5g_12,RENO 16 5G 12 *,Oppo,Mobile Phones,
+oppo_reno_16f_5g_12,RENO 16F 5G 12 *,Oppo,Mobile Phones,
+oppo_reno_16f_5g_8,RENO 16F 5G 8 *,Oppo,Mobile Phones,
+oppo_reno_11,Reno 11,Oppo,Mobile Phones,
+oppo_reno_11_5g,Reno 11 5G,Oppo,Mobile Phones,
+oppo_reno_12f_5g,Reno 12F 5G,Oppo,Mobile Phones,
+oppo_reno_15,Reno 15,Oppo,Mobile Phones,
+oppo_reno_15_5g,Reno 15 5G,Oppo,Mobile Phones,
+oppo_reno_15f,Reno 15F,Oppo,Mobile Phones,
+oppo_reno_15f_5g,Reno 15F 5G,Oppo,Mobile Phones,
+oppo_reno_15f_aurora_blue_phone,Reno 15F Aurora Blue Phone,Oppo,Mobile Phones,
+oppo_reno_16,Reno 16,Oppo,Mobile Phones,
+oppo_reno_16_5g,Reno 16 5G,Oppo,Mobile Phones,
+oppo_reno_16_5g_smart_phone,Reno 16 5G Smart Phone,Oppo,Mobile Phones,
+oppo_reno_16_pro_5g,Reno 16 Pro 5G,Oppo,Mobile Phones,
+oppo_reno_16f,Reno 16F,Oppo,Mobile Phones,
+oppo_reno_6_5g,Reno 6 5G,Oppo,Mobile Phones,
+oppo_reno_8_t_5g,Reno 8 T 5G,Oppo,Mobile Phones,
+oppo_reno_8t,Reno 8T,Oppo,Mobile Phones,
+oppo_reno11,Reno11,Oppo,Mobile Phones,
+oppo_reno11_5g_12_256,Reno11 5G 12-256,Oppo,Mobile Phones,
+oppo_reno12,Reno12,Oppo,Mobile Phones,
+oppo_reno14_f_5g,Reno14 F 5G,Oppo,Mobile Phones,
+oppo_reno15,Reno15,Oppo,Mobile Phones,
+oppo_reno15_f,Reno15 F,Oppo,Mobile Phones,
+oppo_reno15_f_5g,Reno15 F 5G,Oppo,Mobile Phones,
+oppo_reno15_f_5g_8gb,Reno15 F 5G 8GB,Oppo,Mobile Phones,
+oppo_reno15_pro,Reno15 Pro,Oppo,Mobile Phones,
+oppo_reno16,Reno16,Oppo,Mobile Phones,
+oppo_reno16_5g,Reno16 5G,Oppo,Mobile Phones,
+oppo_reno16_f,Reno16 F,Oppo,Mobile Phones,
+oppo_reno16_f_5g,Reno16 F 5G,Oppo,Mobile Phones,
+oppo_reno8t,Reno8T,Oppo,Mobile Phones,
+realme_11,11,Realme,Mobile Phones,
+realme_13_pro_plus_5g,13 Pro+ 5G,Realme,Mobile Phones,
+realme_14_5g,14 5G,Realme,Mobile Phones,
+realme_14_pro,14 Pro,Realme,Mobile Phones,
+realme_14t_5g,14T 5G,Realme,Mobile Phones,
+realme_15,15,Realme,Mobile Phones,
+realme_15_pro,15 Pro,Realme,Mobile Phones,
+realme_15_pro_5g,15 Pro 5G,Realme,Mobile Phones,
+realme_15t,15T,Realme,Mobile Phones,
+realme_15t_5g,15T 5G,Realme,Mobile Phones,
+realme_16,16,Realme,Mobile Phones,
+realme_16_5g,16 5G,Realme,Mobile Phones,
+realme_16_pro,16 Pro,Realme,Mobile Phones,
+realme_16_pro_5g,16 Pro 5G,Realme,Mobile Phones,
+realme_16_pro_plus_5g,16 Pro+ 5G,Realme,Mobile Phones,
+realme_c100,C100,Realme,Mobile Phones,
+realme_c100_with_free_gift,C100 with free gift,Realme,Mobile Phones,
+realme_c100i,C100i,Realme,Mobile Phones,
+realme_c100x,C100x,Realme,Mobile Phones,
+realme_c21_y,C21 Y,Realme,Mobile Phones,
+realme_c21y,C21Y,Realme,Mobile Phones,
+realme_c30s_2g,C30S 2G,Realme,Mobile Phones,
+realme_c30s,C30s,Realme,Mobile Phones,
+realme_c53,C53,Realme,Mobile Phones,
+realme_c65,C65,Realme,Mobile Phones,
+realme_c71,C71,Realme,Mobile Phones,
+realme_c75,C75,Realme,Mobile Phones,
+realme_c75x,C75X,Realme,Mobile Phones,
+realme_c85,C85,Realme,Mobile Phones,
+realme_c85_pro,C85 Pro,Realme,Mobile Phones,
+realme_c85_pro_with_free_gift,C85 pro with free gift,Realme,Mobile Phones,
+realme_c85_with_free_gift,C85 with free gift,Realme,Mobile Phones,
+realme_c85pro,C85Pro,Realme,Mobile Phones,
+realme_narzo_50a,Narzo 50A,Realme,Mobile Phones,
+realme_narzo_50i_prime,Narzo 50i Prime,Realme,Mobile Phones,
+realme_note_60x,Note 60x,Realme,Mobile Phones,
+realme_note_70,Note 70,Realme,Mobile Phones,
+realme_note60x,Note60X,Realme,Mobile Phones,
+realme_note70,Note70,Realme,Mobile Phones,
+samsung_a07s,A07s,Samsung,Mobile Phones,
+samsung_a08,A08,Samsung,Mobile Phones,
+samsung_a57,A57,Samsung,Mobile Phones,
+samsung_corded_type_c_earphones,Corded Type-C Earphones,Samsung,Mobile Phones,
+samsung_galaxy,Galaxy,Samsung,Mobile Phones,
+samsung_galaxy_a03_core,Galaxy A03 Core,Samsung,Mobile Phones,
+samsung_galaxy_a04s,Galaxy A04s,Samsung,Mobile Phones,
+samsung_galaxy_a07,Galaxy A07,Samsung,Mobile Phones,
+samsung_galaxy_a07s,Galaxy A07s,Samsung,Mobile Phones,
+samsung_galaxy_a08,Galaxy A08,Samsung,Mobile Phones,
+samsung_galaxy_a15,Galaxy A15,Samsung,Mobile Phones,
+samsung_galaxy_a16,Galaxy A16,Samsung,Mobile Phones,
+samsung_galaxy_a17,Galaxy A17,Samsung,Mobile Phones,
+samsung_galaxy_a17_5g,Galaxy A17 5G,Samsung,Mobile Phones,
+samsung_galaxy_a18,Galaxy A18,Samsung,Mobile Phones,
+samsung_galaxy_a26_5g,Galaxy A26 5G,Samsung,Mobile Phones,
+samsung_galaxy_a27,Galaxy A27,Samsung,Mobile Phones,
+samsung_galaxy_a27_5g,Galaxy A27 5G,Samsung,Mobile Phones,
+samsung_galaxy_a34,Galaxy A34,Samsung,Mobile Phones,
+samsung_galaxy_a35,Galaxy A35,Samsung,Mobile Phones,
+samsung_galaxy_a36_5g,Galaxy A36 5G,Samsung,Mobile Phones,
+samsung_galaxy_a37,Galaxy A37,Samsung,Mobile Phones,
+samsung_galaxy_a37_5g,Galaxy A37 5G,Samsung,Mobile Phones,
+samsung_galaxy_a53,Galaxy A53,Samsung,Mobile Phones,
+samsung_galaxy_a53_5g,Galaxy A53 5G,Samsung,Mobile Phones,
+samsung_galaxy_a56_5g,Galaxy A56 5G,Samsung,Mobile Phones,
+samsung_galaxy_a57,Galaxy A57,Samsung,Mobile Phones,
+samsung_galaxy_a57_5g,Galaxy A57 5G,Samsung,Mobile Phones,
+samsung_galaxy_a73,Galaxy A73,Samsung,Mobile Phones,
+samsung_galaxy_m33,Galaxy M33,Samsung,Mobile Phones,
+samsung_galaxy_m34,Galaxy M34,Samsung,Mobile Phones,
+samsung_galaxy_m55,Galaxy M55,Samsung,Mobile Phones,
+samsung_galaxy_m55_5g,Galaxy M55 5G,Samsung,Mobile Phones,
+samsung_galaxy_s25,Galaxy S25,Samsung,Mobile Phones,
+samsung_galaxy_s25_fe,Galaxy S25 FE,Samsung,Mobile Phones,
+samsung_galaxy_s25_ultra,Galaxy S25 Ultra,Samsung,Mobile Phones,
+samsung_galaxy_s25_plus,Galaxy S25+,Samsung,Mobile Phones,
+samsung_galaxy_s26,Galaxy S26,Samsung,Mobile Phones,
+samsung_galaxy_s26_fe,Galaxy S26 FE,Samsung,Mobile Phones,
+samsung_galaxy_s26_plus,Galaxy S26 Plus,Samsung,Mobile Phones,
+samsung_galaxy_s26_ultra,Galaxy S26 Ultra,Samsung,Mobile Phones,
+samsung_galaxy_z_flip_8,Galaxy Z Flip 8,Samsung,Mobile Phones,
+samsung_galaxy_z_fold_7,Galaxy Z Fold 7,Samsung,Mobile Phones,
+samsung_galaxy_z_fold_8,Galaxy Z Fold 8,Samsung,Mobile Phones,
+samsung_galaxy_z_fold_8_ultra,Galaxy Z Fold 8 Ultra,Samsung,Mobile Phones,
+samsung_galaxy_z_fold6,Galaxy Z Fold6,Samsung,Mobile Phones,
+samsung_galaxy_z_fold8,Galaxy Z Fold8,Samsung,Mobile Phones,
+samsung_galaxy_z_fold8_ultra,Galaxy Z Fold8 Ultra,Samsung,Mobile Phones,
+samsung_metro_b350e,Metro B350E,Samsung,Mobile Phones,
+samsung_piton_b310e,Piton B310E,Samsung,Mobile Phones,
+samsung_sm_b310e_keypad_keypad,SM-B310E Keypad Keypad,Samsung,Mobile Phones,
+samsung_sm_b315e,SM-B315E,Samsung,Mobile Phones,
+tecno_camon_40,Camon 40,Tecno,Mobile Phones,
+tecno_camon_40_pro,Camon 40 Pro,Tecno,Mobile Phones,
+tecno_camon_40_pro_5g,Camon 40 Pro 5G,Tecno,Mobile Phones,
+tecno_camon_40_pro_5g_powered,Camon 40 Pro 5G Powered,Tecno,Mobile Phones,
+tecno_camon_50_ultra,Camon 50 Ultra,Tecno,Mobile Phones,
+tecno_camon_50_ultra_5g,Camon 50 Ultra 5G,Tecno,Mobile Phones,
+tecno_spark_20_pro_plus,Spark 20 Pro Plus,Tecno,Mobile Phones,
+tecno_spark_30,Spark 30,Tecno,Mobile Phones,
+tecno_spark_30_kl6,Spark 30 KL6,Tecno,Mobile Phones,
+tecno_spark_40_pro,Spark 40 Pro,Tecno,Mobile Phones,
+tecno_spark_50,Spark 50,Tecno,Mobile Phones,
+tecno_spark_go_2_cellular_phone,Spark GO 2 Cellular Phone,Tecno,Mobile Phones,
+tecno_spark_go_2,Spark Go 2,Tecno,Mobile Phones,
+tecno_spark_go_3,Spark Go 3,Tecno,Mobile Phones,
+tecno_spark_go3,Spark Go3,Tecno,Mobile Phones,
+tecno_spark_silm_ram8gb,Spark Silm RAM8GB,Tecno,Mobile Phones,
+tecno_spark_slim,Spark Slim,Tecno,Mobile Phones,
+vivo_v25e,V25e,Vivo,Mobile Phones,
+vivo_v30_5g,V30 5G,Vivo,Mobile Phones,
+vivo_v50_lite,V50 Lite,Vivo,Mobile Phones,
+vivo_v60,V60,Vivo,Mobile Phones,
+vivo_v60_lite,V60 Lite,Vivo,Mobile Phones,
+vivo_v70,V70,Vivo,Mobile Phones,
+vivo_v70_5g,V70 5G,Vivo,Mobile Phones,
+vivo_v70_fe,V70 FE,Vivo,Mobile Phones,
+vivo_v80,V80,Vivo,Mobile Phones,
+vivo_v80_5g,V80 5G,Vivo,Mobile Phones,
+vivo_x300_fe,X300 FE,Vivo,Mobile Phones,
+vivo_x300_ultra,X300 Ultra,Vivo,Mobile Phones,
+vivo_y04,Y04,Vivo,Mobile Phones,
+vivo_y05,Y05,Vivo,Mobile Phones,
+vivo_y05e,Y05e,Vivo,Mobile Phones,
+vivo_y11d,Y11d,Vivo,Mobile Phones,
+vivo_y19s_pro,Y19s Pro,Vivo,Mobile Phones,
+vivo_y21,Y21,Vivo,Mobile Phones,
+vivo_y21_5g,Y21 5G,Vivo,Mobile Phones,
+vivo_y21d,Y21d,Vivo,Mobile Phones,
+vivo_y27s,Y27s,Vivo,Mobile Phones,
+vivo_y31,Y31,Vivo,Mobile Phones,
+vivo_y31d,Y31D,Vivo,Mobile Phones,
+vivo_y500,Y500,Vivo,Mobile Phones,
+xiaomi_17t,17T,Xiaomi,Mobile Phones,
+xiaomi_17t_5g,17T 5G,Xiaomi,Mobile Phones,
+xiaomi_17t_pro,17T Pro,Xiaomi,Mobile Phones,
+xiaomi_17t_pro_5g,17T Pro 5G,Xiaomi,Mobile Phones,
+xiaomi_mi_poco_c71_with_free_gift_mi_redmi_box,MI Poco C71 With Free Gift MI REDMI BOX,Xiaomi,Mobile Phones,
+xiaomi_poco_c71,POCO C71,Xiaomi,Mobile Phones,
+xiaomi_poco_c85,POCO C85,Xiaomi,Mobile Phones,
+xiaomi_poco_f8_pro,POCO F8 Pro,Xiaomi,Mobile Phones,
+xiaomi_poco_f8_pro_5g,POCO F8 Pro 5G,Xiaomi,Mobile Phones,
+xiaomi_poco_f8_ultra,POCO F8 Ultra,Xiaomi,Mobile Phones,
+xiaomi_poco_x7,POCO X7,Xiaomi,Mobile Phones,
+xiaomi_poco_x7_pro,POCO X7 Pro,Xiaomi,Mobile Phones,
+xiaomi_poco_x8_pro,POCO X8 Pro,Xiaomi,Mobile Phones,
+xiaomi_poco_x8_pro_5g_with,POCO X8 Pro 5G with,Xiaomi,Mobile Phones,
+xiaomi_poco_x8_pro_max,POCO X8 Pro Max,Xiaomi,Mobile Phones,
+xiaomi_poco_x8_pro_5g,Poco X8 PRO 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_10,REDMI 10,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17_pro_max_5g,REDMI Note 17 Pro Max 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_13c,Redmi 13C,Xiaomi,Mobile Phones,
+xiaomi_redmi_15,Redmi 15,Xiaomi,Mobile Phones,
+xiaomi_redmi_15c,Redmi 15C,Xiaomi,Mobile Phones,
+xiaomi_redmi_15c_5g,Redmi 15C 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_17,Redmi 17,Xiaomi,Mobile Phones,
+xiaomi_redmi_17_5g,Redmi 17 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_17_note,Redmi 17 Note,Xiaomi,Mobile Phones,
+xiaomi_redmi_a5,Redmi A5,Xiaomi,Mobile Phones,
+xiaomi_redmi_a7,Redmi A7,Xiaomi,Mobile Phones,
+xiaomi_redmi_a7_pro,Redmi A7 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_10_pro,Redmi Note 10 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_11_pro_plus_5g,Redmi Note 11 Pro Plus 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_11_pro_volte,Redmi Note 11 Pro Volte,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_12_pro,Redmi Note 12 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_12s,Redmi Note 12S,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_14_pro,Redmi Note 14 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_14_pro_plus_5g,Redmi Note 14 Pro+ 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15,Redmi Note 15,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15_5g,Redmi Note 15 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15_pro,Redmi Note 15 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15_pro_5g,Redmi Note 15 Pro 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15_pro_plus,Redmi Note 15 Pro+,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_15_pro_plus_5g,Redmi Note 15 Pro+ 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17,Redmi Note 17,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17_5g,Redmi Note 17 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17_pro,Redmi Note 17 Pro,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17_pro_5g,Redmi Note 17 Pro 5G,Xiaomi,Mobile Phones,
+xiaomi_redmi_note_17_pro_max,Redmi Note 17 Pro Max,Xiaomi,Mobile Phones,
+asus_14_in_dual_oled_foldable,14 In-Dual OLED Foldable,ASUS,Monitors,
+asus_15_6_in_4k_proart,15.6 In-4K-ProArt,ASUS,Monitors,
+asus_15_6_in_fhd,15.6 In-FHD,ASUS,Monitors,
+asus_15_6_in_fhd_144hz,15.6 In-FHD-144Hz,ASUS,Monitors,
+asus_15_6_in_fhd_touch,15.6 In-FHD-Touch,ASUS,Monitors,
+asus_16_in_fhd_touch_battery,16 In-FHD-Touch Battery,ASUS,Monitors,
+asus_16_in_wuxga,16 In-WUXGA,ASUS,Monitors,
+asus_24_in_200hz_fhd,24 In-200Hz-FHD,ASUS,Monitors,
+asus_24_in_240hz_fhd,24 In-240Hz-FHD,ASUS,Monitors,
+asus_24_in_270hz_fhd,24 In-270Hz-FHD,ASUS,Monitors,
+asus_24_in_610hz_fhd,24 In-610Hz-FHD,ASUS,Monitors,
+asus_25_in_380hz_fhd,25 In-380Hz-FHD,ASUS,Monitors,
+asus_27_in_120hz_fhd,27 In-120Hz-FHD,ASUS,Monitors,
+asus_27_in_240hz_4k,27 In-240Hz-4K,ASUS,Monitors,
+asus_27_in_240hz_fhd,27 In-240Hz-FHD,ASUS,Monitors,
+asus_27_in_240hz_qhd,27 In-240Hz-QHD,ASUS,Monitors,
+asus_27_in_280hz_qhd,27 In-280Hz-QHD,ASUS,Monitors,
+asus_27_in_360hz_qhd,27 In-360Hz-QHD,ASUS,Monitors,
+asus_27_in_380hz_fhd,27 In-380Hz-FHD,ASUS,Monitors,
+asus_27_in_540hz_qhd,27 In-540Hz-QHD,ASUS,Monitors,
+asus_32_in_240hz_4k_qd_oled,32 In-240Hz-4K QD-OLED,ASUS,Monitors,
+asus_32_in_240hz_4k_woled,32 In-240Hz-4K WOLED,ASUS,Monitors,
+asus_34_in_240hz_wqhd,34 In-240Hz-WQHD,ASUS,Monitors,
+asus_42641,42641,ASUS,Monitors,
+asus_90lm05l1_b01k71,90LM05L1-B01K71,ASUS,Monitors,
+asus_90lm08e0_b01k70,90LM08E0-B01K70,ASUS,Monitors,
+asus_90lm09p1_b01370,90LM09P1-B01370,ASUS,Monitors,
+asus_90lm09q1_b01170,90LM09Q1-B01170,ASUS,Monitors,
+asus_90lm0b30_b02971,90LM0B30-B02971,ASUS,Monitors,
+asus_90lm0bh0_b01171,90LM0BH0-B01171,ASUS,Monitors,
+asus_90lm0bm0_b01371,90LM0BM0-B01371,ASUS,Monitors,
+asus_90lm0c50_b01971,90LM0C50-B01971,ASUS,Monitors,
+asus_asus,ASUS,ASUS,Monitors,
+asus_tuf_gaming_vg249qm5a,ASUS TUF Gaming VG249QM5A,ASUS,Monitors,
+asus_airvision_m1_glasses,AirVision M1 Glasses,ASUS,Monitors,
+asus_mb16ahg,MB16AHG,ASUS,Monitors,
+asus_mb16amt,MB16AMT,ASUS,Monitors,
+asus_monitor,MONITOR,ASUS,Monitors,
+asus_pa279crv,PA279CRV,ASUS,Monitors,
+asus_pa328qv,PA328QV,ASUS,Monitors,
+asus_rog_strix_xg27aqm,ROG Strix XG27AQM,ASUS,Monitors,
+asus_va249hg,VA249HG,ASUS,Monitors,
+asus_vg249qm5a_j,VG249QM5A-J,ASUS,Monitors,
+asus_vg279qm5a_j,VG279QM5A-J,ASUS,Monitors,
+asus_vg27aql5a,VG27AQL5A,ASUS,Monitors,
+asus_vg32vqm5b,VG32VQM5B,ASUS,Monitors,
+asus_vg34wql5a,VG34WQL5A,ASUS,Monitors,
+asus_vu249cfe_m,VU249CFE-M,ASUS,Monitors,
+asus_vy279hg2,VY279HG2,ASUS,Monitors,
+asus_xg27ucdmg,XG27UCDMG,ASUS,Monitors,
+asus_zenscreen_mb16ncg,ZenScreen MB16NCG,ASUS,Monitors,
+benq_27_4k_glossy,"27"" 4K Glossy",BenQ,Monitors,
+benq_27_4k_matte,"27"" 4K Matte",BenQ,Monitors,
+benq_27_5k_glossy,"27"" 5K Glossy",BenQ,Monitors,
+benq_2k_qhd_500hz,2K QHD 500Hz,BenQ,Monitors,
+benq_32_4k_glossy,"32"" 4K Glossy",BenQ,Monitors,
+benq_32_4k_matte,"32"" 4K Matte",BenQ,Monitors,
+benq_4k_uhd_240hz,4K UHD 240Hz,BenQ,Monitors,
+benq_9h_ljplb_qbe,9H.LJPLB.QBE,BenQ,Monitors,
+benq_ex271qm,BenQ EX271QM,BenQ,Monitors,
+benq_ew270q,EW270Q,BenQ,Monitors,
+benq_ex251,EX251,BenQ,Monitors,
+benq_ex271,EX271,BenQ,Monitors,
+benq_ex271q,EX271Q,BenQ,Monitors,
+benq_ex271qmz,EX271QMZ,BenQ,Monitors,
+benq_ex271qp,EX271QP,BenQ,Monitors,
+benq_ex271qz,EX271QZ,BenQ,Monitors,
+benq_ex271uz,EX271UZ,BenQ,Monitors,
+benq_ex321uz,EX321UZ,BenQ,Monitors,
+benq_gw2486tc,GW2486TC,BenQ,Monitors,
+benq_gw2490,GW2490,BenQ,Monitors,
+benq_gw2491,GW2491,BenQ,Monitors,
+benq_gw2786tc,GW2786TC,BenQ,Monitors,
+benq_gw2790,GW2790,BenQ,Monitors,
+benq_gw2791,GW2791,BenQ,Monitors,
+benq_gw3290qt,GW3290QT,BenQ,Monitors,
+benq_ma270u,MA270U,BenQ,Monitors,
+benq_ma270up,MA270UP,BenQ,Monitors,
+benq_ma320u,MA320U,BenQ,Monitors,
+benq_ma320up,MA320UP,BenQ,Monitors,
+benq_mobiuz,MOBIUZ,BenQ,Monitors,
+benq_pd3205u,PD3205U,BenQ,Monitors,
+benq_qhd_100hz,QHD 100Hz,BenQ,Monitors,
+benq_qhd_200hz,QHD 200Hz,BenQ,Monitors,
+benq_xl2540x_plus,XL2540X+,BenQ,Monitors,
+benq_xl2546x_plus,XL2546X+,BenQ,Monitors,
+benq_xl2566x_plus,XL2566X+,BenQ,Monitors,
+benq_xl2586x_plus,XL2586X+,BenQ,Monitors,
+benq_zowie_xl2586x,ZOWIE XL2586X,BenQ,Monitors,
+benq_zowie_xl2586x_plus,Zowie Xl2586X+,BenQ,Monitors,
+dahua_lm25_e241a,LM25-E241A,Dahua,Monitors,
+dahua_lm27_e34ay,LM27-E34AY,Dahua,Monitors,
+dahua_lm30_e330ca,LM30-E330CA,Dahua,Monitors,
+dahua_lm32_e33oca,LM32-E33OCA,Dahua,Monitors,
+dell_00408bauxxb013vepg3w,00408BAUXXB013VEPG3W,Dell,Monitors,
+dell_00408bauxxb075zclssq,00408BAUXXB075ZCLSSQ,Dell,Monitors,
+dell_00413bauxxb075npqsm6,00413BAUXXB075NPQSM6,Dell,Monitors,
+dell_00417bauxxb07f8xzn69,00417BAUXXB07F8XZN69,Dell,Monitors,
+dell_188_13776873_17,188.13776873.17,Dell,Monitors,
+dell_188_19022643_17,188.19022643.17,Dell,Monitors,
+dell_188_50792677_17,188.50792677.17,Dell,Monitors,
+dell_188_57982128_17,188.57982128.17,Dell,Monitors,
+dell_210_afzr,210-AFZR,Dell,Monitors,
+dell_210_azyz_p2722h,210-AZYZ/P2722H,Dell,Monitors,
+dell_210_bdeg,210-BDEG,Dell,Monitors,
+dell_48_69840049_17,48.69840049.17,Dell,Monitors,
+dell_asus,ASUS,Dell,Monitors,
+dell_b07fdnts33,B07FDNTS33,Dell,Monitors,
+dell_business_series,Business Series,Dell,Monitors,
+dell_e2020h,DELL-E2020H,Dell,Monitors,
+dell_e2220h,DELL-E2220H,Dell,Monitors,
+dell_p2018h,DELL-P2018H,Dell,Monitors,
+dell_p2219h,DELL-P2219H,Dell,Monitors,
+dell_se2419hr,DELL-SE2419HR,Dell,Monitors,
+dell_dell,Dell,Dell,Monitors,
+dell_22,Dell 22,Dell,Monitors,
+dell_e2225h_monitor,Dell E2225H Monitor,Dell,Monitors,
+dell_e2422hn,Dell E2422HN,Dell,Monitors,
+dell_e_series_e2016hv,E-series E2016HV,Dell,Monitors,
+dell_e1916h,E1916H,Dell,Monitors,
+dell_e1916hv,E1916HV,Dell,Monitors,
+dell_e1916he,E1916He,Dell,Monitors,
+dell_e1916he_black,E1916He-Black,Dell,Monitors,
+dell_e1920h,E1920H,Dell,Monitors,
+dell_e2216h,E2216H,Dell,Monitors,
+dell_e2222h,E2222H,Dell,Monitors,
+dell_e2225hm,E2225HM,Dell,Monitors,
+dell_e2423hn,E2423HN,Dell,Monitors,
+dell_e2425h,E2425H,Dell,Monitors,
+dell_e2425hm,E2425HM,Dell,Monitors,
+dell_e2425hsm,E2425HSM,Dell,Monitors,
+dell_e2723h,E2723H,Dell,Monitors,
+dell_e2725h,E2725H,Dell,Monitors,
+dell_e2725hm,E2725HM,Dell,Monitors,
+dell_gaming_monitor_26,Gaming Monitor-26,Dell,Monitors,
+dell_mtdel118,MTDEL118,Dell,Monitors,
+dell_monitor_6,Monitor-6,Dell,Monitors,
+dell_p_series,P Series,Dell,Monitors,
+dell_p1424h,P1424H,Dell,Monitors,
+dell_p1913,P1913,Dell,Monitors,
+dell_p2012h,P2012H,Dell,Monitors,
+dell_p24_series,P24 Series,Dell,Monitors,
+dell_p2422h,P2422H,Dell,Monitors,
+dell_p2424ht,P2424HT,Dell,Monitors,
+dell_p2425,P2425,Dell,Monitors,
+dell_p2425h,P2425H,Dell,Monitors,
+dell_p2425he,P2425HE,Dell,Monitors,
+dell_p2426h,P2426H,Dell,Monitors,
+dell_p2722h,P2722H,Dell,Monitors,
+dell_p2725h,P2725H,Dell,Monitors,
+dell_p2726h,P2726H,Dell,Monitors,
+dell_p3424we,P3424WE,Dell,Monitors,
+dell_s2425h,S2425H,Dell,Monitors,
+dell_s2425hsm,S2425HSM,Dell,Monitors,
+dell_s2725h,S2725H,Dell,Monitors,
+dell_se2219h,SE2219H,Dell,Monitors,
+dell_se2225h,SE2225H,Dell,Monitors,
+dell_se2225hm,SE2225HM,Dell,Monitors,
+dell_se2425h,SE2425H,Dell,Monitors,
+dell_se2425hg,SE2425HG,Dell,Monitors,
+dell_se2425hm,SE2425HM,Dell,Monitors,
+dell_se2426hs,SE2426HS,Dell,Monitors,
+dell_se2725h,SE2725H,Dell,Monitors,
+dell_se2725hg,SE2725HG,Dell,Monitors,
+dell_se2725hm,SE2725HM,Dell,Monitors,
+dell_se2726hs,SE2726HS,Dell,Monitors,
+dell_ultrasharp,UltraSharp,Dell,Monitors,
+dell_viewsonic,Viewsonic,Dell,Monitors,
+hp_453d2as_a2n,453D2AS#A2N,HP,Monitors,
+hp_e202,E202,HP,Monitors,
+hp_le1901wi,LE1901WI,HP,Monitors,
+hp_lv2011,LV2011,HP,Monitors,
+hp_monitors_5,Monitors-5,HP,Monitors,
+hp_omen_27s,Omen 27s,HP,Monitors,
+hp_omen_32x,Omen 32x,HP,Monitors,
+hp_p19b,P19B,HP,Monitors,
+j5_create_jtsa3012,JTSA3012,J5 Create,Monitors,
+j5_create_j5create_ergonomic_monitor_mount_with_dock_support_17_to_32_jtsa301,j5create_ Ergonomic Monitor Mount with Dock Support 17 to 32_ JTSA301,J5 Create,Monitors,
+j5_create_j5create_stand_monitor_mount_support_17_to_32_jtsa101,j5create_ Stand Monitor Mount Support 17 to 32_ JTSA101,J5 Create,Monitors,
+lg_34gp63a_b,34GP63A B,LG,Monitors,
+lg_27up850n_w,LG-27UP850N-W,LG,Monitors,
+lenovo_27q_10,27Q-10,Lenovo,Monitors,
+lenovo_27q_11,27Q-11,Lenovo,Monitors,
+lenovo_27u_10,27U-10,Lenovo,Monitors,
+lenovo_32q_2c,32Q-2c,Lenovo,Monitors,
+lenovo_66e4uac1wl,66E4UAC1WL,Lenovo,Monitors,
+lenovo_66f1gac1eu,66F1GAC1EU,Lenovo,Monitors,
+lenovo_66fcgac2uk,66FCGAC2UK,Lenovo,Monitors,
+lenovo_67b4gac1eu,67B4GAC1EU,Lenovo,Monitors,
+lenovo_67b5gac1eu,67B5GAC1EU,Lenovo,Monitors,
+lenovo_67b8gacbeu,67B8GACBEU,Lenovo,Monitors,
+lenovo_67c8gac1eu,67C8GAC1EU,Lenovo,Monitors,
+lenovo_67d4gac3eu,67D4GAC3EU,Lenovo,Monitors,
+lenovo_67dekac1eu,67DEKAC1EU,Lenovo,Monitors,
+lenovo_67edgac1eu,67EDGAC1EU,Lenovo,Monitors,
+lenovo_68c2kac1eu,68C2KAC1EU,Lenovo,Monitors,
+lenovo_68c4gac4eu,68C4GAC4EU,Lenovo,Monitors,
+lenovo_68c5gac4eu,68C5GAC4EU,Lenovo,Monitors,
+lenovo_68cdkac1eu,68CDKAC1EU,Lenovo,Monitors,
+lenovo_68f6gacbeu,68F6GACBEU,Lenovo,Monitors,
+lenovo_68f9gac4eu,68F9GAC4EU,Lenovo,Monitors,
+lenovo_g27c_30,G27c-30,Lenovo,Monitors,
+lenovo_l24_4c,L24-4C,Lenovo,Monitors,
+lenovo_l24_4e,L24-4e,Lenovo,Monitors,
+lenovo_l24i_4a,L24i-4A,Lenovo,Monitors,
+lenovo_l27_4c,L27-4C,Lenovo,Monitors,
+lenovo_legion_27q_10_oled_67e1gac1eu,Legion 27Q-10 OLED (67E1GAC1EU),Lenovo,Monitors,
+lenovo_legion_27u_10,Legion 27U-10,Lenovo,Monitors,
+lenovo_legion_32q_2c_68f5gacbeu,Legion 32Q-2c (68F5GACBEU),Lenovo,Monitors,
+lenovo_legion_pro_27q_10,Legion Pro 27Q-10,Lenovo,Monitors,
+lenovo_legion_pro_32ud_10,Legion Pro 32UD-10,Lenovo,Monitors,
+lenovo_legion_r27i_30,Legion R27i 30,Lenovo,Monitors,
+lenovo_legion_y27f30,Legion Y27f30,Lenovo,Monitors,
+lenovo_l16_68f4uac1wl,Lenovo L16 (68F4UAC1WL),Lenovo,Monitors,
+lenovo_l22_4e,Lenovo L22-4e,Lenovo,Monitors,
+lenovo_l24_4r,Lenovo L24-4R,Lenovo,Monitors,
+lenovo_l27_4r,Lenovo L27-4R,Lenovo,Monitors,
+lenovo_l27_4e,Lenovo L27-4e,Lenovo,Monitors,
+lenovo_loq_24_10,Lenovo LOQ 24-10,Lenovo,Monitors,
+lenovo_loq_27_10,Lenovo LOQ 27-10,Lenovo,Monitors,
+lenovo_legion_25_10,Lenovo Legion 25-10,Lenovo,Monitors,
+lenovo_legion_27_10,Lenovo Legion 27-10,Lenovo,Monitors,
+lenovo_legion_27_2c,Lenovo Legion 27-2C,Lenovo,Monitors,
+lenovo_legion_27q_10,Lenovo Legion 27Q-10,Lenovo,Monitors,
+lenovo_legion_r25i_30,Lenovo Legion R25i-30,Lenovo,Monitors,
+lenovo_legion_y25_30,Lenovo Legion Y25-30,Lenovo,Monitors,
+lenovo_legion_pro_34wd_10,Lenovo® Legion™ Pro 34WD-10,Lenovo,Monitors,
+lenovo_r25i_30,R25i-30,Lenovo,Monitors,
+lenovo_r27fc_30,R27fc-30,Lenovo,Monitors,
+lenovo_r27i_30,R27i-30,Lenovo,Monitors,
+lenovo_r27qc_30,R27qc-30,Lenovo,Monitors,
+lenovo_r32qc_30,R32qc-30,Lenovo,Monitors,
+lenovo_r45w_30,R45w-30,Lenovo,Monitors,
+lenovo_thinkvision_e20_30,ThinkVision E20-30,Lenovo,Monitors,
+lenovo_thinkvision_s22_4e,ThinkVision S22-4e,Lenovo,Monitors,
+lenovo_thinkvision_s27_4e,ThinkVision S27-4e,Lenovo,Monitors,
+lenovo_y27_30,Y27-30,Lenovo,Monitors,
+lenovo_y34wz_30,Y34wz-30,Lenovo,Monitors,
+msi_269287,269287,MSI,Monitors,
+msi_3ce4,3CE4,MSI,Monitors,
+msi_9s6_3dd41m_018,9S6-3DD41M-018,MSI,Monitors,
+msi_9s6_3pb4ch_060,9S6-3PB4CH-060,MSI,Monitors,
+msi_mag_255pxf,MAG 255PXF,MSI,Monitors,
+msi_mag_272f_x24,MAG 272F X24,MSI,Monitors,
+msi_mag_272qp_qd_oled_x50,MAG 272QP QD-OLED X50,MSI,Monitors,
+msi_mag_274f,MAG 274F,MSI,Monitors,
+msi_mag_276cf_e20,MAG 276CF E20,MSI,Monitors,
+msi_mag_276cxf,MAG 276CXF,MSI,Monitors,
+msi_mag_325cqrxf_e2,MAG 325CQRXF E2,MSI,Monitors,
+msi_md272xpw,MD272XPW,MSI,Monitors,
+msi_mp273,MP273,MSI,Monitors,
+msi_mag_32c6x,MSI MAG 32C6X,MSI,Monitors,
+msi_mag_255xf,MSI mag 255XF,MSI,Monitors,
+msi_pro_mp225,PRO MP225,MSI,Monitors,
+msi_pro_mp225_e12vl,PRO MP225 E12VL,MSI,Monitors,
+msi_pro_mp242_e14a,PRO MP242 E14A,MSI,Monitors,
+msi_pro_mp242p,PRO MP242P,MSI,Monitors,
+msi_pro_mp243l_e14,PRO MP243L E14,MSI,Monitors,
+msi_pro_mp273_e14a,PRO MP273 E14A,MSI,Monitors,
+msi_pro_mp273ap,PRO MP273AP,MSI,Monitors,
+msi_pro_mp273w_e14a,PRO MP273W E14A,MSI,Monitors,
+msi_pro_mp275pg_e14,PRO MP275PG E14,MSI,Monitors,
+msi_pro_mp275w_e2,PRO MP275W E2,MSI,Monitors,
+msi_promp225,PROMP225,MSI,Monitors,
+msi_promp245pge14,PROMP245PGE14,MSI,Monitors,
+msi_promp273we14a,PROMP273WE14A,MSI,Monitors,
+msi_promp275e2,PROMP275E2,MSI,Monitors,
+msi_pro_mp273a,Pro MP273A,MSI,Monitors,
+msi_promp165e6,ProMP165E6,MSI,Monitors,
+magicraven_4k_portable_gaming_monitor,4K Portable Gaming Monitor,Magicraven,Monitors,
+magicraven_mgpm_156_1080_60_t_au,MGPM-156-1080-60-T-AU,Magicraven,Monitors,
+magicraven_mgpm_15601,MGPM-15601,Magicraven,Monitors,
+magicraven_mgpm_161002,MGPM-161002,Magicraven,Monitors,
+magicraven_mgpm_161003,MGPM-161003,Magicraven,Monitors,
+magicraven_mgpm_18_2k_144_ae,MGPM-18-2K-144-AE,Magicraven,Monitors,
+magicraven_mrlse_141,MRLSE-141,Magicraven,Monitors,
+magicraven_portable_monitor,Portable Monitor,Magicraven,Monitors,
+magicraven_unknown,unknown,Magicraven,Monitors,
+philips_16b1p3302_00,16B1P3302/00,Philips,Monitors,
+philips_221b8lheb_00,221B8LHEB/00,Philips,Monitors,
+philips_221v8,221V8,Philips,Monitors,
+philips_222b1tc_00,222B1TC/00,Philips,Monitors,
+philips_222s9jml,222S9JML,Philips,Monitors,
+philips_242s9jml,242S9JML,Philips,Monitors,
+philips_24b1u5301h_00,24B1U5301H/00,Philips,Monitors,
+philips_24b2g5301_00,24B2G5301/00,Philips,Monitors,
+philips_24b2n3200jh,24B2N3200JH,Philips,Monitors,
+philips_24b2n4200,24B2N4200,Philips,Monitors,
+philips_24b2u3301,24B2U3301,Philips,Monitors,
+philips_24b2u3301d,24B2U3301D,Philips,Monitors,
+philips_24b2u3301h,24B2U3301H,Philips,Monitors,
+philips_24b2u4301,24B2U4301,Philips,Monitors,
+philips_24b2u4301h,24B2U4301H,Philips,Monitors,
+philips_24e1n1100a_00,24E1N1100A/00,Philips,Monitors,
+philips_24e1n1300a,24E1N1300A,Philips,Monitors,
+philips_24e1n1300am,24E1N1300AM,Philips,Monitors,
+philips_24e2g2200,24E2G2200,Philips,Monitors,
+philips_24e2n1100lb,24E2N1100LB,Philips,Monitors,
+philips_24m1n3200z,24M1N3200Z,Philips,Monitors,
+philips_24m2n3200a,24M2N3200A,Philips,Monitors,
+philips_24m2n3200fq,24M2N3200FQ,Philips,Monitors,
+philips_24m2n3200pf,24M2N3200PF,Philips,Monitors,
+philips_25m2n3200w_00,25M2N3200W/00,Philips,Monitors,
+philips_272e1ca,272E1CA,Philips,Monitors,
+philips_278b1_00,278B1/00,Philips,Monitors,
+philips_27b2g5601_00,27B2G5601/00,Philips,Monitors,
+philips_27b2n2100,27B2N2100,Philips,Monitors,
+philips_27b2n3500j,27B2N3500J,Philips,Monitors,
+philips_27b2n4500,27B2N4500,Philips,Monitors,
+philips_27b2u4601,27B2U4601,Philips,Monitors,
+philips_27b2u4601h,27B2U4601H,Philips,Monitors,
+philips_27e1n1300am,27E1N1300AM,Philips,Monitors,
+philips_27e1n1600ae,27E1N1600AE,Philips,Monitors,
+philips_27e1n1600am,27E1N1600AM,Philips,Monitors,
+philips_27e1n5600he_00,27E1N5600HE/00,Philips,Monitors,
+philips_27e2g2200,27E2G2200,Philips,Monitors,
+philips_27e2n1500l,27E2N1500L,Philips,Monitors,
+philips_27e2n2500_00,27E2N2500/00,Philips,Monitors,
+philips_27m1c5500vl_00,27M1C5500VL/00,Philips,Monitors,
+philips_27m1n5200pa_00,27M1N5200PA/00,Philips,Monitors,
+philips_27m1n5500u,27M1N5500U,Philips,Monitors,
+philips_27m2c5200w_00,27M2C5200W/00,Philips,Monitors,
+philips_27m2c5201l,27M2C5201L,Philips,Monitors,
+philips_27m2c5501_00,27M2C5501/00,Philips,Monitors,
+philips_27m2n3200a,27M2N3200A,Philips,Monitors,
+philips_27m2n3200nf,27M2N3200NF,Philips,Monitors,
+philips_27m2n3200s,27M2N3200S,Philips,Monitors,
+philips_27m2n3500am,27M2N3500AM,Philips,Monitors,
+philips_27m2n3500nf,27M2N3500NF,Philips,Monitors,
+philips_27m2n3500nl,27M2N3500NL,Philips,Monitors,
+philips_27m2n3500pa,27M2N3500PA,Philips,Monitors,
+philips_27m2n3500pf,27M2N3500PF,Philips,Monitors,
+philips_27m2n3501pa,27M2N3501PA,Philips,Monitors,
+philips_27m2n6501l,27M2N6501L,Philips,Monitors,
+philips_27m2n8500,27M2N8500,Philips,Monitors,
+philips_27m2n8500_00,27M2N8500/00,Philips,Monitors,
+philips_328b1_00,328B1/00,Philips,Monitors,
+philips_32e1n1800la,32E1N1800LA,Philips,Monitors,
+philips_32e1n3500,32E1N3500,Philips,Monitors,
+philips_32m2c3500l,32M2C3500L,Philips,Monitors,
+philips_345b1c_00,345B1C/00,Philips,Monitors,
+philips_34m2c6500am,34M2C6500AM,Philips,Monitors,
+philips_34m2c8600,34M2C8600,Philips,Monitors,
+philips_49m2c8900,49M2C8900,Philips,Monitors,
+philips_559m1ryv_00,559M1RYV/00,Philips,Monitors,
+philips_consumer_models,Consumer Models,Philips,Monitors,
+philips_evnia_24m2n3201pl,Evnia 24M2N3201PL,Philips,Monitors,
+philips_evnia_27m2n5500,Evnia 27M2N5500,Philips,Monitors,
+philips_evnia_32m2c3500l,Evnia 32M2C3500L,Philips,Monitors,
+philips_monitor,Monitor,Philips,Monitors,
+philips_241v8aw_00,Philips 241V8AW/00,Philips,Monitors,
+philips_24m2n3200pa_69,Philips 24M2N3200PA/69,Philips,Monitors,
+philips_24m2n3200pf_69,Philips 24M2N3200PF/69,Philips,Monitors,
+philips_271v8aw,Philips 271V8AW,Philips,Monitors,
+philips_27e1n1300ae,Philips 27E1N1300AE,Philips,Monitors,
+philips_evnia_25m2n5200u,Philips Evnia 25M2N5200U,Philips,Monitors,
+redragon_gm24x5ips,GM24X5IPS,Redragon,Monitors,
+redragon_gm27x5ips,GM27X5IPS,Redragon,Monitors,
+redragon_gmk_913_universal_multi_monitor_extender,GMK 913 Universal Multi-Monitor Extender,Redragon,Monitors,
+samsung_27_inch_odyssey_g5_gaming_monitor_with_1000r_curved_screen,27 inch odyssey g5 gaming monitor with 1000r curved screen,Samsung,Monitors,
+samsung_75hz_qhd,75Hz-QHD,Samsung,Monitors,
+samsung_g9_g952,G9 G952,Samsung,Monitors,
+samsung_gaming_monitor,Gaming Monitor,Samsung,Monitors,
+samsung_lc27g55tqbmxeg,LC27G55TQBMXEG,Samsung,Monitors,
+samsung_lc32g55tqwmxzn,LC32G55TQWMXZN,Samsung,Monitors,
+samsung_led_sams_ls49ag950nmxzn,LED-SAMS-LS49AG950NMXZN,Samsung,Monitors,
+samsung_lf27t350fhmxeg,LF27T350FHMXEG,Samsung,Monitors,
+samsung_lh43qmcepgcxen,LH43QMCEPGCXEN,Samsung,Monitors,
+samsung_ls24a600ucwxxl,LS24A600UCWXXL,Samsung,Monitors,
+samsung_ls24f320gauxen,LS24F320GAUXEN,Samsung,Monitors,
+samsung_ls24f330eauxen,LS24f330EAUXEN,Samsung,Monitors,
+samsung_ls25bg402emxue,LS25BG402EMXUE,Samsung,Monitors,
+samsung_ls27cg552emxue,LS27CG552EMXUE,Samsung,Monitors,
+samsung_ls27dg502euxen,LS27DG502EUXEN,Samsung,Monitors,
+samsung_ls27dg600suxen,LS27DG600SUXEN,Samsung,Monitors,
+samsung_ls27f320gaexxy,LS27F320GAEXXY,Samsung,Monitors,
+samsung_ls27f320gauxen,LS27F320GAUXEN,Samsung,Monitors,
+samsung_ls27fg502emxue,LS27FG502EMXUE,Samsung,Monitors,
+samsung_ls27fg532emxue,LS27FG532EMXUE,Samsung,Monitors,
+samsung_ls27fg602smxue,LS27FG602SMXUE,Samsung,Monitors,
+samsung_ls27fg900xmxue,LS27FG900XMXUE,Samsung,Monitors,
+samsung_ls27hg314emxue,LS27HG314EMXUE,Samsung,Monitors,
+samsung_ls27hg612smxue,LS27HG612SMXUE,Samsung,Monitors,
+samsung_ls32cg552emxeg,LS32CG552EMXEG,Samsung,Monitors,
+samsung_ls32cg552emxue,LS32CG552EMXUE,Samsung,Monitors,
+samsung_ls32cg552euxen,LS32CG552EUXEN,Samsung,Monitors,
+samsung_ls32dg502euxen,LS32DG502EUXEN,Samsung,Monitors,
+samsung_ls32dg802smxue,LS32DG802SMXUE,Samsung,Monitors,
+samsung_ls55cg970nuxen,LS55CG970NUXEN,Samsung,Monitors,
+samsung_monitor,Monitor,Samsung,Monitors,
+samsung_odyssey,Odyssey,Samsung,Monitors,
+samsung_odyssey_g5,Odyssey G5,Samsung,Monitors,
+samsung_odyssey_g5_32,"Odyssey G5 32""",Samsung,Monitors,
+samsung_odyssey_g5_dg502,Odyssey G5 DG502,Samsung,Monitors,
+samsung_odyssey_g3_24,Odyssey-G3-24,Samsung,Monitors,
+samsung_qm55c,QM55C,Samsung,Monitors,
+samsung_s24d302gau,S24D302GAU,Samsung,Monitors,
+samsung_s24f320gau,S24F320GAU,Samsung,Monitors,
+samsung_s27d302gauxen,S27D302GAUXEN,Samsung,Monitors,
+samsung_s27f320gau,S27F320GAU,Samsung,Monitors,
+samsung_s3_s30gd,S3 S30GD,Samsung,Monitors,
+samsung_s30gd,S30GD,Samsung,Monitors,
+samsung_s32cg552em,S32CG552EM,Samsung,Monitors,
+samsung_s32gf,S32GF,Samsung,Monitors,
+samsung_s7_series,S7 Series,Samsung,Monitors,
+samsung_27_inch_odyssey_g5,SAMSUNG 27-Inch Odyssey G5,Samsung,Monitors,
+samsung_essential_s32gf_24,"Samsung Essential S32GF 24""",Samsung,Monitors,
+samsung_odyssey_neo_g9,Samsung Odyssey Neo G9,Samsung,Monitors,
+samsung_ua32j4303,UA32J4303,Samsung,Monitors,
+samsung_viewfinity_s6,ViewFinity S6,Samsung,Monitors,
+samsung_wa75f,WA75F,Samsung,Monitors,
+samsung_yg01010000719,YG01010000719,Samsung,Monitors,
+unknown_azur_iii,AZUR-III,Unknown,Monitors,
+v2com_14_inch_triple_laptop_screen_extender_s2,14 inch Triple Laptop Screen Extender S2,V2com,Monitors,
+v2com_p4_15_6_inch_portable_screen_extender,P4 15.6 inch Portable Screen Extender,V2com,Monitors,
+v2com_s6_15_6_triple_portable_screen_extender,S6 15.6″ Triple Portable Screen Extender,V2com,Monitors,
+v2com_w3_15_6_quad_laptop_screen_extender,W3 15.6” Quad Laptop Screen Extender,V2com,Monitors,
+view_sonic_va2718_sh,VA2718-sh,View Sonic,Monitors,
+view_sonic_vp2788_5k,VP2788-5K,View Sonic,Monitors,
+view_sonic_vx27g1_hd,VX27G1-HD,View Sonic,Monitors,
+view_sonic_xg2409,XG2409,View Sonic,Monitors,
+viewsonic_1440p,1440P,ViewSonic,Monitors,
+viewsonic_lcd_monitor_vx2776_sh,LCD Monitor-VX2776-SH,ViewSonic,Monitors,
+viewsonic_va2406_h_2,VA2406 H 2,ViewSonic,Monitors,
+viewsonic_va24e1_h,VA24E1-H,ViewSonic,Monitors,
+viewsonic_va2708_4k_mhd,VA2708-4K-MHD,ViewSonic,Monitors,
+viewsonic_va2718_sh_2,VA2718 SH 2,ViewSonic,Monitors,
+viewsonic_vp2756_2k,VP2756-2K,ViewSonic,Monitors,
+viewsonic_vp2788_5k,VP2788-5K,ViewSonic,Monitors,
+viewsonic_vx2425_hd_pro_vs20535,VX2425-HD-PRO/ VS20535,ViewSonic,Monitors,
+viewsonic_vx2479_hd_pro,VX2479-HD-PRO,ViewSonic,Monitors,
+viewsonic_vx2479a,VX2479A,ViewSonic,Monitors,
+viewsonic_vx2479a_hd_pro,VX2479A-HD-PRO,ViewSonic,Monitors,
+viewsonic_vx24g1_hd,VX24G1-HD,ViewSonic,Monitors,
+viewsonic_vx2728_2k,VX2728-2K,ViewSonic,Monitors,
+viewsonic_vx2728j,VX2728J,ViewSonic,Monitors,
+viewsonic_vx2728j_2k,VX2728J-2K,ViewSonic,Monitors,
+viewsonic_vx2779a,VX2779A,ViewSonic,Monitors,
+viewsonic_vx2779a_hd_pro,VX2779A-HD-PRO,ViewSonic,Monitors,
+viewsonic_vx27g1_hd,VX27G1-HD,ViewSonic,Monitors,
+viewsonic_vx3219_2k_pro_2,VX3219-2K PRO 2,ViewSonic,Monitors,
+viewsonic_va2432h_61_cm,Viewsonic VA2432H 61 cm,ViewSonic,Monitors,
+viewsonic_va2710_mh,Viewsonic Va2710 Mh,ViewSonic,Monitors,
+viewsonic_xg251g,XG251G,ViewSonic,Monitors,
+viewsonic_xg2709,XG2709,ViewSonic,Monitors,
+viewsonic_xg2737,XG2737,ViewSonic,Monitors,
+viewsonic_xg321ug,XG321UG,ViewSonic,Monitors,
+xiaomi_a27qi,A27Qi,Xiaomi,Monitors,
+xiaomi_a27i,A27i,Xiaomi,Monitors,
+xiaomi_bhr4510gl,BHR4510GL,Xiaomi,Monitors,
+xiaomi_c34wqba_rggl,C34WQBA-RGGL,Xiaomi,Monitors,
+xiaomi_ela5345eu,ELA5345EU,Xiaomi,Monitors,
+xiaomi_ela5375eu,ELA5375EU,Xiaomi,Monitors,
+xiaomi_ela5444eu,ELA5444EU,Xiaomi,Monitors,
+xiaomi_ela5454eu,ELA5454EU,Xiaomi,Monitors,
+xiaomi_ela5585eu,ELA5585EU,Xiaomi,Monitors,
+xiaomi_g24i,G24i,Xiaomi,Monitors,
+xiaomi_g24i_2026,G24i 2026,Xiaomi,Monitors,
+xiaomi_g27qi,G27Qi,Xiaomi,Monitors,
+xiaomi_g27i,G27i,Xiaomi,Monitors,
+xiaomi_g27i_2026_p27fda_rggl,G27i 2026 (P27FDA‑RGGL),Xiaomi,Monitors,
+xiaomi_mi_computer_monitor_light_bar_hanging_lamp,Mi Computer Monitor Light Bar Hanging Lamp,Xiaomi,Monitors,
+xiaomi_p24fda_ragl,P24FDA-RAGL,Xiaomi,Monitors,
+xiaomi_p24fda_rggl_mi,P24FDA-RGGL-MI,Xiaomi,Monitors,
+xiaomi_p27fba_ragl,P27FBA-RAGL,Xiaomi,Monitors,
+xiaomi_p27qca_ragl,P27QCA-RAGL,Xiaomi,Monitors,
+xiaomi_gaming_monitor_g24i,Xiaomi Gaming Monitor G24i,Xiaomi,Monitors,
+xiaomi_gaming_monitor_g27i,Xiaomi Gaming Monitor G27i,Xiaomi,Monitors,
+xiaomi_monitor,Xiaomi Monitor,Xiaomi,Monitors,
+xiaomi_monitor_a24i,Xiaomi Monitor A24i,Xiaomi,Monitors,
+aimery_active_stylus_pen_for_iphone_android_ipad_ipad_pro_air_mini,Active Stylus Pen for iPhone/Android/iPad/iPad Pro/Air/Mini,Aimery,Styli,
+aimery_stylus_pen,Stylus Pen,Aimery,Styli,
+anker_a7139p31,A7139P31,Anker,Styli,
+anker_a7139p51,A7139P51,Anker,Styli,
+anker_a7166,A7166,Anker,Styli,
+anker_a7166621,A7166621,Anker,Styli,
+anker_a7166671,A7166671,Anker,Styli,
+anker_pencil_drawing_stylus_pen,Pencil Drawing Stylus Pen,Anker,Styli,
+apple_eco_stylus_mag_001,Eco-stylus-mag-001,Apple,Styli,
+apple_ecosystem_stylus,Ecosystem Stylus,Apple,Styli,
+apple_pencil,Pencil,Apple,Styli,
+apple_pencil_2nd_gen,Pencil 2nd Gen,Apple,Styli,
+apple_pencil_pro,Pencil Pro,Apple,Styli,
+apple_pencil_usb_c,Pencil USB-C,Apple,Styli,
+dell_b07d6sfb7c,B07D6SFB7C,Dell,Styli,
+dell_pn350m_bk,PN350M-BK,Dell,Styli,
+dell_pn557w,PN557W,Dell,Styli,
+devia_mp63a,MP63A,Devia,Styli,
+esr_6b015a,6B015A,ESR,Styli,
+esr_6c0030101,6C0030101,ESR,Styli,
+esr_6c0040101,6C0040101,ESR,Styli,
+esr_6c006,6C006,ESR,Styli,
+esr_a16,A16,ESR,Styli,
+esr_active_stylus_pen_for_touch_screens,Active Stylus Pen for Touch Screens,ESR,Styli,
+esr_geo_digital_ipad_pencil,Geo Digital iPad Pencil,ESR,Styli,
+esr_geo_digital_ipad_pencil_findmy,Geo Digital iPad Pencil Findmy,ESR,Styli,
+esr_stylus_pen,Stylus Pen,ESR,Styli,
+esr_tsajhbq11,TSAJHBQ11,ESR,Styli,
+esr_tsdf7g505,TSDF7G505,ESR,Styli,
+esr_tsdf7g506,TSDF7G506,ESR,Styli,
+ecosystem_2_in_1_stylus_pen,2-in-1 Stylus Pen,Ecosystem,Styli,
+ecosystem_a16,A16,Ecosystem,Styli,
+ecosystem_es_2in1_bw,Es-2in1-bw,Ecosystem,Styli,
+google_ga00209,GA00209,Google,Styli,
+google_leaf5c,Leaf5c,Google,Styli,
+hp_3v2x4aa,3V2X4AA,HP,Styli,
+hp_kp835,KP835,HP,Styli,
+honor_5504abap,5504ABAP,Honor,Styli,
+honor_choice_amork_pencil_lite,CHOICE Amork Pencil Lite,Honor,Styli,
+honor_mal_hp01,MAL-HP01,Honor,Styli,
+joyroom_bp560,BP560,Joyroom,Styli,
+joyroom_bp560s,BP560s,Joyroom,Styli,
+joyroom_bp561,BP561,Joyroom,Styli,
+joyroom_dr01,DR01,Joyroom,Styli,
+joyroom_jr_bp_560,JR - Bp 560,Joyroom,Styli,
+joyroom_jr_bp560,JR-BP560,Joyroom,Styli,
+joyroom_jr_bp560_silver,JR-BP560 Silver,Joyroom,Styli,
+joyroom_jr_bp560_with_glove,JR-BP560 With Glove,Joyroom,Styli,
+joyroom_jr_bp560s,JR-BP560S,Joyroom,Styli,
+joyroom_jr_bp561,JR-BP561,Joyroom,Styli,
+joyroom_jr_dr01,JR-DR01,Joyroom,Styli,
+joyroom_jr_dr01_pto_pas,JR-DR01-PTO-PAS,Joyroom,Styli,
+joyroom_jr_k12,JR-K12,Joyroom,Styli,
+joyroom_jr_k12_black,JR-K12 BLACK,Joyroom,Styli,
+joyroom_jr_k12_white,JR-K12 WHITE,Joyroom,Styli,
+joyroom_jr_k811,JR-K811,Joyroom,Styli,
+joyroom_jr_x15,JR-X15,Joyroom,Styli,
+joyroom_jr_x15_pro,JR-X15 Pro,Joyroom,Styli,
+joyroom_jr_x9s,JR-X9S,Joyroom,Styli,
+joyroom_jr_k12_pro,Jr-k12 Pro,Joyroom,Styli,
+joyroom_jr_x9s_pro,Jr-x9s Pro,Joyroom,Styli,
+joyroom_ss9001,SS9001,Joyroom,Styli,
+joyroom_stylus_pen,Stylus Pen,Joyroom,Styli,
+joyroom_universal_precision_disc_stylus_pen_for_touchscreens,Universal Precision Disc Stylus Pen for Touchscreens,Joyroom,Styli,
+lenovo_bp16,BP16,Lenovo,Styli,
+lenovo_bp17,BP17,Lenovo,Styli,
+lenovo_bp17_bl,BP17-BL,Lenovo,Styli,
+lenovo_bp19,BP19,Lenovo,Styli,
+lenovo_bp21,BP21,Lenovo,Styli,
+lenovo_gx80u45010,GX80U45010,Lenovo,Styli,
+lenovo_bp28,LENOVO BP28,Lenovo,Styli,
+microsoft_8wv_00008,8WV-00008,Microsoft,Styli,
+microsoft_8x2_00005,8X2-00005,Microsoft,Styli,
+next_store_nx_013368435210,NX-013368435210,Next Store,Styli,
+next_store_nx_01428,NX-01428,Next Store,Styli,
+next_store_nx_08654210,NX-08654210,Next Store,Styli,
+next_store_nx_999777779,NX-999777779,Next Store,Styli,
+porodo_universal_smart_pencil_with_touch_switch,Universal Smart Pencil with Touch Switch,Porodo,Styli,
+samsung_aimery,Aimery,Samsung,Styli,
+samsung_ej_ps928bbegeu,EJ-PS928BBEGEU,Samsung,Styli,
+samsung_ej_ps928byegww,EJ-PS928BYEGWW,Samsung,Styli,
+samsung_ej_ps938bbeguj,EJ-PS938BBEGUJ,Samsung,Styli,
+samsung_ej_ps938bbegww,EJ-PS938BBEGWW,Samsung,Styli,
+samsung_ej_ps938bjeguj,EJ-PS938BJEGUJ,Samsung,Styli,
+samsung_ej_ps938bjegww,EJ-PS938BJEGWW,Samsung,Styli,
+samsung_ej_ps938bsegww,EJ-PS938BSEGWW,Samsung,Styli,
+samsung_ej_ps948b,EJ-PS948B,Samsung,Styli,
+samsung_ej_px510buegeu,EJ-PX510BUEGEU,Samsung,Styli,
+samsung_ej_px710bbegww,EJ-PX710BBEGWW,Samsung,Styli,
+samsung_ecosystem,EcoSystem,Samsung,Styli,
+samsung_mp_001,MP-001,Samsung,Styli,
+samsung_nx_01,NX-01,Samsung,Styli,
+samsung_nx_0133865431200,NX-0133865431200,Samsung,Styli,
+samsung_nx_015877854201,NX-015877854201,Samsung,Styli,
+samsung_nx_45245241,NX-45245241,Samsung,Styli,
+samsung_nx_545201133,NX-545201133,Samsung,Styli,
+samsung_nx_7888554458,NX-7888554458,Samsung,Styli,
+samsung_nx_86589862,NX-86589862,Samsung,Styli,
+samsung_stylus_pen_for_android_touch_screens,Stylus Pen for Android Touch Screens,Samsung,Styli,
+samsung_universal_stylus_pen_for_ios_android_touch_screens,Universal Stylus Pen for iOS & Android Touch Screens,Samsung,Styli,
+smart_gate_one,Smart Gate One,Smart Gate,Styli,
+vinmooog_touch_screen_pen,Touch Screen Pen,Vinmooog,Styli,
+xiaomi_23089mp3c,23089MP3C,Xiaomi,Styli,
+xiaomi_23089mp43c,23089MP43C,Xiaomi,Styli,
+xiaomi_focus_pen_pro_white,Focus Pen Pro White,Xiaomi,Styli,
+xiaomi_redmi_stylus_pen_for_redmi_pad_pro_4096,Redmi Stylus Pen for Redmi Pad Pro 4096,Xiaomi,Styli,
+xiaomi_vinmooog_stylus_pen_for_tablet,Vinmooog Stylus Pen for Tablet,Xiaomi,Styli,
+ata_32_inch_normal_tv_frameless,32 Inch Normal TV Frameless,ATA,TVs,
+ata_32_smart,32 Smart,ATA,TVs,
+ata_32dk6,32DK6,ATA,TVs,
+ata_32dn4_le,32DN4 LE,ATA,TVs,
+ata_43_inch_smart,43-inch Smart,ATA,TVs,
+ata_43f0n,43F0N,ATA,TVs,
+ata_55_inch_frameless_smart_google_tv,55 Inch Frameless Smart Google TV,ATA,TVs,
+ata_55e4k1,55E4K1,ATA,TVs,
+ata_65atauos,65ATAUOS,ATA,TVs,
+ata_32,ATA 32,ATA,TVs,
+ata_ata32h0n,ATA32H0N,ATA,TVs,
+ata_ata32hln,ATA32HLN,ATA,TVs,
+ata_ata32hor,ATA32HOR,ATA,TVs,
+ata_ata32hos,ATA32HOS,ATA,TVs,
+ata_ata40fln,ATA40FLN,ATA,TVs,
+ata_ata40fls,ATA40FLS,ATA,TVs,
+ata_ata43flg,ATA43FLG,ATA,TVs,
+ata_ata43fln,ATA43FLN,ATA,TVs,
+ata_ata43fls,ATA43FLS,ATA,TVs,
+ata_ata43fon,ATA43FON,ATA,TVs,
+ata_ata43fos,ATA43FOS,ATA,TVs,
+ata_ata43pln,ATA43PLN,ATA,TVs,
+ata_ata43pls,ATA43PLS,ATA,TVs,
+ata_ata50uls,ATA50ULS,ATA,TVs,
+ata_ata50uos_l,ATA50UOS-L,ATA,TVs,
+ata_ata55u0s,ATA55U0S,ATA,TVs,
+ata_ata55ulg,ATA55ULG,ATA,TVs,
+ata_ata55uls,ATA55ULS,ATA,TVs,
+ata_ata55uog,ATA55UOG,ATA,TVs,
+ata_ata65auos,ATA65AUOS,ATA,TVs,
+ata_ata65u0s,ATA65U0S,ATA,TVs,
+ata_ata65uog,ATA65UOG,ATA,TVs,
+ata_ata65uos,ATA65UOS,ATA,TVs,
+armadillo_arm43va4s,ARM43VA4S,Armadillo,TVs,
+armadillo_arm50ka1sws,ARM50KA1SWS,Armadillo,TVs,
+armadillo_arm50va4ws,ARM50VA4WS,Armadillo,TVs,
+armadillo_arm55ka1sws,ARM55KA1SWS,Armadillo,TVs,
+armadillo_arm55va4ws,ARM55VA4WS,Armadillo,TVs,
+armadillo_arm32_ra310f_n,Arm32-ra310f-n,Armadillo,TVs,
+armadillo_arm32va1s,Arm32va1s,Armadillo,TVs,
+armadillo_arm32va4ws,Arm32va4ws,Armadillo,TVs,
+armadillo_arm43ka1sws,Arm43ka1sws,Armadillo,TVs,
+armadillo_led_tv_43_inch_smart_fhd_frameless_android14_black,LED TV 43-Inch Smart FHD Frameless Android14 BlacK,Armadillo,TVs,
+beko_b50md790bbd9t00,B50MD790BBD9T00,Beko,TVs,
+beko_smart_android_tv,Smart Android TV,Beko,TVs,
+fresh_32lh223,32LH223,Fresh,TVs,
+fresh_32lh2230,32LH2230,Fresh,TVs,
+fresh_32lh223000,32LH223000,Fresh,TVs,
+fresh_32lh423ce,32LH423CE,Fresh,TVs,
+fresh_40mf423c,40MF423C,Fresh,TVs,
+fresh_40mf435g,40MF435G,Fresh,TVs,
+fresh_43mf423c,43MF423C,Fresh,TVs,
+fresh_43mf435g,43MF435G,Fresh,TVs,
+fresh_50mfq435g,50MFQ435G,Fresh,TVs,
+fresh_50mfq435g_21882,50MFQ435G-21882,Fresh,TVs,
+fresh_60muq433gt,60MUQ433GT,Fresh,TVs,
+fresh_lh423ce,LH423CE,Fresh,TVs,
+google_55lg8070,55LG8070,Google,TVs,
+google_55q61,55Q61,Google,TVs,
+google_75q61,75Q61,Google,TVs,
+google_arm43va5sg,Arm43va5sg,Google,TVs,
+google_b50md895a,B50MD895A,Google,TVs,
+google_chromecast_2_hdmi_streaming_media_player_2724694314417,Chromecast 2-HDMI Streaming Media Player 2724694314417,Google,TVs,
+google_d_895_a,D 895 A,Google,TVs,
+google_smart_google_tv,Smart Google TV,Google,TVs,
+haier_55h6gux,55H6GUX,Haier,TVs,
+haier_65h6gux,65H6GUX,Haier,TVs,
+haier_h32k70g,H32K70G,Haier,TVs,
+haier_h32k80e,H32K80E,Haier,TVs,
+haier_h43d6fg,H43D6FG,Haier,TVs,
+haier_h43k75fux,H43K75FUX,Haier,TVs,
+haier_h43k80ef,H43K80EF,Haier,TVs,
+haier_h43q80gfx,H43Q80GFX,Haier,TVs,
+haier_h43s80gfx,H43S80GFX,Haier,TVs,
+haier_h50k80eu,H50K80EU,Haier,TVs,
+haier_h50k85gux,H50K85GUX,Haier,TVs,
+haier_h50s80eu,H50S80EU,Haier,TVs,
+haier_h50s80fux,H50S80FUX,Haier,TVs,
+haier_h50s80gux,H50S80GUX,Haier,TVs,
+haier_h55k75fux,H55K75FUX,Haier,TVs,
+haier_h55k80eu,H55K80EU,Haier,TVs,
+haier_h55k85gux,H55K85GUX,Haier,TVs,
+haier_h55s80f,H55S80F,Haier,TVs,
+haier_h55s80fux,H55S80FUX,Haier,TVs,
+haier_h55s80gux,H55S80GUX,Haier,TVs,
+haier_h65k80eu,H65K80EU,Haier,TVs,
+haier_h65k85gux,H65K85GUX,Haier,TVs,
+haier_h65q80gux,H65Q80GUX,Haier,TVs,
+haier_h65s80eu,H65S80EU,Haier,TVs,
+haier_h65s80f,H65S80F,Haier,TVs,
+haier_h65s80gux,H65S80GUX,Haier,TVs,
+haier_h75s80fux,H75S80FUX,Haier,TVs,
+haier_h75s80gux,H75S80GUX,Haier,TVs,
+haier_h85s80gux,H85S80GUX,Haier,TVs,
+haier_le50k6600ug,LE50K6600UG,Haier,TVs,
+haier_s80fux,S80FUX,Haier,TVs,
+hisense_32_inch_fhd_smart_led_tv,32 Inch FHD Smart LED TV,Hisense,TVs,
+hisense_32a4k,32A4K,Hisense,TVs,
+hisense_32a4q,32A4Q,Hisense,TVs,
+hisense_43_inch_fhd_smart_qled_tv,43 Inch FHD Smart QLED TV,Hisense,TVs,
+hisense_43a4k,43A4K,Hisense,TVs,
+hisense_43a4q,43A4Q,Hisense,TVs,
+hisense_50_inch_fhd_smart_qled_tv,50 Inch FHD Smart QLED TV,Hisense,TVs,
+hisense_50a6n,50A6N,Hisense,TVs,
+hisense_50a6q,50A6Q,Hisense,TVs,
+hisense_55_inch_4k_smart_qled_tv,55 Inch 4K Smart QLED TV,Hisense,TVs,
+hisense_55a6k,55A6K,Hisense,TVs,
+hisense_55a6n,55A6N,Hisense,TVs,
+hisense_55a6q,55A6Q,Hisense,TVs,
+hisense_55q6n,55Q6N,Hisense,TVs,
+hisense_55q7n,55Q7N,Hisense,TVs,
+hisense_58a6n,58A6N,Hisense,TVs,
+hisense_65_inch_4k_uhd_smart_led_tv,65 Inch 4K UHD Smart LED TV,Hisense,TVs,
+hisense_65a6n,65A6N,Hisense,TVs,
+hisense_65a6q,65A6Q,Hisense,TVs,
+hisense_65q6n,65Q6N,Hisense,TVs,
+hisense_75a6n,75A6N,Hisense,TVs,
+hisense_75a6q,75A6Q,Hisense,TVs,
+hisense_75q7n,75Q7N,Hisense,TVs,
+hisense_85a6n,85A6N,Hisense,TVs,
+hisense_85a6q,85A6Q,Hisense,TVs,
+hisense_m37o0,M37O0,Hisense,TVs,
+hyundai_l43hynda630,L43HYNDA630,Hyundai,TVs,
+hyundai_l50hynda650,L50HYNDA650,Hyundai,TVs,
+hyundai_l55hynda650,L55HYNDA650,Hyundai,TVs,
+hyundai_l55hynda750,L55HYNDA750,Hyundai,TVs,
+hyundai_l65hynda650,L65HYNDA650,Hyundai,TVs,
+hyundai_l65hynda750,L65HYNDA750,Hyundai,TVs,
+hyundai_l70hynda650,L70HYNDA650,Hyundai,TVs,
+itel_060uycnafamk3,060UYCNAFAMk3,Itel,TVs,
+jac_143ass,143ASS,JAC,TVs,
+jac_32_inch_hd_led_tv_black_frame_lees,32-Inch HD LED TV Black Frame lees,JAC,TVs,
+jac_32as,32AS,JAC,TVs,
+jac_32jb310,32JB310,JAC,TVs,
+jac_32jd3110b,32JD3110B,JAC,TVs,
+jac_32jd3110f,32JD3110F,JAC,TVs,
+jac_32jd6111b,32JD6111B,JAC,TVs,
+jac_32je3110f,32JE3110F,JAC,TVs,
+jac_43jb320,43JB320,JAC,TVs,
+jac_43jb520,43JB520,JAC,TVs,
+jac_43jc6121b,43JC6121B,JAC,TVs,
+jac_43jc8123f,43JC8123F,JAC,TVs,
+jac_43jd3120b,43JD3120B,JAC,TVs,
+jac_43jd3120f,43JD3120F,JAC,TVs,
+jac_43jd8121f,43JD8121F,JAC,TVs,
+jac_43je3120f,43JE3120F,JAC,TVs,
+jac_43je3120fm,43JE3120FM,JAC,TVs,
+jac_43je6121f,43JE6121F,JAC,TVs,
+jac_43je8121f,43JE8121F,JAC,TVs,
+jac_50jb831,50JB831,JAC,TVs,
+jac_50jc7132f,50JC7132F,JAC,TVs,
+jac_50jd8131f,50JD8131F,JAC,TVs,
+jac_50je8136f,50JE8136F,JAC,TVs,
+jac_55jb631,55JB631,JAC,TVs,
+jac_55jb831,55JB831,JAC,TVs,
+jac_58jc7132f,58JC7132F,JAC,TVs,
+jac_58jd8131f,58JD8131F,JAC,TVs,
+jac_58je8136f,58JE8136F,JAC,TVs,
+jac_65je8135f,65JE8135F,JAC,TVs,
+jac_ngld_43as,NGLD-43AS,JAC,TVs,
+jac_ngld_43jb621,NGLD-43JB621,JAC,TVs,
+jac_ngld143je8121f,NGLD143JE8121F,JAC,TVs,
+jac_ngld43je6121f,NGLD43JE6121F,JAC,TVs,
+jac_ngld50je8136f,NGLD50JE8136F,JAC,TVs,
+jac_ngld58je8136f,NGLD58JE8136F,JAC,TVs,
+jac_ngl_143,Ngl-143,JAC,TVs,
+lg_43nu850b6la,-43NU850B6LA-,LG,TVs,
+lg_50nu830b6la,-50NU830B6LA-,LG,TVs,
+lg_55qned85b6t,-55QNED85B6T-,LG,TVs,
+lg_100qned85b8,100QNED85B8,LG,TVs,
+lg_27art10akpl,27ART10AKPL,LG,TVs,
+lg_27lx5qkna,27LX5QKNA,LG,TVs,
+lg_27lx6tdga_ama,27LX6TDGA-AMA,LG,TVs,
+lg_32lq630b6lb,32LQ630B6LB,LG,TVs,
+lg_43lm6370pva,43LM6370PVA,LG,TVs,
+lg_43nu850b6la_afu,43NU850B6LA.AFU,LG,TVs,
+lg_43nu85cb6la,43NU85CB6LA,LG,TVs,
+lg_43ua85006la,43UA85006LA,LG,TVs,
+lg_43up7550pvg_fu,43UP7550PVG.FU,LG,TVs,
+lg_43uq75006lg,43UQ75006LG,LG,TVs,
+lg_50nano80a6a,50NANO80A6A,LG,TVs,
+lg_50nu840b6la_afu,50NU840B6LA.AFU,LG,TVs,
+lg_50nu850b6la_afu,50NU850B6LA.AFU,LG,TVs,
+lg_50nu85cb6la,50NU85CB6LA,LG,TVs,
+lg_50qned72b6t,50QNED72B6T,LG,TVs,
+lg_50qned72b6t_afu,50QNED72B6T.AFU,LG,TVs,
+lg_50ua85006la,50UA85006LA,LG,TVs,
+lg_50ua851c0la,50UA851C0LA,LG,TVs,
+lg_50up7550pvg_fu,50UP7550PVG.FU,LG,TVs,
+lg_50uq75006lg,50UQ75006LG,LG,TVs,
+lg_55nano75vpa_fu,55NANO75VPA.FU,LG,TVs,
+lg_55nano796qa_afu,55NANO796QA.AFU,LG,TVs,
+lg_55nano80a6a,55NANO80A6A,LG,TVs,
+lg_55nu830b6la,55NU830B6LA,LG,TVs,
+lg_55nu830b6la_afu,55NU830B6LA.AFU,LG,TVs,
+lg_55nu850b6la_afu,55NU850B6LA.AFU,LG,TVs,
+lg_55nu8e0b6la,55NU8E0B6LA,LG,TVs,
+lg_55qned70a6a,55QNED70A6A,LG,TVs,
+lg_55qned70b6t,55QNED70B6T,LG,TVs,
+lg_55qned72b6t,55QNED72B6T,LG,TVs,
+lg_55qned72b6t_afu,55QNED72B6T.AFU,LG,TVs,
+lg_55qned80a6a,55QNED80A6A,LG,TVs,
+lg_55qned84b6t_afu,55QNED84B6T.AFU,LG,TVs,
+lg_55qned85b6t_amae,55QNED85B6T-AMAE,LG,TVs,
+lg_55qned85b6t_afu,55QNED85B6T.AFU,LG,TVs,
+lg_55ua84006lb,55UA84006LB,LG,TVs,
+lg_55ua85006la,55UA85006LA,LG,TVs,
+lg_55ua85006la_amae,55UA85006LA-AMAE,LG,TVs,
+lg_55uq75006l,55UQ75006L,LG,TVs,
+lg_55uq75006lg,55UQ75006LG,LG,TVs,
+lg_60uq79006ld,60UQ79006LD,LG,TVs,
+lg_65nano80a6a,65NANO80A6A,LG,TVs,
+lg_65nu830b6la,65NU830B6LA,LG,TVs,
+lg_65nu830b6la_afu,65NU830B6LA.AFU,LG,TVs,
+lg_65nu850b6la_afu,65NU850B6LA.AFU,LG,TVs,
+lg_65nu8e0b6la,65NU8E0B6LA,LG,TVs,
+lg_65qned72b6t,65QNED72B6T,LG,TVs,
+lg_65qned72b6t_afu,65QNED72B6T.AFU,LG,TVs,
+lg_65qned80a6a,65QNED80A6A,LG,TVs,
+lg_65qned84b6t,65QNED84B6T,LG,TVs,
+lg_65qned84b6t_afu,65QNED84B6T.AFU,LG,TVs,
+lg_65qned85b6t,65QNED85B6T,LG,TVs,
+lg_65qned85b6t_afu,65QNED85B6T.AFU,LG,TVs,
+lg_65qned86t6a,65QNED86T6A,LG,TVs,
+lg_65qned86t6a_amve,65QNED86T6A.AMVE,LG,TVs,
+lg_65qned8mb6t,65QNED8MB6T,LG,TVs,
+lg_65ua85006la,65UA85006LA,LG,TVs,
+lg_65ua85006la_amae,65UA85006LA-AMAE,LG,TVs,
+lg_70up7550pvd,70UP7550PVD,LG,TVs,
+lg_75nano80a6a,75NANO80A6A,LG,TVs,
+lg_75nano80vpa,75NANO80VPA,LG,TVs,
+lg_75nu830b6la,75NU830B6LA,LG,TVs,
+lg_75nu850b6la_afu,75NU850B6LA.AFU,LG,TVs,
+lg_75qned70b6t,75QNED70B6T,LG,TVs,
+lg_75qned72b6t,75QNED72B6T,LG,TVs,
+lg_75qned72b6t_afu,75QNED72B6T.AFU,LG,TVs,
+lg_75qned80a6a,75QNED80A6A,LG,TVs,
+lg_75qned84b6t,75QNED84B6T,LG,TVs,
+lg_75qned84b6t_afu,75QNED84B6T.AFU,LG,TVs,
+lg_75qned85b6t,75QNED85B6T,LG,TVs,
+lg_75qned85b6t_afu,75QNED85B6T.AFU,LG,TVs,
+lg_75ua85006la,75UA85006LA,LG,TVs,
+lg_75ua85006la_amaq,75UA85006LA-AMAQ,LG,TVs,
+lg_75ua85506la,75UA85506LA,LG,TVs,
+lg_85nu830b6la_afu,85NU830B6LA.AFU,LG,TVs,
+lg_85nu850b6la_afu,85NU850B6LA.AFU,LG,TVs,
+lg_85qned70b6t,85QNED70B6T,LG,TVs,
+lg_85qned72b6t,85QNED72B6T,LG,TVs,
+lg_85qned8mb6t,85QNED8MB6T,LG,TVs,
+lg_86nano80a6a,86NANO80A6A,LG,TVs,
+lg_86qned80a6a,86QNED80A6A,LG,TVs,
+lg_86qned85b6t,86QNED85B6T,LG,TVs,
+lg_86ua85006la,86UA85006LA,LG,TVs,
+lg_86ua85006la_amaq,86UA85006LA-AMAQ,LG,TVs,
+lg_86uq90006lc,86UQ90006LC,LG,TVs,
+lg_98ut90006la,98UT90006LA,LG,TVs,
+lg_oled48c1pvb_amag,OLED48C1PVB-AMAG,LG,TVs,
+lg_oled55a36la,OLED55A36LA,LG,TVs,
+lg_oled55b46la,OLED55B46LA,LG,TVs,
+lg_oled55b46la_afu,OLED55B46LA.AFU,LG,TVs,
+lg_oled55b56la,OLED55B56LA,LG,TVs,
+lg_oled55b66la,OLED55B66LA,LG,TVs,
+lg_oled55b66la_afu,OLED55B66LA.AFU,LG,TVs,
+lg_oled55c26la,OLED55C26LA,LG,TVs,
+lg_oled55c36la,OLED55C36LA,LG,TVs,
+lg_oled55c66la_amag,OLED55C66LA-AMAG,LG,TVs,
+lg_oled55cs3va,OLED55CS3VA,LG,TVs,
+lg_oled55cs4va_afu,OLED55CS4VA.AFU,LG,TVs,
+lg_oled55cs6va,OLED55CS6VA,LG,TVs,
+lg_oled55cs6va_afu,OLED55CS6VA.AFU,LG,TVs,
+lg_oled65b56la,OLED65B56LA,LG,TVs,
+lg_oled65b66la,OLED65B66LA,LG,TVs,
+lg_oled65b66la_afu,OLED65B66LA.AFU,LG,TVs,
+lg_oled65cs3va,OLED65CS3VA,LG,TVs,
+lg_oled65cs4va,OLED65CS4VA,LG,TVs,
+lg_oled65cs6va_afu,OLED65CS6VA.AFU,LG,TVs,
+lg_oled77b36la,OLED77B36LA,LG,TVs,
+lg_oled77b56la,OLED77B56LA,LG,TVs,
+lg_oled77b66la,OLED77B66LA,LG,TVs,
+lg_oled77b66la_afu,OLED77B66LA.AFU,LG,TVs,
+lg_oled77c46la_amvg,OLED77C46LA.AMVG,LG,TVs,
+lg_oled83b56la,OLED83B56LA,LG,TVs,
+lg_oled83b66la,OLED83B66LA,LG,TVs,
+lg_oled83c1pva,OLED83C1PVA,LG,TVs,
+lg_oled88zxpva,OLED88ZXPVA,LG,TVs,
+lg_qned86,QNED86,LG,TVs,
+lg_ua85,UA85,LG,TVs,
+levon_50lg8070,50LG8070,Levon,TVs,
+levon_50lg8070q_55lg8070q,50LG8070Q / 55LG8070Q,Levon,TVs,
+levon_55lg8070,55LG8070,Levon,TVs,
+panasonic_th_32h400e,TH-32H400E,Panasonic,TVs,
+panasonic_th_43ls670e,TH-43LS670E,Panasonic,TVs,
+panasonic_th_50lx700e,TH-50LX700E,Panasonic,TVs,
+samsung_32_inch_hd_h5000_smart_tv,32 inch HD H5000 Smart TV,Samsung,TVs,
+samsung_43f6000f,43F6000F,Samsung,TVs,
+samsung_50au9000,50AU9000,Samsung,TVs,
+samsung_50u8000f,50U8000F,Samsung,TVs,
+samsung_50u8000h,50U8000H,Samsung,TVs,
+samsung_60au8000,60AU8000,Samsung,TVs,
+samsung_65q60c,65Q60C,Samsung,TVs,
+samsung_75q70c,75Q70C,Samsung,TVs,
+samsung_77s90d,77S90D,Samsung,TVs,
+samsung_85cu8000,85CU8000,Samsung,TVs,
+samsung_85q70d_qa85q70dauxeg,"85Q70D, QA85Q70DAUXEG",Samsung,TVs,
+samsung_e1samqn55qn85carb,E1SAMQN55QN85CARB,Samsung,TVs,
+samsung_ls03f,LS03F,Samsung,TVs,
+samsung_m70h_mini_led_4k_vision_ai_smart_tv,M70H Mini LED 4K Vision AI Smart TV,Samsung,TVs,
+samsung_m80h,M80H,Samsung,TVs,
+samsung_mra55r85hauxeg,MRA55R85HAUXEG,Samsung,TVs,
+samsung_mra65r85hauxeg,MRA65R85HAUXEG,Samsung,TVs,
+samsung_mra75r85hauxeg,MRA75R85HAUXEG,Samsung,TVs,
+samsung_mra85r85hauxeg,MRA85R85HAUXEG,Samsung,TVs,
+samsung_qa43ls05tauxum,QA43LS05TAUXUM,Samsung,TVs,
+samsung_qa43q7faauxeg,QA43Q7FAAUXEG,Samsung,TVs,
+samsung_qa43qn90d,QA43QN90D,Samsung,TVs,
+samsung_qa43qn90dauxeg,QA43QN90DAUXEG,Samsung,TVs,
+samsung_qa49ls01t,QA49LS01T,Samsung,TVs,
+samsung_qa50q60d,QA50Q60D,Samsung,TVs,
+samsung_qa50qn90cauxzn,QA50QN90CAUXZN,Samsung,TVs,
+samsung_qa50qn90dauxeg,QA50QN90DAUXEG,Samsung,TVs,
+samsung_qa55ls03dauxeg,QA55LS03DAUXEG,Samsung,TVs,
+samsung_qa55ls03h,QA55LS03H,Samsung,TVs,
+samsung_qa55ls03he,QA55LS03HE,Samsung,TVs,
+samsung_qa55ls03heuxeg,QA55LS03HEUXEG,Samsung,TVs,
+samsung_qa55ls03heuxzn,QA55LS03HEUXZN,Samsung,TVs,
+samsung_qa55ls03tauxeg,QA55LS03TAUXEG,Samsung,TVs,
+samsung_qa55q60d,QA55Q60D,Samsung,TVs,
+samsung_qa55q80cauxeg,QA55Q80CAUXEG,Samsung,TVs,
+samsung_qa55qe1dauxzn,QA55QE1DAUXZN,Samsung,TVs,
+samsung_qa55qn1ehauxzn,QA55QN1EHAUXZN,Samsung,TVs,
+samsung_qa55qn700buxeg,QA55QN700BUXEG,Samsung,TVs,
+samsung_qa55qn700cuxeg,QA55QN700CUXEG,Samsung,TVs,
+samsung_qa55qn70fauxeg,QA55QN70FAUXEG,Samsung,TVs,
+samsung_qa55qn70ha,QA55QN70HA,Samsung,TVs,
+samsung_qa55qn70hauxzn,QA55QN70HAUXZN,Samsung,TVs,
+samsung_qa55qn80hauxzn,QA55QN80HAUXZN,Samsung,TVs,
+samsung_qa55qn85cauxzn,QA55QN85CAUXZN,Samsung,TVs,
+samsung_qa55qn85dbuxeg,QA55QN85DBUXEG,Samsung,TVs,
+samsung_qa55qn85dbuxzn,QA55QN85DBUXZN,Samsung,TVs,
+samsung_qa55qn90d,QA55QN90D,Samsung,TVs,
+samsung_qa55qn90dauxeg,QA55QN90DAUXEG,Samsung,TVs,
+samsung_qa55qn90dauxzn,QA55QN90DAUXZN,Samsung,TVs,
+samsung_qa55s85faexeg,QA55S85FAEXEG,Samsung,TVs,
+samsung_qa55s85h,QA55S85H,Samsung,TVs,
+samsung_qa55s85ha,QA55S85HA,Samsung,TVs,
+samsung_qa55s85haexeg,QA55S85HAEXEG,Samsung,TVs,
+samsung_qa55s90d,QA55S90D,Samsung,TVs,
+samsung_qa55s90fauxsa,QA55S90FAUXSA,Samsung,TVs,
+samsung_qa55s95cauxeg,QA55S95CAUXEG,Samsung,TVs,
+samsung_qa65ls03fauxzn,QA65LS03FAUXZN,Samsung,TVs,
+samsung_qa65ls03he,QA65LS03HE,Samsung,TVs,
+samsung_qa65ls03heu,QA65LS03HEU,Samsung,TVs,
+samsung_qa65ls03heuxeg,QA65LS03HEUXEG,Samsung,TVs,
+samsung_qa65q80cauxeg,QA65Q80CAUXEG,Samsung,TVs,
+samsung_qa65q80cauxzn,QA65Q80CAUXZN,Samsung,TVs,
+samsung_qa65qn70fauxeg,QA65QN70FAUXEG,Samsung,TVs,
+samsung_qa65qn70ha,QA65QN70HA,Samsung,TVs,
+samsung_qa65qn70hauxzn,QA65QN70HAUXZN,Samsung,TVs,
+samsung_qa65qn800duxeg,QA65QN800DUXEG,Samsung,TVs,
+samsung_qa65qn80fauxzn,QA65QN80FAUXZN,Samsung,TVs,
+samsung_qa65qn80hauxeg,QA65QN80HAUXEG,Samsung,TVs,
+samsung_qa65qn85d,QA65QN85D,Samsung,TVs,
+samsung_qa65qn85dbuxeg,QA65QN85DBUXEG,Samsung,TVs,
+samsung_qa65qn90dauxeg,QA65QN90DAUXEG,Samsung,TVs,
+samsung_qa65s85h,QA65S85H,Samsung,TVs,
+samsung_qa65s85ha,QA65S85HA,Samsung,TVs,
+samsung_qa65s85haexeg,QA65S85HAEXEG,Samsung,TVs,
+samsung_qa65s90dauxeg,QA65S90DAUXEG,Samsung,TVs,
+samsung_qa65s90faexzn,QA65S90FAEXZN,Samsung,TVs,
+samsung_qa65s90haexeg,QA65S90HAEXEG,Samsung,TVs,
+samsung_qa65s95cauxeg,QA65S95CAUXEG,Samsung,TVs,
+samsung_qa75ls03bauxsa,QA75LS03BAUXSA,Samsung,TVs,
+samsung_qa75ls03heuxeg,QA75LS03HEUXEG,Samsung,TVs,
+samsung_qa75q60bauxzn,QA75Q60BAUXZN,Samsung,TVs,
+samsung_qa75q60dauxzn,QA75Q60DAUXZN,Samsung,TVs,
+samsung_qa75q6f,QA75Q6F,Samsung,TVs,
+samsung_qa75q6faauxzn,QA75Q6FAAUXZN,Samsung,TVs,
+samsung_qa75q70dauxzn,QA75Q70DAUXZN,Samsung,TVs,
+samsung_qa75q80bauxeg,QA75Q80BAUXEG,Samsung,TVs,
+samsung_qa75q80cauxeg,QA75Q80CAUXEG,Samsung,TVs,
+samsung_qa75qn1eha,QA75QN1EHA,Samsung,TVs,
+samsung_qa75qn70fauxeg,QA75QN70FAUXEG,Samsung,TVs,
+samsung_qa75qn70ha,QA75QN70HA,Samsung,TVs,
+samsung_qa75qn70hauxzn,QA75QN70HAUXZN,Samsung,TVs,
+samsung_qa75qn800cuxeg,QA75QN800CUXEG,Samsung,TVs,
+samsung_qa75qn800duxeg,QA75QN800DUXEG,Samsung,TVs,
+samsung_qa75qn80ha,QA75QN80HA,Samsung,TVs,
+samsung_qa75qn85dbuxeg,QA75QN85DBUXEG,Samsung,TVs,
+samsung_qa75qn90d,QA75QN90D,Samsung,TVs,
+samsung_qa75qn90dauxeg,QA75QN90DAUXEG,Samsung,TVs,
+samsung_qa75qn990fuxzn,QA75QN990FUXZN,Samsung,TVs,
+samsung_qa77s85faexeg,QA77S85FAEXEG,Samsung,TVs,
+samsung_qa77s85ha,QA77S85HA,Samsung,TVs,
+samsung_qa77s85haexeg,QA77S85HAEXEG,Samsung,TVs,
+samsung_qa77s95cauxeg,QA77S95CAUXEG,Samsung,TVs,
+samsung_qa83s85ha,QA83S85HA,Samsung,TVs,
+samsung_qa83s85haexeg,QA83S85HAEXEG,Samsung,TVs,
+samsung_qa83s85haexzn,QA83S85HAEXZN,Samsung,TVs,
+samsung_qa83s90daexsa,QA83S90DAEXSA,Samsung,TVs,
+samsung_qa83s90faexzn,QA83S90FAEXZN,Samsung,TVs,
+samsung_qa83s90ha,QA83S90HA,Samsung,TVs,
+samsung_qa83s95ha,QA83S95HA,Samsung,TVs,
+samsung_qa85ls03fwuxzn,QA85LS03FWUXZN,Samsung,TVs,
+samsung_qa85q60t,QA85Q60T,Samsung,TVs,
+samsung_qa85q70dauxzn,QA85Q70DAUXZN,Samsung,TVs,
+samsung_qa85q7faauxzn,QA85Q7FAAUXZN,Samsung,TVs,
+samsung_qa85q8faauxzn,QA85Q8FAAUXZN,Samsung,TVs,
+samsung_qa85qn70fauxeg,QA85QN70FAUXEG,Samsung,TVs,
+samsung_qa85qn70ha,QA85QN70HA,Samsung,TVs,
+samsung_qa85qn70hauxzn,QA85QN70HAUXZN,Samsung,TVs,
+samsung_qa85qn800duxeg,QA85QN800DUXEG,Samsung,TVs,
+samsung_qa85qn85dbuxeg,QA85QN85DBUXEG,Samsung,TVs,
+samsung_qa85qn85dbuxzn,QA85QN85DBUXZN,Samsung,TVs,
+samsung_qa85qn90cauxzn,QA85QN90CAUXZN,Samsung,TVs,
+samsung_qa85qn90d,QA85QN90D,Samsung,TVs,
+samsung_qa85qn90dauxeg,QA85QN90DAUXEG,Samsung,TVs,
+samsung_qa98ls03he,QA98LS03HE,Samsung,TVs,
+samsung_qa98qn90d,QA98QN90D,Samsung,TVs,
+samsung_qa98qn90dauxeg,QA98QN90DAUXEG,Samsung,TVs,
+samsung_qe55s90catxxu,QE55S90CATXXU,Samsung,TVs,
+samsung_qn55qn70fafxza,QN55QN70FAFXZA,Samsung,TVs,
+samsung_qn55qn80fafxza,QN55QN80FAFXZA,Samsung,TVs,
+samsung_qn70f,QN70F,Samsung,TVs,
+samsung_qn70h,QN70H,Samsung,TVs,
+samsung_qn75qn70fafxza,QN75QN70FAFXZA,Samsung,TVs,
+samsung_qn85q7faafxza,QN85Q7FAAFXZA,Samsung,TVs,
+samsung_qn85qn80fafxza,QN85QN80FAFXZA,Samsung,TVs,
+samsung_r85h,R85H,Samsung,TVs,
+samsung_s85h,S85H,Samsung,TVs,
+samsung_s90h,S90H,Samsung,TVs,
+samsung_s95h,S95H,Samsung,TVs,
+samsung_u8000f,U8000F,Samsung,TVs,
+samsung_u8000h,U8000H,Samsung,TVs,
+samsung_ua32h5000fuxeg,UA32H5000FUXEG,Samsung,TVs,
+samsung_ua32n5000,UA32N5000,Samsung,TVs,
+samsung_ua43cu7000uxeg,UA43CU7000UXEG,Samsung,TVs,
+samsung_ua43f6000fuxeg,UA43F6000FUXEG,Samsung,TVs,
+samsung_ua43f6000fuxsa,UA43F6000FUXSA,Samsung,TVs,
+samsung_ua43m60hauxeg,UA43M60HAUXEG,Samsung,TVs,
+samsung_ua43m70hauxeg,UA43M70HAUXEG,Samsung,TVs,
+samsung_ua43u8000h,UA43U8000H,Samsung,TVs,
+samsung_ua50bu8000uxeg,UA50BU8000UXEG,Samsung,TVs,
+samsung_ua50cu7000uxeg,UA50CU7000UXEG,Samsung,TVs,
+samsung_ua50m60hauxeg,UA50M60HAUXEG,Samsung,TVs,
+samsung_ua50m70hauxeg,UA50M70HAUXEG,Samsung,TVs,
+samsung_ua50u8000fuxeg,UA50U8000FUXEG,Samsung,TVs,
+samsung_ua50u8000h,UA50U8000H,Samsung,TVs,
+samsung_ua50u8000huxsa,UA50U8000HUXSA,Samsung,TVs,
+samsung_ua55cu7000uxeg,UA55CU7000UXEG,Samsung,TVs,
+samsung_ua55du7000uxeg,UA55DU7000UXEG,Samsung,TVs,
+samsung_ua55du8000,UA55DU8000,Samsung,TVs,
+samsung_ua55m70ha,UA55M70HA,Samsung,TVs,
+samsung_ua55m70hauxeg,UA55M70HAUXEG,Samsung,TVs,
+samsung_ua55u8000fuxzn,UA55U8000FUXZN,Samsung,TVs,
+samsung_ua55u8000h,UA55U8000H,Samsung,TVs,
+samsung_ua55u8000huxsa,UA55U8000HUXSA,Samsung,TVs,
+samsung_ua55u8000huxzn,UA55U8000HUXZN,Samsung,TVs,
+samsung_ua58au7000uxeg,UA58AU7000UXEG,Samsung,TVs,
+samsung_ua58cu7000uxeg,UA58CU7000UXEG,Samsung,TVs,
+samsung_ua58tu7000uxeg,UA58TU7000UXEG,Samsung,TVs,
+samsung_ua65cu7000uxeg,UA65CU7000UXEG,Samsung,TVs,
+samsung_ua65m1eha,UA65M1EHA,Samsung,TVs,
+samsung_ua65m70h,UA65M70H,Samsung,TVs,
+samsung_ua65m70ha,UA65M70HA,Samsung,TVs,
+samsung_ua65m70hauxeg,UA65M70HAUXEG,Samsung,TVs,
+samsung_ua65m70hauxsa,UA65M70HAUXSA,Samsung,TVs,
+samsung_ua65m70hauxzn,UA65M70HAUXZN,Samsung,TVs,
+samsung_ua65m80ha,UA65M80HA,Samsung,TVs,
+samsung_ua65tu8000,UA65TU8000,Samsung,TVs,
+samsung_ua65u8000fuxeg,UA65U8000FUXEG,Samsung,TVs,
+samsung_ua65u8000fuxzn,UA65U8000FUXZN,Samsung,TVs,
+samsung_ua65u8000h,UA65U8000H,Samsung,TVs,
+samsung_ua65u8000huxsa,UA65U8000HUXSA,Samsung,TVs,
+samsung_ua65u8000huxzn,UA65U8000HUXZN,Samsung,TVs,
+samsung_ua70cu7000uxeg,UA70CU7000UXEG,Samsung,TVs,
+samsung_ua70tu7000,UA70TU7000,Samsung,TVs,
+samsung_ua70u8000fuxzn,UA70U8000FUXZN,Samsung,TVs,
+samsung_ua70u8000h,UA70U8000H,Samsung,TVs,
+samsung_ua70u8000huxzn,UA70U8000HUXZN,Samsung,TVs,
+samsung_ua75cu7000uxeg,UA75CU7000UXEG,Samsung,TVs,
+samsung_ua75m1eha,UA75M1EHA,Samsung,TVs,
+samsung_ua75m70ha,UA75M70HA,Samsung,TVs,
+samsung_ua75m70hauxeg,UA75M70HAUXEG,Samsung,TVs,
+samsung_ua75m70hauxzn,UA75M70HAUXZN,Samsung,TVs,
+samsung_ua75m80ha,UA75M80HA,Samsung,TVs,
+samsung_ua75m80hauxeg,UA75M80HAUXEG,Samsung,TVs,
+samsung_ua75u8000fuxzn,UA75U8000FUXZN,Samsung,TVs,
+samsung_ua75u8000h,UA75U8000H,Samsung,TVs,
+samsung_ua75u8000huxsa,UA75U8000HUXSA,Samsung,TVs,
+samsung_ua75u8000huxzn,UA75U8000HUXZN,Samsung,TVs,
+samsung_ua85m70ha,UA85M70HA,Samsung,TVs,
+samsung_ua85m70hauxeg,UA85M70HAUXEG,Samsung,TVs,
+samsung_ua85u8000fu,UA85U8000FU,Samsung,TVs,
+samsung_ua85u8000fuxeg,UA85U8000FUXEG,Samsung,TVs,
+samsung_ua85u8000fuxzn,UA85U8000FUXZN,Samsung,TVs,
+samsung_ua85u8000huxeg,UA85U8000HUXEG,Samsung,TVs,
+samsung_ua85u8000huxsa,UA85U8000HUXSA,Samsung,TVs,
+samsung_ua85u8000huxzn,UA85U8000HUXZN,Samsung,TVs,
+samsung_ua98du9000uxsa,UA98DU9000UXSA,Samsung,TVs,
+samsung_ua98u9000huxeg,UA98U9000HUXEG,Samsung,TVs,
+samsung_ua98u9000huxsa,UA98U9000HUXSA,Samsung,TVs,
+samsung_ue32t5300ckxxu,UE32T5300CKXXU,Samsung,TVs,
+samsung_un85cu7000fxza,UN85CU7000FXZA,Samsung,TVs,
+sary_32x4000hr,32X4000HR,Sary,TVs,
+sary_32x4000hs,32X4000HS,Sary,TVs,
+sary_43a4000fs,43A4000FS,Sary,TVs,
+sary_50a5000us,50A5000US,Sary,TVs,
+sary_55a5000us,55A5000US,Sary,TVs,
+sary_tvl32x4000hs,TVL32X4000HS,Sary,TVs,
+sharp_2t_c32fg6ex,2T-C32FG6EX,Sharp,TVs,
+sharp_4t_c50fj16ex,4T-C50FJ16EX,Sharp,TVs,
+sharp_4t_c50fl6ex,4T-C50FL6EX,Sharp,TVs,
+sharp_4t_c55fj16ex,4T-C55FJ16EX,Sharp,TVs,
+sharp_4t_c55fl6ex,4T-C55FL6EX,Sharp,TVs,
+sharp_4t_c65fj16ex,4T-C65FJ16EX,Sharp,TVs,
+sharp_4t_c65fl6ex,4T-C65FL6EX,Sharp,TVs,
+sharp_4t_c75fj16ex,4T-C75FJ16EX,Sharp,TVs,
+sharp_4t_c75fn6ex,4T-C75FN6EX,Sharp,TVs,
+sharp_4t_c86fn6ex,4T-C86FN6EX,Sharp,TVs,
+sharp_c43fg6ex,C43FG6EX,Sharp,TVs,
+skyline_32_22a,32-22A,Skyline,TVs,
+skyline_32_22s,32-22S,Skyline,TVs,
+skyline_43nf01,43NF01,Skyline,TVs,
+skyline_43sf01,43SF01,Skyline,TVs,
+skyline_hd_555x,HD-555X,Skyline,TVs,
+skyline_led43nf01,LED43NF01,Skyline,TVs,
+skyline_sky_55wos,SKY-55WOS,Skyline,TVs,
+skyline_led32_22a,Skyline LED32-22A,Skyline,TVs,
+skyline_led32_22s,Skyline LED32-22S,Skyline,TVs,
+syinix_32e61m_s,32E61M-S,Syinix,TVs,
+syinix_32s51,32S51,Syinix,TVs,
+syinix_65q51,65Q51,Syinix,TVs,
+syinix_a_plus_panel_hd_i_cast_led_tv_with_built_in_receiver,A+ Panel HD i-cast LED TV with Built-in Receiver,Syinix,TVs,
+tcl_32s5k,32S5K,TCL,TVs,
+tcl_43p7k,43P7K,TCL,TVs,
+tcl_43s5200,43S5200,TCL,TVs,
+tcl_43s5k,43S5K,TCL,TVs,
+tcl_50p7k,50P7K,TCL,TVs,
+tcl_50s5k,50S5K,TCL,TVs,
+tcl_55c6k,55C6K,TCL,TVs,
+tcl_55c7k_55q7c,55C7K/55Q7C,TCL,TVs,
+tcl_55p7k,55P7K,TCL,TVs,
+tcl_55p8k,55P8K,TCL,TVs,
+tcl_65c6k,65C6K,TCL,TVs,
+tcl_65p7k,65P7K,TCL,TVs,
+tcl_65p8k,65P8K,TCL,TVs,
+tcl_75c6k,75C6K,TCL,TVs,
+tcl_75p7k,75P7K,TCL,TVs,
+tcl_75p8k,75P8K,TCL,TVs,
+tcl_85c6k,85C6K,TCL,TVs,
+tcl_85p8k,85P8K,TCL,TVs,
+tornado_32ec3300e,32EC3300E,Tornado,TVs,
+tornado_43ec3300e,43EC3300E,Tornado,TVs,
+tornado_43es4601e,43ES4601E,Tornado,TVs,
+tornado_43us3500e,43US3500E,Tornado,TVs,
+tornado_50qa3400e,50QA3400E,Tornado,TVs,
+tornado_50ua3400e,50UA3400E,Tornado,TVs,
+tornado_50ua5300e,50UA5300E,Tornado,TVs,
+tornado_50us3500e,50US3500E,Tornado,TVs,
+tornado_50us4600e,50US4600E,Tornado,TVs,
+tornado_50us5300e,50US5300E,Tornado,TVs,
+tornado_55ua3400e,55UA3400e,Tornado,TVs,
+tornado_55ua5300e,55UA5300E,Tornado,TVs,
+tornado_55us3500e,55US3500E,Tornado,TVs,
+tornado_58us1500e,58US1500E,Tornado,TVs,
+tornado_65ua3400e,65UA3400E,Tornado,TVs,
+tornado_65ua5300e,65UA5300E,Tornado,TVs,
+tornado_65us1500e,65US1500E,Tornado,TVs,
+tornado_65us3500e,65US3500E,Tornado,TVs,
+tornado_70us1500e,70US1500E,Tornado,TVs,
+tornado_tornado,TORNADO,Tornado,TVs,
+tornado_u,Tornado U,Tornado,TVs,
+toshiba_32v35rp,32V35RP,Toshiba,TVs,
+toshiba_43v37sp,43V37SP,Toshiba,TVs,
+toshiba_50c350rp,50C350RP,Toshiba,TVs,
+toshiba_50u5965ee,50U5965EE,Toshiba,TVs,
+toshiba_55c350rp,55C350RP,Toshiba,TVs,
+toshiba_55m450rp,55M450RP,Toshiba,TVs,
+toshiba_55u5965ea,55U5965EA,Toshiba,TVs,
+toshiba_58m450rp,58M450RP,Toshiba,TVs,
+toshiba_65c350rp,65C350RP,Toshiba,TVs,
+toshiba_65m450rp,65M450RP,Toshiba,TVs,
+toshiba_65u5965ee,65U5965EE,Toshiba,TVs,
+toshiba_65z670sp,65Z670SP,Toshiba,TVs,
+toshiba_75c350rp,75C350RP,Toshiba,TVs,
+toshiba_75m450rp,75M450RP,Toshiba,TVs,
+toshiba_75z670sp,75Z670SP,Toshiba,TVs,
+ultra_fske32h,FSKE32H,Ultra,TVs,
+ultra_ut32rel1,UT32REL1,Ultra,TVs,
+ultra_ut60srel3,UT60SREL3,Ultra,TVs,
+unknown_ata43pls,ATA43PLS,Unknown,TVs,
+xiaomi_56360,56360,Xiaomi,TVs,
+xiaomi_59334,59334,Xiaomi,TVs,
+xiaomi_59581,59581,Xiaomi,TVs,
+xiaomi_67564,67564,Xiaomi,TVs,
+xiaomi_70472,70472,Xiaomi,TVs,
+xiaomi_ela5836gl,ELA5836GL,Xiaomi,TVs,
+xiaomi_ela5844gl,ELA5844GL,Xiaomi,TVs,
+xiaomi_ela6304gl,ELA6304GL,Xiaomi,TVs,
+xiaomi_l32m8_a2me,L32M8-A2ME,Xiaomi,TVs,
+xiaomi_l32m8_p2eg,L32M8-P2EG,Xiaomi,TVs,
+xiaomi_l32m8p2eg,L32M8P2EG,Xiaomi,TVs,
+xiaomi_l32mb_fpeu,L32MB-FPEU,Xiaomi,TVs,
+xiaomi_l43ma_afeg,L43MA-AFEG,Xiaomi,TVs,
+xiaomi_l43mb_afme,L43MB-AFME,Xiaomi,TVs,
+xiaomi_l43mbafme,L43MBAFME,Xiaomi,TVs,
+xiaomi_l50mb_ame,L50MB-AME,Xiaomi,TVs,
+xiaomi_l55ma_aeg,L55MA-AEG,Xiaomi,TVs,
+xiaomi_l55mb_apeu,L55MB-APEU,Xiaomi,TVs,
+xiaomi_l55mb_faeu_l55mb_ame,"L55MB-FAEU, L55MB-AME",Xiaomi,TVs,
+xiaomi_l55mb_fpeu,L55MB-FPEU,Xiaomi,TVs,
+xiaomi_l65ma_seg,L65MA-SEG,Xiaomi,TVs,
+xiaomi_l65ma_seu,L65MA-SEU,Xiaomi,TVs,
+xiaomi_l65mb_ame,L65MB-AME,Xiaomi,TVs,
+xiaomi_l65mb_apme,L65MB-APME,Xiaomi,TVs,
+xiaomi_l75mb_apeu,L75MB-APEU,Xiaomi,TVs,
+xiaomi_tv_q_led_smart_android_framless_a_pro_55_2026,TV Q LED Smart Android Framless A Pro 55 2026,Xiaomi,TVs,
+apple_10_2_inchipadwi_fi256gb_spacegrey,10.2-inchiPadWi-Fi256GB-SpaceGrey,Apple,Tablets,
+apple_10_2_inchipadwi_fi64gb_spacegrey,10.2-inchiPadWi-Fi64GB-SpaceGrey,Apple,Tablets,
+apple_12_9_inchipadprowi_fi128gb_spacegrey,12.9-inchiPadProWi‑Fi128GB-SpaceGrey,Apple,Tablets,
+apple_12_9_inchipadprowi_fi256gb_spacegrey,12.9-inchiPadProWi‑Fi256GB-SpaceGrey,Apple,Tablets,
+apple_tablet_computer,TABLET_COMPUTER,Apple,Tablets,
+apple_ipad,iPad,Apple,Tablets,
+apple_ipad_10_9in,iPad 10.9in,Apple,Tablets,
+apple_ipad_10_9in_a14,iPad 10.9in A14,Apple,Tablets,
+apple_ipad_10_9in_a16,iPad 10.9in A16,Apple,Tablets,
+apple_ipad_11in,iPad 11in,Apple,Tablets,
+apple_ipad_11in_a16,iPad 11in A16,Apple,Tablets,
+apple_ipad_air_11in_m2,iPad Air 11in M2,Apple,Tablets,
+apple_ipad_air_11in_m3,iPad Air 11in M3,Apple,Tablets,
+apple_ipad_air_11in_m4,iPad Air 11in M4,Apple,Tablets,
+apple_ipad_air_13in_m2,iPad Air 13in M2,Apple,Tablets,
+apple_ipad_air_13in_m3,iPad Air 13in M3,Apple,Tablets,
+apple_ipad_air_13in_m4,iPad Air 13in M4,Apple,Tablets,
+apple_ipad_mini,iPad Mini,Apple,Tablets,
+apple_ipad_mini_8_3in,iPad Mini 8.3in,Apple,Tablets,
+apple_ipad_mini_8_3in_a17_pro,iPad Mini 8.3in A17 PRO,Apple,Tablets,
+apple_ipad_pro,iPad Pro,Apple,Tablets,
+apple_ipad_pro_11in,iPad Pro 11in,Apple,Tablets,
+apple_ipad_pro_11in_m4,iPad Pro 11in M4,Apple,Tablets,
+apple_ipad_pro_11in_m5,iPad Pro 11in M5,Apple,Tablets,
+apple_ipad_pro_12_9in,iPad Pro 12.9in,Apple,Tablets,
+apple_ipad_pro_13in_m4,iPad Pro 13in M4,Apple,Tablets,
+apple_ipad_pro_13in_m5,iPad Pro 13in M5,Apple,Tablets,
+gtab_g_tab_p8_kids,G-Tab P8 KIDS,G-Tab,Tablets,
+gtab_g_tab_p8_ram4_plus_4,G-Tab P8 RAM4+4,G-Tab,Tablets,
+gtab_t9_pro,T9 Pro,G-Tab,Tablets,
+google_android,Android,Google,Tablets,
+google_pixel,Pixel,Google,Tablets,
+honor_magic_pad_4,Magic Pad 4,Honor,Tablets,
+honor_pad_10,Pad 10,Honor,Tablets,
+honor_pad_10_grey,Pad 10 Grey,Honor,Tablets,
+honor_pad_20,Pad 20,Honor,Tablets,
+honor_pad_9,Pad 9,Honor,Tablets,
+honor_pad_x7,Pad X7,Honor,Tablets,
+honor_pad_x7_8_7_grey,Pad X7 8.7 Grey,Honor,Tablets,
+honor_pad_x9a,Pad X9a,Honor,Tablets,
+honor_pad_x9a_11_5,"Pad X9a 11.5""",Honor,Tablets,
+huawei_matepad,MatePad,Huawei,Tablets,
+huawei_matepad_11_5,MatePad 11.5,Huawei,Tablets,
+huawei_matepad_11_5_2025,MatePad 11.5 2025,Huawei,Tablets,
+huawei_matepad_11_5_s_2026,MatePad 11.5 S 2026,Huawei,Tablets,
+huawei_matepad_11_5_special_edition,MatePad 11.5 Special Edition,Huawei,Tablets,
+huawei_matepad_12x,MatePad 12X,Huawei,Tablets,
+huawei_matepad_12x_2025,MatePad 12X 2025,Huawei,Tablets,
+huawei_matepad_12x_2026,MatePad 12X 2026,Huawei,Tablets,
+huawei_matepad_12x_white_12gb,MatePad 12X White 12GB,Huawei,Tablets,
+huawei_matepad_air,MatePad Air,Huawei,Tablets,
+huawei_matepad_air_12,"MatePad Air 12""",Huawei,Tablets,
+huawei_matepad_pro_12_2_2025,"MatePad Pro 12.2"" 2025",Huawei,Tablets,
+huawei_matepad_se,MatePad SE,Huawei,Tablets,
+huawei_matepad_se_11,MatePad SE 11,Huawei,Tablets,
+huawei_matepad_se_11_2026,MatePad SE 11 2026,Huawei,Tablets,
+huawei_matepad_se_kids,MatePad SE Kids,Huawei,Tablets,
+huawei_matepad_se_with,Matepad SE With,Huawei,Tablets,
+huawei_matepad_t10s,Matepad T10S,Huawei,Tablets,
+infinix_xpad_30_pro,XPAD 30 Pro,Infinix,Tablets,
+infinix_xpad_30_pro_single_sim,XPAD 30 Pro Single SIM,Infinix,Tablets,
+infinix_xpad_30_pro_single_sim_anthracite_grey,XPAD 30 Pro Single SIM ANTHRACITE GREY,Infinix,Tablets,
+infinix_xpad_30e,XPad 30E,Infinix,Tablets,
+infinix_xpad,Xpad,Infinix,Tablets,
+infinix_xpad_30e_dual_sim_deep_blue_4gb,Xpad 30E Dual SIM Deep Blue 4GB,Infinix,Tablets,
+infinix_xpad_30e_dual_sim_deep_blue_8gb,Xpad 30E Dual SIM Deep Blue 8GB,Infinix,Tablets,
+infinix_xpad_30e_dual_sim_dreamy_purple_4gb,Xpad 30E Dual SIM Dreamy Purple 4GB,Infinix,Tablets,
+infinix_xpad_30e_dual_sim_dreamy_purple_8gb,Xpad 30E Dual SIM Dreamy Purple 8GB,Infinix,Tablets,
+infinix_xpad_30e_dual_sim_forest_green_4gb,Xpad 30E Dual SIM Forest Green 4GB,Infinix,Tablets,
+lenovo_idea_tab,Idea Tab,Lenovo,Tablets,
+lenovo_idea_tab_11,"Idea Tab 11""",Lenovo,Tablets,
+lenovo_idea_tab_luna_grey,Idea Tab Luna Grey,Lenovo,Tablets,
+lenovo_idea_tab_pro,Idea Tab Pro,Lenovo,Tablets,
+lenovo_ideapad_duet_3_11ian8_n100,IdeaPad Duet 3 11IAN8 N100,Lenovo,Tablets,
+lenovo_ideatab,IdeaTab,Lenovo,Tablets,
+lenovo_ideatab_dimensity_6300,IdeaTab Dimensity 6300,Lenovo,Tablets,
+lenovo_legion_tab_tb321fu_12gb_lpddr5x,Legion Tab TB321FU 12GB LPDDR5X,Lenovo,Tablets,
+lenovo_legion_gaming_tab_8_8_12gb,"Legion gaming Tab 8.8"" 12GB",Lenovo,Tablets,
+lenovo_m10_tb_x505x,M10 TB-X505X,Lenovo,Tablets,
+lenovo_m10_tab,M10 Tab,Lenovo,Tablets,
+lenovo_m11_tab,M11 Tab,Lenovo,Tablets,
+lenovo_tab_m10_fhd_plus,TAB M10 FHD PLUS,Lenovo,Tablets,
+lenovo_tb_j606_android,TB-J606 ANDROID,Lenovo,Tablets,
+lenovo_tab,Tab,Lenovo,Tablets,
+lenovo_tab_k11_plus,Tab K11 Plus,Lenovo,Tablets,
+lenovo_tab_m10,Tab M10,Lenovo,Tablets,
+lenovo_tab_m10_3rd_gen,Tab M10 3rd Gen,Lenovo,Tablets,
+lenovo_tab_m10_3rd_gen_zaaf0127eg,Tab M10 3rd Gen ZAAF0127EG,Lenovo,Tablets,
+lenovo_tab_m10_hd,Tab M10 HD,Lenovo,Tablets,
+lenovo_tab_m10_hd_tb_x306x,Tab M10 HD TB-X306X,Lenovo,Tablets,
+lenovo_tab_m11,Tab M11,Lenovo,Tablets,
+lenovo_tab_m8_hd,Tab M8 HD,Lenovo,Tablets,
+lenovo_tab_m9,Tab M9,Lenovo,Tablets,
+lenovo_tab_one_mdt_g85,Tab ONE MDT G85,Lenovo,Tablets,
+lenovo_tab_one,Tab One,Lenovo,Tablets,
+lenovo_tab_p11_2nd_gen,Tab P11 2nd Gen,Lenovo,Tablets,
+lenovo_tab_p12_zach0196eg_mediatek_dimensity_7050_octa_core_processor_8gb_lpddr4x_ram,Tab P12 ZACH0196EG MediaTek Dimensity 7050 Octa-core Processor 8GB LPDDR4x RAM,Lenovo,Tablets,
+lenovo_tab_plus,Tab Plus,Lenovo,Tablets,
+lenovo_tab_plus_zadx0105eg_mediatek_helio_g99,Tab Plus ZADX0105EG MediaTek Helio G99,Lenovo,Tablets,
+lenovo_tab_yoga_plus,Tab Yoga Plus,Lenovo,Tablets,
+lenovo_tab_m10_x505x,Tab-M10 X505X,Lenovo,Tablets,
+lenovo_tabs_p12,Tabs P12,Lenovo,Tablets,
+lenovo_thinktab,ThinkTab,Lenovo,Tablets,
+lenovo_thinktab_x11_gen_1,ThinkTab X11 Gen 1,Lenovo,Tablets,
+lenovo_yt_j706x_tab_8g_plus_256gsg_eg,YT-J706X TAB 8G+256GSG-EG,Lenovo,Tablets,
+lenovo_yoga_tab_plus,Yoga Tab Plus,Lenovo,Tablets,
+lenovo_yoga_tab_plus_snapdragon_8_gen_3,Yoga Tab Plus Snapdragon® 8 Gen 3,Lenovo,Tablets,
+lenovo_zaec0015eg_k11_enhanced_edition_mediatek_helio_g88,ZAEC0015EG K11 Enhanced Edition MediaTek Helio G88,Lenovo,Tablets,
+lenovo_zaec0017eg_k11_enhanced_edition_mediatek_helio_g88,ZAEC0017EG K11 Enhanced Edition MediaTek Helio G88,Lenovo,Tablets,
+realme_pad,PAD,Realme,Tablets,
+samsung_galaxy_tab_a11,Galaxy Tab A11,Samsung,Tablets,
+samsung_galaxy_tab_a11_plus,Galaxy Tab A11+,Samsung,Tablets,
+samsung_galaxy_tab_a11_plus_11,"Galaxy Tab A11+ 11""",Samsung,Tablets,
+samsung_galaxy_tab_a9,Galaxy Tab A9,Samsung,Tablets,
+samsung_galaxy_tab_a9_plus,Galaxy Tab A9 Plus,Samsung,Tablets,
+samsung_galaxy_tab_s10_fe,Galaxy Tab S10 FE,Samsung,Tablets,
+samsung_galaxy_tab_s10_fe_light,Galaxy Tab S10 FE Light,Samsung,Tablets,
+samsung_galaxy_tab_s10_fe_plus,Galaxy Tab S10 FE Plus,Samsung,Tablets,
+samsung_galaxy_tab_s10_fe_plus_13_1,Galaxy Tab S10 FE+ 13.1”,Samsung,Tablets,
+samsung_galaxy_tab_s10_fe_plus_grey,Galaxy Tab S10 FE+ Grey,Samsung,Tablets,
+samsung_galaxy_tab_s10_lite,Galaxy Tab S10 Lite,Samsung,Tablets,
+samsung_galaxy_tab_s10_plus_moonstone_gray_12gb,Galaxy Tab S10 Plus Moonstone Gray 12GB,Samsung,Tablets,
+samsung_galaxy_tab_s10_plus_platinum_silver_12gb,Galaxy Tab S10 Plus Platinum Silver 12GB,Samsung,Tablets,
+samsung_galaxy_tab_s10_ultra,Galaxy Tab S10 Ultra,Samsung,Tablets,
+samsung_galaxy_tab_s10_ultra_14_6,"Galaxy Tab S10 Ultra 14.6""",Samsung,Tablets,
+samsung_galaxy_tab_s10_ultra_keyboard_case_includes,Galaxy Tab S10 Ultra Keyboard Case Includes,Samsung,Tablets,
+samsung_galaxy_tab_s10_ultra_moonstone_gray_12gb,Galaxy Tab S10 Ultra Moonstone Gray 12GB,Samsung,Tablets,
+samsung_galaxy_tab_s10_ultra_platinum_silver_12gb,Galaxy Tab S10 Ultra Platinum Silver 12GB,Samsung,Tablets,
+samsung_galaxy_tab_s10_plus,Galaxy Tab S10+,Samsung,Tablets,
+samsung_galaxy_tab_s10_plus_plus,Galaxy Tab S10+ Plus,Samsung,Tablets,
+samsung_galaxy_tab_s11,Galaxy Tab S11,Samsung,Tablets,
+samsung_galaxy_tab_s11_11,"Galaxy Tab S11 11""",Samsung,Tablets,
+samsung_galaxy_tab_s11_artificial_intelligence,Galaxy Tab S11 Artificial Intelligence,Samsung,Tablets,
+samsung_galaxy_tab_s11_ultra,Galaxy Tab S11 Ultra,Samsung,Tablets,
+samsung_galaxy_tab_s11_ultra_artificial_intelligence,Galaxy Tab S11 Ultra Artificial Intelligence,Samsung,Tablets,
+samsung_galaxy_tab_s6_lite,Galaxy Tab S6 Lite,Samsung,Tablets,
+samsung_galaxy_tab_s6_lite_mint,Galaxy Tab S6 Lite Mint,Samsung,Tablets,
+samsung_galaxy_tab_s9_fe,Galaxy Tab S9 FE,Samsung,Tablets,
+samsung_galaxy_tab_s9_fe_mint_green,Galaxy Tab S9 FE Mint Green,Samsung,Tablets,
+samsung_galaxy_tab_s9_fe_plus,Galaxy Tab S9 FE Plus,Samsung,Tablets,
+samsung_galaxy_tab_s9_ultra,Galaxy Tab S9 Ultra,Samsung,Tablets,
+samsung_tab_samsung_galaxy_s11_ultra_grey,Tab Samsung Galaxy S11 Ultra Grey,Samsung,Tablets,
+tcl_apollo_9032x,Apollo 9032X,TCL,Tablets,
+tcl_tab_11_fe,Tab 11 FE,TCL,Tablets,
+tcl_tablet,Tablet,TCL,Tablets,
+xiaomi_mi_lcd_writing,Mi LCD Writing,Xiaomi,Tablets,
+xiaomi_pad_7,Pad 7,Xiaomi,Tablets,
+xiaomi_pad_8,Pad 8,Xiaomi,Tablets,
+xiaomi_pad_8_pro,Pad 8 Pro,Xiaomi,Tablets,
+xiaomi_pad_8_pro_11_2,Pad 8 Pro 11.2'',Xiaomi,Tablets,
+xiaomi_redmi_pad_2,Redmi Pad 2,Xiaomi,Tablets,
+xiaomi_redmi_pad_2_only,Redmi Pad 2 Only,Xiaomi,Tablets,
+xiaomi_redmi_pad_2_pro,Redmi Pad 2 Pro,Xiaomi,Tablets,
+xiaomi_redmi_pad_pro,Redmi Pad Pro,Xiaomi,Tablets,
+xiaomi_redmi_pad_se,Redmi Pad SE,Xiaomi,Tablets,
+xiaomi_redmi_pad_se_8_7,Redmi Pad SE 8.7,Xiaomi,Tablets,
+apple_new_apple_watch_ultra_2,New Apple Watch Ultra 2,Apple,Wearables,Smartwatches
+apple_watch_ultra2_49_bk_ti_bk_tml_l,WATCH ULTRA2 49 BK TI BK TML L,Apple,Wearables,Smartwatches
+apple_watch_se,Watch SE,Apple,Wearables,Smartwatches
+apple_watch_se_3,Watch SE 3,Apple,Wearables,Smartwatches
+apple_watch_series_10,Watch Series 10,Apple,Wearables,Smartwatches
+apple_watch_series_11,Watch Series 11,Apple,Wearables,Smartwatches
+apple_watch_series_12,Watch Series 12,Apple,Wearables,Smartwatches
+apple_watch_series_9,Watch Series 9,Apple,Wearables,Smartwatches
+apple_watch_ultra_2,Watch Ultra 2,Apple,Wearables,Smartwatches
+apple_watch_ultra_3,Watch Ultra 3,Apple,Wearables,Smartwatches
+apple_watch_ultra_4,Watch Ultra 4,Apple,Wearables,Smartwatches
+armfit_180_mah_deep2_zeero_membership_fee,180 mAh DEEP2 Zeero Membership fee,Armfit,Wearables,Activity Trackers
+armfit_deep_zeero,Deep Zeero,Armfit,Wearables,Activity Trackers
+armfit_deep_zeero_membership_fee,Deep Zeero Membership fee,Armfit,Wearables,Activity Trackers
+armfit_deep2_zeero_membership_fee,Deep2 Zeero Membership Fee,Armfit,Wearables,Activity Trackers
+blukasa_smart_glasses,Smart Glasses,Blukasa,Wearables,Glasses
+bose_frames_tempo,Frames Tempo,Bose,Wearables,Glasses
+cardoo_box_1_bundle,Box 1 Bundle,CardoO,Wearables,Virtual Reality
+cardoo_go,Go,CardoO,Wearables,Virtual Reality
+cardoo_pro_l,Pro L,CardoO,Wearables,Virtual Reality
+cardoo_vr_box_go,VR Box Go,CardoO,Wearables,Virtual Reality
+cardoo_vr_box_max,VR Box Max,CardoO,Wearables,Virtual Reality
+cardoo_vr_box_pro,VR Box Pro,CardoO,Wearables,Virtual Reality
+cardoo_vr_box_pro_wired_vr_glasses,VR Box Pro Wired VR Glasses,CardoO,Wearables,Virtual Reality
+cardoo_vr_go,VR Go,CardoO,Wearables,Virtual Reality
+cardoo_vr_max,VR Max,CardoO,Wearables,Virtual Reality
+cardoo_vr_pro,VR Pro,CardoO,Wearables,Virtual Reality
+catxq_unknown,unknown,Catxq,Wearables,Glasses
+chamelo_aura,Aura,Chamelo,Wearables,Glasses
+chamelo_dragon_smart_sunglasses,Dragon Smart Sunglasses,Chamelo,Wearables,Glasses
+chamelo_falcon_smart_sunglasses,Falcon Smart sunglasses,Chamelo,Wearables,Glasses
+chamelo_infinity_black,Infinity Black,Chamelo,Wearables,Glasses
+chamelo_infinity_tortoise_smart_sunglasses,Infinity Tortoise Smart Sunglasses,Chamelo,Wearables,Glasses
+chamelo_music_shield_gen_2_smart_sunglasses,Music Shield GEN 2 Smart Sunglasses,Chamelo,Wearables,Glasses
+chamelo_music_shield_smart_sunglasses,Music Shield smart sunglasses,Chamelo,Wearables,Glasses
+chamelo_prime_smart_sunglasses,Prime Smart Sunglasses,Chamelo,Wearables,Glasses
+chamelo_veil_smart_sunglasses,Veil Smart sunglasses,Chamelo,Wearables,Glasses
+dpvr_g6_ai_smart_glasses,G6 AI Smart Glasses,Dpvr,Wearables,Glasses
+enet_vr_box_vr102,VR Box VR102,Enet,Wearables,Virtual Reality
+fitbit_170_mah_versa_2,170 mAh Versa 2,Fitbit,Wearables,Smartwatches
+fitbit_ace_lte,Ace LTE,Fitbit,Wearables,Smartwatches
+fitbit_charge_4,Charge 4,Fitbit,Wearables,Activity Trackers
+fitbit_charge_4_nfc_advanced,Charge 4 NFC Advanced,Fitbit,Wearables,Activity Trackers
+fitbit_charge_4_special_edition,Charge 4 Special Edition,Fitbit,Wearables,Activity Trackers
+fitbit_charge_6,Charge 6,Fitbit,Wearables,Activity Trackers
+fitbit_fb511glnv_versa_3,FB511GLNV Versa 3,Fitbit,Wearables,Smartwatches
+fitbit_fb512glwt_sense_advanced,FB512GLWT Sense Advanced,Fitbit,Wearables,Smartwatches
+fitbit_google_ace_lte,Google Ace LTE,Fitbit,Wearables,Smartwatches
+fitbit_google_fitbit_air,Google Fitbit Air,Fitbit,Wearables,Activity Trackers
+fitbit_google_fitbit_air_smart,Google Fitbit Air Smart,Fitbit,Wearables,Activity Trackers
+fitbit_google_fitbit_air_special_edition_stephen_curry,Google Fitbit Air Special Edition Stephen Curry,Fitbit,Wearables,Activity Trackers
+fitbit_google_fitbit_edge,Google Fitbit Edge,Fitbit,Wearables,Activity Trackers
+fitbit_inspire_2,Inspire 2,Fitbit,Wearables,Activity Trackers
+fitbit_inspire_3,Inspire 3,Fitbit,Wearables,Activity Trackers
+fitbit_inspire_hr_swimproof,Inspire HR Swimproof,Fitbit,Wearables,Activity Trackers
+fitbit_sense_2,Sense 2,Fitbit,Wearables,Smartwatches
+fitbit_sense_2_advanced,Sense 2 Advanced,Fitbit,Wearables,Activity Trackers
+fitbit_versa_2,Versa 2,Fitbit,Wearables,Smartwatches
+fitbit_versa_2_special_edition,Versa 2 Special Edition,Fitbit,Wearables,Smartwatches
+fitbit_versa_3,Versa 3,Fitbit,Wearables,Smartwatches
+fitbit_versa_3_health_fitness,Versa 3 Health & Fitness,Fitbit,Wearables,Smartwatches
+fitbit_versa_4,Versa 4,Fitbit,Wearables,Smartwatches
+fitbit_versa_4_fitness,Versa 4 Fitness,Fitbit,Wearables,Smartwatches
+garmin_cirqa_smart_band_up_to_10_days_battery_life,CIRQA Smart Band-Up to 10 Days Battery Life,Garmin,Wearables,Activity Trackers
+garmin_cirqa_smart_band,CIRQA™ Smart Band,Garmin,Wearables,Activity Trackers
+garmin_forerunner_165_black_slate_grey,FORERUNNER 165 BLACK/SLATE GREY,Garmin,Wearables,Activity Trackers
+garmin_fenix_8,Fenix 8,Garmin,Wearables,Activity Trackers
+garmin_forerunner_165_music_berry_lilac,Forerunner 165 Music Berry/Lilac,Garmin,Wearables,Activity Trackers
+garmin_forerunner_165_music_turqoise_aqua,Forerunner 165 Music Turqoise/Aqua,Garmin,Wearables,Activity Trackers
+garmin_forerunner_245,Forerunner 245,Garmin,Wearables,Activity Trackers
+garmin_forerunner_55,Forerunner 55,Garmin,Wearables,Activity Trackers
+garmin_instinct_e,Instinct E,Garmin,Wearables,Activity Trackers
+garmin_vivoactive_5_wi_fi,VIVOACTIVE 5 WI-FI,Garmin,Wearables,Activity Trackers
+garmin_vivosmart_5,Vivosmart 5,Garmin,Wearables,Activity Trackers
+garmin_vivofit_jr_3_disney_princess_kids,vivofit jr 3 disney princess kids,Garmin,Wearables,Activity Trackers
+garmin_vivofit_jr_3,vivofit jr. 3,Garmin,Wearables,Activity Trackers
+garmin_v_voactive_6,vívoactive® 6,Garmin,Wearables,Activity Trackers
+garmin_v_vosmart_5,vívosmart® 5,Garmin,Wearables,Activity Trackers
+garmin_forerunner_570,® Forerunner® 570,Garmin,Wearables,Activity Trackers
+generic_00001,00001,Generic,Wearables,Glasses
+generic_ae_018_za,AE-018-ZA,Generic,Wearables,Glasses
+generic_ai_translation_smart_glasses,AI Translation Smart Glasses,Generic,Wearables,Glasses
+generic_audio_glasses,Audio Glasses,Generic,Wearables,Glasses
+generic_black_glasses,Black Glasses,Generic,Wearables,Glasses
+generic_bluetooth_sunglasses,Bluetooth Sunglasses,Generic,Wearables,Glasses
+generic_gs06_smart_glasses,GS06 Smart Glasses,Generic,Wearables,Glasses
+generic_music_glasses,Music Glasses,Generic,Wearables,Glasses
+generic_sg_12_pro_smart_audio_glasses,SG-12 Pro Smart Audio Glasses,Generic,Wearables,Glasses
+generic_sg_16_pro_smart_audio_glasses,SG-16 Pro Smart Audio Glasses,Generic,Wearables,Glasses
+generic_sg_25_smart_audio_glasses,SG-25 Smart Audio Glasses,Generic,Wearables,Glasses
+generic_she1152,SHE1152,Generic,Wearables,Glasses
+generic_so_sg01_blk,SO-SG01-BLK,Generic,Wearables,Glasses
+generic_smart,Smart,Generic,Wearables,Glasses
+generic_smart_ai_translation_glasses,Smart AI Translation Glasses,Generic,Wearables,Glasses
+generic_smart_audio_glasses,Smart Audio Glasses,Generic,Wearables,Glasses
+generic_smart_audio_glasses_sg_11_pro,Smart Audio Glasses SG-11 Pro,Generic,Wearables,Glasses
+generic_smart_audio_shades,Smart Audio Shades,Generic,Wearables,Glasses
+generic_smart_audio_sunglasses_for_men_women,Smart Audio Sunglasses for Men & Women,Generic,Wearables,Glasses
+generic_smart_glasses,Smart Glasses,Generic,Wearables,Glasses
+generic_sultan_optics,Sultan Optics,Generic,Wearables,Glasses
+generic_sultan_optics_chatgpt_ai_smart_glasses,Sultan Optics ChatGPT AI Smart Glasses,Generic,Wearables,Glasses
+generic_sultan_optics_m01_ai_translation_smart_glasses,Sultan Optics M01 AI Translation Smart Glasses,Generic,Wearables,Glasses
+generic_sultan_optics_smart_audio_glasses,Sultan Optics Smart Audio Glasses,Generic,Wearables,Glasses
+generic_sultan_optics_smart_audio_sunglasses_for_women,Sultan Optics Smart Audio Sunglasses for Women,Generic,Wearables,Glasses
+generic_sultan_optics_smart_glasses,Sultan Optics Smart Glasses,Generic,Wearables,Glasses
+generic_sunglasses,Sunglasses,Generic,Wearables,Glasses
+generic_wireless,Wireless,Generic,Wearables,Glasses
+generic_wireless_glasses,Wireless Glasses,Generic,Wearables,Glasses
+generic_wireless_smart_glasses,Wireless Smart Glasses,Generic,Wearables,Glasses
+generic_wireless_smart_sunglasses,Wireless Smart Sunglasses,Generic,Wearables,Glasses
+generic_wireless_voice_shades,Wireless Voice Shades,Generic,Wearables,Glasses
+generic_unknown,unknown,Generic,Wearables,Glasses
+google_306_mah_pixel_watch_2,306 mAh Pixel Watch 2,Google,Wearables,Smartwatches
+google_306_mah_pixel_watch_2_matte,306 mAh Pixel Watch 2 Matte,Google,Wearables,Smartwatches
+google_fitbit_air,Fitbit Air,Google,Wearables,Activity Trackers
+google_fitbit_air_special_edition_stephen_curry_band,Fitbit Air Special Edition Stephen Curry Band,Google,Wearables,Activity Trackers
+google_fitbit_air_special_pokemon_edition,Fitbit Air Special Pokemon Edition,Google,Wearables,Activity Trackers
+google_pixel_android,Pixel Android,Google,Wearables,Smartwatches
+google_pixel_lte_watch,Pixel LTE Watch,Google,Wearables,Smartwatches
+google_pixel_watch_2,Pixel Watch 2,Google,Wearables,Smartwatches
+google_pixel_watch_2_champagne_gold,Pixel Watch 2 Champagne Gold,Google,Wearables,Smartwatches
+google_pixel_watch_3,Pixel Watch 3,Google,Wearables,Smartwatches
+honor_300_mah_choice,300 mAh CHOICE,Honor,Wearables,Smartwatches
+honor_455_mah_magic_watch_2,455 mAh Magic Watch 2,Honor,Wearables,Smartwatches
+honor_480_mah_watch_fit,480 mAh Watch Fit,Honor,Wearables,Smartwatches
+honor_495_mah_honor_watch_fit_active,495 mAh Honor Watch Fit Active,Honor,Wearables,Smartwatches
+honor_band_10,Band 10,Honor,Wearables,Activity Trackers
+honor_band_10_nfc_1_57,Band 10 NFC 1.57'',Honor,Wearables,Activity Trackers
+honor_band_6,Band 6,Honor,Wearables,Activity Trackers
+honor_band_6_meteorite,Band 6 Meteorite,Honor,Wearables,Activity Trackers
+honor_band_6_sandstone_grey,Band 6 Sandstone Grey,Honor,Wearables,Activity Trackers
+honor_band_7,Band 7,Honor,Wearables,Activity Trackers
+honor_choice_watch_6i,CHOICE Watch 6i,Honor,Wearables,Smartwatches
+honor_choice_band,Choice Band,Honor,Wearables,Smartwatches
+honor_choice_d4,Choice D4,Honor,Wearables,Smartwatches
+honor_choice_watch,Choice Watch,Honor,Wearables,Smartwatches
+honor_choice_watch_2_pro,Choice Watch 2 Pro,Honor,Wearables,Smartwatches
+honor_choice_watch_2i,Choice Watch 2i,Honor,Wearables,Smartwatches
+honor_choice_watch_2i_1_85,"Choice Watch 2i 1.85""",Honor,Wearables,Smartwatches
+honor_choice_watch_2i_white,Choice Watch 2i White,Honor,Wearables,Smartwatches
+honor_gs_3,GS 3,Honor,Wearables,Smartwatches
+honor_hbe_b19_magicwatch_2,HBE-B19 MagicWatch 2,Honor,Wearables,Smartwatches
+honor_magicwatch_2,MagicWatch 2,Honor,Wearables,Smartwatches
+honor_smart_band_7,Smart Band 7,Honor,Wearables,Activity Trackers
+honor_watch_4,Watch 4,Honor,Wearables,Smartwatches
+honor_watch_4_pro,Watch 4 Pro,Honor,Wearables,Smartwatches
+honor_watch_5_ultra,Watch 5 Ultra,Honor,Wearables,Smartwatches
+honor_watch_6,Watch 6,Honor,Wearables,Smartwatches
+honor_watch_band_7,Watch Band 7,Honor,Wearables,Smartwatches
+honor_watch_fit_active,Watch Fit Active,Honor,Wearables,Smartwatches
+honor_watch_gs_3,Watch GS 3,Honor,Wearables,Smartwatches
+honor_watch_magic_2,Watch Magic 2,Honor,Wearables,Smartwatches
+honor_watch_x5i,Watch X5i,Honor,Wearables,Smartwatches
+honor_x5i,X5i,Honor,Wearables,Smartwatches
+huawei_125_mah_band_4,125 mAh Band 4,Huawei,Wearables,Activity Trackers
+huawei_140_mah_band_9,140 mAh Band 9,Huawei,Wearables,Smartwatches
+huawei_4e_smart_bracelet_2_wearing_modes_timer_grey,4e Smart Bracelet 2 Wearing Modes Timer Grey,Huawei,Wearables,Activity Trackers
+huawei_band_10,Band 10,Huawei,Wearables,Smartwatches
+huawei_band_11,Band 11,Huawei,Wearables,Smartwatches
+huawei_band_11_health,Band 11 Health &,Huawei,Wearables,Activity Trackers
+huawei_band_11_pro,Band 11 Pro,Huawei,Wearables,Activity Trackers
+huawei_band_11_pro_health_gnss_position,Band 11 Pro Health & GNSS Position,Huawei,Wearables,Activity Trackers
+huawei_band_3e,Band 3e,Huawei,Wearables,Smartwatches
+huawei_band_4,Band 4,Huawei,Wearables,Activity Trackers
+huawei_band_4_heart_rate_sleep_monitor,Band 4 Heart Rate Sleep Monitor,Huawei,Wearables,Activity Trackers
+huawei_band_4e,Band 4e,Huawei,Wearables,Activity Trackers
+huawei_band_4e_6_axis_motion_sensor_fitness,Band 4e 6-Axis Motion Sensor Fitness,Huawei,Wearables,Activity Trackers
+huawei_band_4e_fitness,Band 4e Fitness,Huawei,Wearables,Activity Trackers
+huawei_band_4e_smart_band,Band 4e Smart Band,Huawei,Wearables,Activity Trackers
+huawei_band_7,Band 7,Huawei,Wearables,Activity Trackers
+huawei_band_7_graphite,Band 7 Graphite,Huawei,Wearables,Smartwatches
+huawei_band_7_lea_b19,Band 7 LEA-B19,Huawei,Wearables,Smartwatches
+huawei_band_8,Band 8,Huawei,Wearables,Smartwatches
+huawei_band_9,Band 9,Huawei,Wearables,Smartwatches
+huawei_cm_33_a,CM 33 A,Huawei,Wearables,Smartwatches
+huawei_d3,D3,Huawei,Wearables,Smartwatches
+huawei_fit_2_watch_band_strap_silicone_replacement_wristband,Fit 2 Watch Band Strap Silicone Replacement Wristband,Huawei,Wearables,Activity Trackers
+huawei_fit_4_pro,Fit 4 Pro,Huawei,Wearables,Activity Trackers
+huawei_honor_band_6,HONOR Band 6,Huawei,Wearables,Activity Trackers
+huawei_honor_7_silicone_watch_band,Honor 7 Silicone Watch Band,Huawei,Wearables,Activity Trackers
+huawei_smart_band_4,Smart Band 4,Huawei,Wearables,Activity Trackers
+huawei_smart_band_7,Smart Band 7,Huawei,Wearables,Activity Trackers
+huawei_smart_band_7_health,Smart Band 7 Health,Huawei,Wearables,Activity Trackers
+huawei_smart_band_7_wilderness,Smart Band 7 Wilderness,Huawei,Wearables,Activity Trackers
+huawei_watch_5,WATCH 5,Huawei,Wearables,Smartwatches
+huawei_watch_5_soc_l29l,WATCH 5 SOC-L29L,Huawei,Wearables,Smartwatches
+huawei_watch_d3,WATCH D3,Huawei,Wearables,Smartwatches
+huawei_watch_fit_4,WATCH FIT 4,Huawei,Wearables,Smartwatches
+huawei_watch_fit_4_pro,WATCH FIT 4 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_fit_5,WATCH FIT 5,Huawei,Wearables,Smartwatches
+huawei_watch_fit_5_pro,WATCH FIT 5 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_fit4_pro,WATCH FIT4 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_fit_3,WATCH Fit 3,Huawei,Wearables,Smartwatches
+huawei_watch_gt_3,WATCH GT 3,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_jana_b19f,WATCH GT 5 JANA-B19F,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_jana_b19fc,WATCH GT 5 JANA-B19FC,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_jana_b19l,WATCH GT 5 JANA-B19L,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_jana_b19m,WATCH GT 5 JANA-B19M,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_pro_vili_b29f,WATCH GT 5 PRO VILI-B29F,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_pro_vili_b29m,WATCH GT 5 PRO VILI-B29M,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_vili_b19f,WATCH GT 5 VILI-B19F,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_vili_b19l,WATCH GT 5 VILI-B19L,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_vili_b19w,WATCH GT 5 VILI-B19W,Huawei,Wearables,Smartwatches
+huawei_watch_gt_6,WATCH GT 6,Huawei,Wearables,Smartwatches
+huawei_watch_gt_6_pro,WATCH GT 6 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_gt_runner_2,WATCH GT Runner 2,Huawei,Wearables,Smartwatches
+huawei_watch_gt5,WATCH GT5,Huawei,Wearables,Smartwatches
+huawei_watch_gt5_pro,WATCH GT5 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_gt7,WATCH GT7,Huawei,Wearables,Smartwatches
+huawei_watch_gt7_pro,WATCH GT7 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_fit4,Watch FIT4,Huawei,Wearables,Smartwatches
+huawei_watch_fit,Watch Fit,Huawei,Wearables,Smartwatches
+huawei_watch_fit_4_sya_b09,Watch Fit 4 SYA-B09,Huawei,Wearables,Smartwatches
+huawei_watch_fit_mini,Watch Fit Mini,Huawei,Wearables,Smartwatches
+huawei_watch_fit_mini_light_gold_aluminum_case,Watch Fit Mini Light Gold Aluminum Case,Huawei,Wearables,Smartwatches
+huawei_watch_fit_new,Watch Fit New,Huawei,Wearables,Smartwatches
+huawei_watch_gt_2_2019_bluetoothsports,Watch GT 2 2019 BluetoothSports,Huawei,Wearables,Activity Trackers
+huawei_watch_gt_5,Watch GT 5,Huawei,Wearables,Smartwatches
+huawei_watch_gt_5_pro,Watch GT 5 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_gt_6_atum_b19w,Watch GT 6 Atum-B19W,Huawei,Wearables,Smartwatches
+huawei_watch_gt_6_pro_atum_b29m,Watch GT 6 Pro Atum-B29M,Huawei,Wearables,Smartwatches
+huawei_watch_gt_6_pro_atum_b29w,Watch GT 6 Pro Atum-B29W,Huawei,Wearables,Smartwatches
+huawei_watch_gt_7,Watch GT 7,Huawei,Wearables,Smartwatches
+huawei_watch_gt_7_pro,Watch GT 7 Pro,Huawei,Wearables,Smartwatches
+huawei_watch_gt4,Watch GT4,Huawei,Wearables,Smartwatches
+huawei_watch_ultimate,Watch Ultimate,Huawei,Wearables,Smartwatches
+huawei_watch_ultimate_2,Watch Ultimate 2,Huawei,Wearables,Smartwatches
+huawei_watch_fit_2021_all_day_spo2_monitoring1_long_battery_life_1_64,"Watch fit 2021 All-Day SpO2 Monitoring1 Long Battery Life 1.64""",Huawei,Wearables,Activity Trackers
+infinix_2_in_1_earbuds,2 in 1 Earbuds &,Infinix,Wearables,Smartwatches
+infinix_3_plus_xw3p,3 Plus XW3P,Infinix,Wearables,Smartwatches
+infinix_300_mah,300 mAh,Infinix,Wearables,Smartwatches
+infinix_300_mah_300_mah_xwatch_h4,300 mAh 300 mAh XWatch H4,Infinix,Wearables,Smartwatches
+infinix_300_mah_infinix_xw3e,300 mAh Infinix XW3E,Infinix,Wearables,Smartwatches
+infinix_300_mah_infinix_xwatch_3_we,300 mAh Infinix XWatch 3 WE,Infinix,Wearables,Smartwatches
+infinix_300_mah_xwatch_h4,300 mAh XWatch H4,Infinix,Wearables,Smartwatches
+infinix_350_mah_infinix_xwatch_h5_pro,350 mAh Infinix XWatch H5 Pro,Infinix,Wearables,Smartwatches
+infinix_350_mah_xwatch_h5_pro,350 mAh XWatch H5 Pro,Infinix,Wearables,Smartwatches
+infinix_gtwatch_5_pro,GTWatch 5 Pro,Infinix,Wearables,Smartwatches
+infinix_h4,H4,Infinix,Wearables,Smartwatches
+infinix_h4_xw4l,H4 XW4L,Infinix,Wearables,Smartwatches
+infinix_n4,N4,Infinix,Wearables,Smartwatches
+infinix_n4_pro,N4 Pro,Infinix,Wearables,Smartwatches
+infinix_n4_xw4,N4 XW4,Infinix,Wearables,Smartwatches
+infinix_n5_pro_combines_premium_craftsmanship,N5 Pro combines premium craftsmanship,Infinix,Wearables,Smartwatches
+infinix_watch_n4_pro,WATCH N4 Pro,Infinix,Wearables,Smartwatches
+infinix_watch_3gt,Watch 3GT,Infinix,Wearables,Smartwatches
+infinix_xband,XBand,Infinix,Wearables,Smartwatches
+infinix_xband_4,XBand 4,Infinix,Wearables,Activity Trackers
+infinix_xw1,XW1,Infinix,Wearables,Smartwatches
+infinix_xw4b,XW4B,Infinix,Wearables,Smartwatches
+infinix_xwatch_3_gt,XWatch 3 GT,Infinix,Wearables,Smartwatches
+infinix_xwatch_3_plus_xw3p,XWatch 3 Plus XW3P,Infinix,Wearables,Smartwatches
+infinix_xwatch_3_we,XWatch 3 WE,Infinix,Wearables,Smartwatches
+infinix_xwatch_h4,XWatch H4,Infinix,Wearables,Smartwatches
+infinix_xwatch_h4_xw4l_2_04_hd_touch_screen,"XWatch H4 XW4L 2.04"" HD Touch Screen",Infinix,Wearables,Smartwatches
+infinix_xwatch_h5_pro,XWatch H5 Pro,Infinix,Wearables,Smartwatches
+infinix_xwatch_n4,XWatch N4,Infinix,Wearables,Smartwatches
+infinix_xwatch_n4_pro_xw4e,XWatch N4 Pro XW4E,Infinix,Wearables,Smartwatches
+infinix_xwatch_n4_xw4,XWatch N4 XW4,Infinix,Wearables,Smartwatches
+infinix_xwatch_n4_pro,XWatch N4 pro,Infinix,Wearables,Smartwatches
+infinix_xwatch_n5_pro,XWatch N5 Pro,Infinix,Wearables,Smartwatches
+infinix_xwatch_xw3e,XWatch XW3E,Infinix,Wearables,Smartwatches
+infinix_xwatch3gt_xw3gt,XWatch3GT- XW3GT,Infinix,Wearables,Smartwatches
+infinix_nfinix_xwatch_n5_pro,nfinix XWatch N5 Pro,Infinix,Wearables,Smartwatches
+itel_2_ultra,2 Ultra,Itel,Wearables,Smartwatches
+itel_220_mah_1_83_sones,220 mAh 1.83'' Sones,Itel,Wearables,Smartwatches
+itel_220_mah_o20,220 mAh O20,Itel,Wearables,Smartwatches
+itel_270_mah,270 mAh,Itel,Wearables,Smartwatches
+itel_270_mah_itel_o15,270 mAh itel O15,Itel,Wearables,Smartwatches
+itel_300_mah,300 mAh,Itel,Wearables,Smartwatches
+itel_300_mah_climber_one_isw_043,300 mAh Climber One ISW-043,Itel,Wearables,Smartwatches
+itel_340_mah_fit_o18,340 mAh Fit O18,Itel,Wearables,Smartwatches
+itel_climber_one,Climber One,Itel,Wearables,Smartwatches
+itel_edge_r1_pro,Edge R1 Pro,Itel,Wearables,Smartwatches
+itel_fit,Fit,Itel,Wearables,Smartwatches
+itel_o20b,O20B,Itel,Wearables,Smartwatches
+itel_o23,O23,Itel,Wearables,Smartwatches
+itel_sones,Sones,Itel,Wearables,Smartwatches
+itel_storm_plus_isw_o15_2_01_ultra_large_hd_screen,"Storm Plus ISW-O15 2.01"" Ultra-Large HD Screen",Itel,Wearables,Smartwatches
+itel_storm_ultra,Storm Ultra,Itel,Wearables,Smartwatches
+itel_unicorn_pro,Unicorn Pro,Itel,Wearables,Smartwatches
+jbl_soundgear_frames_round_sound_sunglasses,Soundgear Frames Round Sound Sunglasses,JBL,Wearables,Glasses
+joyroom_180_mah_180_mah_jr_ft1_pro_health_monitoring,180 mAh 180 mAh JR-FT1 Pro Health Monitoring,Joyroom,Wearables,Smartwatches
+joyroom_220_mah_jr_fc2,220 mAh JR-FC2,Joyroom,Wearables,Smartwatches
+joyroom_280_mah_fit_life_series_upgraded_2026,280 mAh Fit Life Series Upgraded 2026,Joyroom,Wearables,Smartwatches
+joyroom_300_mah_300_mah_jr_fv1,300 mAh 300 mAh JR-FV1,Joyroom,Wearables,Smartwatches
+joyroom_300_mah_jr_fc3_series,300 mAh JR-FC3 Series,Joyroom,Wearables,Smartwatches
+joyroom_300_mah_jr_ft5_fit_life,300 mAh JR-FT5 Fit-Life,Joyroom,Wearables,Smartwatches
+joyroom_300_mah_venture_series,300 mAh Venture Series,Joyroom,Wearables,Smartwatches
+joyroom_300mah_jr_ft5_fit_life,300mAh JR-FT5 Fit-Life,Joyroom,Wearables,Smartwatches
+joyroom_350_mah,350 mAh,Joyroom,Wearables,Smartwatches
+joyroom_350_mah_350_mah_fit_life_series_jr_ft3s,350 mAh 350 mAh Fit-life Series JR-FT3S,Joyroom,Wearables,Smartwatches
+joyroom_350_mah_jr_fc2_pro,350 mAh JR-FC2 Pro,Joyroom,Wearables,Smartwatches
+joyroom_fit_life_series_upgraded_2026,Fit Life Series Upgraded 2026,Joyroom,Wearables,Smartwatches
+joyroom_jr_fc2_pro,JR-FC2 Pro,Joyroom,Wearables,Smartwatches
+joyroom_jr_fc3_classic,JR-FC3 Classic,Joyroom,Wearables,Smartwatches
+joyroom_jr_fc3_classic_series,JR-FC3 Classic Series,Joyroom,Wearables,Smartwatches
+joyroom_jr_fs1_1_7,"JR-FS1 1.7""",Joyroom,Wearables,Smartwatches
+joyroom_jr_ft3_s,JR-FT3 S,Joyroom,Wearables,Smartwatches
+joyroom_jr_ft3s_fit_life_series_1_96,JR-FT3S Fit-life Series 1.96″,Joyroom,Wearables,Smartwatches
+joyroom_jr_ft5_fit_life_series,JR-FT5 Fit-Life series,Joyroom,Wearables,Smartwatches
+joyroom_jr_fv1_venture_series,JR-FV1 Venture Series,Joyroom,Wearables,Smartwatches
+joyroom_jr_ft6_fit_life_series,Jr-FT6 Fit-Life Series,Joyroom,Wearables,Smartwatches
+joyroom_premium_series_ladies,Premium Series Ladies,Joyroom,Wearables,Smartwatches
+joyroom_vanture_series_ultra,Vanture Series Ultra,Joyroom,Wearables,Smartwatches
+joyroom_jr_ft3_pro_fit_life_series,jr-ft3 pro fit-life series,Joyroom,Wearables,Smartwatches
+lenovo_300_mah_fit,300 mAh Fit,Lenovo,Wearables,Smartwatches
+lenovo_black,Black,Lenovo,Wearables,Activity Trackers
+lenovo_fitness_sports_tracker,Fitness Sports Tracker,Lenovo,Wearables,Activity Trackers
+lenovo_green,Green,Lenovo,Wearables,Activity Trackers
+lenovo_hw01,HW01,Lenovo,Wearables,Activity Trackers
+lenovo_hw01_plus,HW01 Plus,Lenovo,Wearables,Activity Trackers
+lenovo_purple,Purple,Lenovo,Wearables,Activity Trackers
+meta_oakley,Oakley,Meta,Wearables,Virtual Reality
+meta_quest_3_512gb,Quest 3 512GB,Meta,Wearables,Virtual Reality
+meta_quest_3_advanced_all_in_one_vr_headset_512gb,Quest 3 Advanced All-In-One VR Headset 512GB,Meta,Wearables,Virtual Reality
+meta_quest_3_elite_strap,Quest 3 Elite Strap,Meta,Wearables,Virtual Reality
+meta_quest_3s_128gb,Quest 3S 128GB,Meta,Wearables,Virtual Reality
+meta_quest_3s_256gb,Quest 3S 256GB,Meta,Wearables,Virtual Reality
+meta_ray_ban,RAY-BAN,Meta,Wearables,Glasses
+meta_ray_ban_headliner,RAY-BAN Headliner,Meta,Wearables,Glasses
+meta_ray_ban_meta_wayfarer_rw4008_601_71_53,RAY-BAN Meta Wayfarer Rw4008 601/71 53,Meta,Wearables,Glasses
+meta_ray_ban_rw_4008_601st353_smart_glasses_f_matte_black_l_polar_gradient_graphite_black_large_size_s53,RAY-BAN Rw 4008 601St353 Smart Glasses F Matte Black/L Polar Gradient Graphite Black Large Size S53,Meta,Wearables,Glasses
+meta_ray_ban_skyler,RAY-BAN Skyler,Meta,Wearables,Glasses
+meta_ray_ban_wayfarer,RAY-BAN Wayfarer,Meta,Wearables,Glasses
+meta_ray_ban_wayfarer_rw4006_shiny_black_frames,RAY-BAN Wayfarer Rw4006 Shiny Black Frames,Meta,Wearables,Glasses
+meta_ray_ban_wayfarer_rw4008_large_matte_black_clear_graphite_green_transition_black_large_size_s53,RAY-BAN Wayfarer Rw4008 Large Matte Black Clear Graphite Green Transition Black Large Size S53,Meta,Wearables,Glasses
+meta_ray_ban_wearable_x_skyler_rw4010_601_mf_52_clear_to_cerulean_blue_photochromic_lenses_black_medium_size_s52,RAY-BAN Wearable X Skyler Rw4010 601/Mf-52 / Clear To Cerulean Blue Photochromic Lenses Black Medium Size S52,Meta,Wearables,Glasses
+meta_shinezone_oculus,Shinezone Oculus,Meta,Wearables,Virtual Reality
+meta_tragetasche_f_r_meta_quest,Tragetasche für Meta Quest,Meta,Wearables,Virtual Reality
+meta_quest_3_advanced_all_in_one_vr_headset,Meta Quest 3 Advanced All-In-One VR Headset,Meta Quest,Wearables,Virtual Reality
+mibro_a1,A1,Mibro,Wearables,Smartwatches
+mibro_a3,A3,Mibro,Wearables,Smartwatches
+mibro_c3,C3,Mibro,Wearables,Smartwatches
+mibro_c4,C4,Mibro,Wearables,Smartwatches
+mibro_c4_2_01,C4 2.01”,Mibro,Wearables,Smartwatches
+mibro_c4_dark_gray,C4 Dark Gray,Mibro,Wearables,Smartwatches
+mibro_ciora,Ciora,Mibro,Wearables,Smartwatches
+mibro_fit,Fit,Mibro,Wearables,Smartwatches
+mibro_gs_active,GS Active,Mibro,Wearables,Smartwatches
+mibro_gs_active_sport,GS Active Sport,Mibro,Wearables,Smartwatches
+mibro_gs_explorer_desert_white,GS Explorer Desert White,Mibro,Wearables,Smartwatches
+mibro_gs_explorer_s,GS Explorer S,Mibro,Wearables,Smartwatches
+mibro_gs_explorer_s_titanium,GS Explorer S Titanium,Mibro,Wearables,Smartwatches
+mibro_gs_pro_2,GS Pro 2,Mibro,Wearables,Smartwatches
+mibro_gs_pro2,GS Pro2,Mibro,Wearables,Smartwatches
+mibro_heart_rate_sleep_monitoring_multi_language_a1,Heart Rate Sleep Monitoring Multi-Language A1,Mibro,Wearables,Smartwatches
+mibro_lite,Lite,Mibro,Wearables,Smartwatches
+mibro_lite_3,Lite 3,Mibro,Wearables,Smartwatches
+mibro_lite_3_pro,Lite 3 Pro,Mibro,Wearables,Smartwatches
+mibro_lite_3_rose_gold,Lite 3 Rose Gold,Mibro,Wearables,Smartwatches
+mibro_lite_3pro,Lite 3PRO,Mibro,Wearables,Smartwatches
+mibro_lite_3pro_khaki_gray,Lite 3PRO Khaki Gray,Mibro,Wearables,Smartwatches
+mibro_lite_3pro_rose_gold,Lite 3PRO Rose Gold,Mibro,Wearables,Smartwatches
+mibro_lite3_pro,Lite3 Pro,Mibro,Wearables,Smartwatches
+mibro_t1,T1,Mibro,Wearables,Smartwatches
+mibro_t2,T2,Mibro,Wearables,Smartwatches
+mibro_t2_calling,T2 Calling,Mibro,Wearables,Smartwatches
+mibro_t2_deep_blue,T2 DEEP BLUE,Mibro,Wearables,Smartwatches
+mibro_watch_c4,Watch C4,Mibro,Wearables,Smartwatches
+mibro_watch_fit,Watch Fit,Mibro,Wearables,Smartwatches
+mibro_watch_gs_explorer_s,Watch GS Explorer S,Mibro,Wearables,Smartwatches
+mibro_watch_gs_pro_2,Watch GS Pro 2,Mibro,Wearables,Smartwatches
+mibro_watch_gs_pro2_light_beige,Watch GS Pro2 Light Beige,Mibro,Wearables,Smartwatches
+mibro_watch_gt_xpaw026,Watch GT XPAW026,Mibro,Wearables,Smartwatches
+mibro_watch_lite_2_1_3,"Watch Lite 2 1.3""",Mibro,Wearables,Smartwatches
+mibro_3_1_3,ميبرو ساعة لايت 3، خاصية الاتصال ، شاشة اموليد 1.3 بوصة,Mibro,Wearables,Smartwatches
+mnvoeq_ai_smart,AI Smart,Mnvoeq,Wearables,Glasses
+motorola_moto,Moto,Motorola,Wearables,Smartwatches
+motorola_moto_watch,Moto Watch,Motorola,Wearables,Smartwatches
+motorola_moto_watch_120,Moto Watch 120,Motorola,Wearables,Smartwatches
+motorola_moto_watch_fit,Moto Watch Fit,Motorola,Wearables,Smartwatches
+okh_unknown,unknown,OKH,Wearables,Glasses
+one_electric_smart,Smart,One Electric,Wearables,Glasses
+oneplus_500_mah_oneplus_watch_2r,500 mAh OnePlus Watch 2R,OnePlus,Wearables,Smartwatches
+oneplus_buds_3,Buds 3,OnePlus,Wearables,Smartwatches
+oneplus_watch_2_google_wearos,Watch 2 Google WearOS,OnePlus,Wearables,Smartwatches
+oneplus_watch_2_google_wearos_screen_size_1_43,Watch 2 Google WearOS Screen Size 1.43,OnePlus,Wearables,Smartwatches
+oneplus_watch_lite,Watch Lite,OnePlus,Wearables,Smartwatches
+oppo_band,Band,Oppo,Wearables,Activity Trackers
+oraimo_200_mah_osw_16,200 mAh OSW 16,Oraimo,Wearables,Smartwatches
+oraimo_2r_osw_30,2R OSW-30,Oraimo,Wearables,Smartwatches
+oraimo_3_pro_osw_34,3 Pro Osw- 34,Oraimo,Wearables,Smartwatches
+oraimo_300_mah,300 mAh,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo,300 mAh Oraimo,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_6_lite_2_01,300 mAh Oraimo Watch 6 Lite 2.01'',Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_6n,300 mAh Oraimo Watch 6N,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_6r,300 mAh Oraimo Watch 6R,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_es_2_1_95,300 mAh Oraimo Watch ES 2 1.95″,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_nova_2_lite,300 mAh Oraimo Watch Nova 2 Lite,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_nova_2r_lite_1_43,"300 mAh Oraimo Watch Nova 2R Lite 1.43""",Oraimo,Wearables,Smartwatches
+oraimo_300_mah_watch_4_plus,300 mAh Watch 4 Plus,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_watch_5,300 mAh Watch 5,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_watch_6_lite,300 mAh Watch 6 Lite,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_watch_nova_2r,300 mAh Watch Nova 2R,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_watch_nova_2r_lite,300 mAh Watch Nova 2R Lite,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_5_lite,300 mAh oraimo Watch 5 Lite,Oraimo,Wearables,Smartwatches
+oraimo_300_mah_oraimo_watch_6_hayato_x_free_fire_2_01_hd_screen,"300 mAh oraimo Watch 6 HAYATO X Free Fire 2.01"" HD Screen",Oraimo,Wearables,Smartwatches
+oraimo_340_mah_watch_nova_am_2_01,"340 mAh Watch Nova AM 2.01""",Oraimo,Wearables,Smartwatches
+oraimo_4_plus_osw_801,4 Plus OSW- 801,Oraimo,Wearables,Smartwatches
+oraimo_5_max,5 Max,Oraimo,Wearables,Smartwatches
+oraimo_5r_osw_820,5R OSW-820,Oraimo,Wearables,Smartwatches
+oraimo_nova_2,Nova 2,Oraimo,Wearables,Smartwatches
+oraimo_nova_2_osw_814,Nova 2 OSW-814,Oraimo,Wearables,Smartwatches
+oraimo_nova_2r_lite_1_43_osw_824,"Nova 2R Lite 1.43"" OSW-824",Oraimo,Wearables,Smartwatches
+oraimo_osw_8000n,OSW-8000N,Oraimo,Wearables,Smartwatches
+oraimo_osw_8004n,OSW-8004N,Oraimo,Wearables,Smartwatches
+oraimo_osw_802n_watch_nova_v,OSW-802N Watch Nova V,Oraimo,Wearables,Smartwatches
+oraimo_osw_804,OSW-804,Oraimo,Wearables,Smartwatches
+oraimo_osw_804_watch_5_max_tahilalats,OSW-804 Watch 5 Max Tahilalats,Oraimo,Wearables,Smartwatches
+oraimo_osw_805_watch_5,OSW-805 Watch 5,Oraimo,Wearables,Smartwatches
+oraimo_osw_807_watch_6,OSW-807 Watch 6,Oraimo,Wearables,Smartwatches
+oraimo_osw_810_watch_es_2,OSW-810 Watch ES 2,Oraimo,Wearables,Smartwatches
+oraimo_osw_812_watch_nova_am_2_01,"OSW-812 Watch Nova AM 2.01""",Oraimo,Wearables,Smartwatches
+oraimo_osw_814,OSW-814,Oraimo,Wearables,Smartwatches
+oraimo_osw_825n_watch_6rn,OSW-825N Watch 6RN,Oraimo,Wearables,Smartwatches
+oraimo_pro_nt_osw_850h,Pro NT OSW-850H,Oraimo,Wearables,Smartwatches
+oraimo_tempo_s2_blood_oxygen_heart_rate,Tempo S2 Blood Oxygen Heart Rate,Oraimo,Wearables,Smartwatches
+oraimo_watch_2_pro,Watch 2 Pro,Oraimo,Wearables,Smartwatches
+oraimo_watch_2r,Watch 2R,Oraimo,Wearables,Smartwatches
+oraimo_watch_2r_osw_30,Watch 2R OSW-30,Oraimo,Wearables,Smartwatches
+oraimo_watch_3_pro_osw_34_bt_call_quickly_reply_health_monitor,Watch 3 Pro OSW-34 BT Call Quickly Reply Health Monitor,Oraimo,Wearables,Smartwatches
+oraimo_watch_4_plus,Watch 4 Plus,Oraimo,Wearables,Smartwatches
+oraimo_watch_4_plus_osw_801,Watch 4 Plus OSW-801,Oraimo,Wearables,Smartwatches
+oraimo_watch_5,Watch 5,Oraimo,Wearables,Smartwatches
+oraimo_watch_5_lite_2_01_hd,"Watch 5 Lite 2.01"" HD",Oraimo,Wearables,Smartwatches
+oraimo_watch_6,Watch 6,Oraimo,Wearables,Smartwatches
+oraimo_watch_6_lite,Watch 6 Lite,Oraimo,Wearables,Smartwatches
+oraimo_watch_6n,Watch 6N,Oraimo,Wearables,Smartwatches
+oraimo_watch_6r,Watch 6R,Oraimo,Wearables,Smartwatches
+oraimo_watch_7_curved_metal,Watch 7 Curved Metal,Oraimo,Wearables,Smartwatches
+oraimo_watch_er_1_43,"Watch ER 1.43""",Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_2_lite,Watch Nova 2 Lite,Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_2r_lite,Watch Nova 2R Lite,Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_2r_lite_osw_824,Watch Nova 2R Lite OSW-824,Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_n_2_04,Watch Nova N 2.04'',Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_r_1_39_panda_glass,Watch Nova R 1.39'' Panda Glass,Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_r_osw_821n,Watch Nova R OSW-821N,Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_v_2_01_hd_video_watch_faces,"Watch Nova V 2.01"" HD Video Watch Faces",Oraimo,Wearables,Smartwatches
+oraimo_watch_nova_v_osw_802n,Watch Nova V OSW-802N,Oraimo,Wearables,Smartwatches
+oraimo_watch_pro_nt_1_43,"Watch Pro NT 1.43""",Oraimo,Wearables,Smartwatches
+oraimo_osw_16p,oraimo -osw-16p,Oraimo,Wearables,Smartwatches
+oraimo_unknown,unknown,Oraimo,Wearables,Smartwatches
+passland_ai_smart_glasses,AI Smart Glasses,Passland,Wearables,Glasses
+playstation_vr2,VR2,Playstation,Wearables,Virtual Reality
+porodo_smart_bracelet,Smart Bracelet,Porodo,Wearables,Activity Trackers
+porodo_track_fit_smart_fitness_band,Track Fit Smart Fitness Band,Porodo,Wearables,Activity Trackers
+porodo_trackfit,TrackFit,Porodo,Wearables,Activity Trackers
+porodo_trackfit_apex,TrackFit Apex,Porodo,Wearables,Activity Trackers
+porodo_trackfit_neo_smart_health_tracking_band,TrackFit Neo Smart Health Tracking Band,Porodo,Wearables,Activity Trackers
+porodo_trackfit_pro_smart_fitness_band,TrackFit Pro Smart Fitness Band,Porodo,Wearables,Activity Trackers
+porodo_trackfit_smart_fitness_band,TrackFit Smart Fitness Band,Porodo,Wearables,Activity Trackers
+porodo_trackfit_pro,Trackfit Pro,Porodo,Wearables,Activity Trackers
+porodo_trackfit_pro_smart_bracelet,Trackfit Pro Smart Bracelet,Porodo,Wearables,Activity Trackers
+ray_ban_meta_wayfarer_ray_smart_glasses,Meta Wayfarer Ray Smart Glasses,Ray Ban,Wearables,Virtual Reality
+ray_ban_ray_ban,RAY-BAN,Ray Ban,Wearables,Virtual Reality
+samsung_200_mah_galaxy_watch_4_classic,200 mAh Galaxy Watch 4 Classic,Samsung,Wearables,Smartwatches
+samsung_284_mah_galaxy_watch_6,284 mAh Galaxy Watch 6,Samsung,Wearables,Smartwatches
+samsung_fit_3,Fit 3,Samsung,Wearables,Smartwatches
+samsung_galaxy_active_2,Galaxy Active 2,Samsung,Wearables,Smartwatches
+samsung_galaxy_ai_watch_8_sm_l330nzsalta_latin_american_version_sm_l330nz,Galaxy Ai Watch 8 SM-L330NZSALTA Latin American Version SM-L330NZ,Samsung,Wearables,Smartwatches
+samsung_galaxy_fit3,Galaxy Fit3,Samsung,Wearables,Activity Trackers
+samsung_galaxy_fit3_light_and_sleek_fitness_band,Galaxy Fit3 Light and Sleek Fitness Band,Samsung,Wearables,Smartwatches
+samsung_galaxy_fit3_sport_band,Galaxy Fit3 Sport Band,Samsung,Wearables,Smartwatches
+samsung_galaxy_ring,Galaxy Ring,Samsung,Wearables,Activity Trackers
+samsung_galaxy_watch_4,Galaxy Watch 4,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_4_classic,Galaxy Watch 4 Classic,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_5,Galaxy Watch 5,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_5_lte,Galaxy Watch 5 LTE,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_6,Galaxy Watch 6,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_7,Galaxy Watch 7,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_8,Galaxy Watch 8,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_8_classic,Galaxy Watch 8 Classic,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_9,Galaxy Watch 9,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_ultra,Galaxy Watch Ultra,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_ultra_2,Galaxy Watch Ultra 2,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_ultra_2025,Galaxy Watch Ultra 2025,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_ultra_lte_international_version,Galaxy Watch Ultra LTE International Version,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch_ultra2,Galaxy Watch Ultra2,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch6,Galaxy Watch6,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch6_classic,Galaxy Watch6 Classic,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch7,Galaxy Watch7,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch7_ai,Galaxy Watch7 AI,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch7_classic,Galaxy Watch7 Classic,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch8,Galaxy Watch8,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch8_classic,Galaxy Watch8 Classic,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch8_graphite,Galaxy Watch8 Graphite,Samsung,Wearables,Smartwatches
+samsung_galaxy_watch9,Galaxy Watch9,Samsung,Wearables,Smartwatches
+samsung_l500_galaxy_watch8_classic,L500 Galaxy Watch8 Classic,Samsung,Wearables,Smartwatches
+samsung_sm_r910nzbamea_galaxy_watch5,SM-R910NZBAMEA Galaxy Watch5,Samsung,Wearables,Smartwatches
+samsung_vr_shinecon_headset,VR SHINECON Headset,Samsung,Wearables,Virtual Reality
+samsung_watch9,Watch9,Samsung,Wearables,Smartwatches
+shenzhen_lvtel_communication_equipment_co_ltd_smart_glasses,Smart Glasses,Shenzhen Lvtel Communication Equipment Co Ltd,Wearables,Glasses
+shinelife_vr_ii_version_vr,VR II Version VR,Shinelife,Wearables,Virtual Reality
+sony_playstation_5_slim_edition_console_1tb_hard_disk,PlayStation 5 Slim Edition Console 1TB Hard Disk,Sony,Wearables,Virtual Reality
+sony_playstation_vr2,PlayStation VR2,Sony,Wearables,Virtual Reality
+sony_vr_headset_sony_playstation_vr2,VR Headset Sony PlayStation VR2,Sony,Wearables,Virtual Reality
+sony_xreal_one_pro_ar_glasses,XREAL One Pro AR Glasses,Sony,Wearables,Glasses
+startrc_games_large_carrying_case_for_meta_quest_3,Large Carrying Case for Meta Quest 3,Startrc Games,Wearables,Virtual Reality
+startrc_games_vr_headset_for_nintendo_switch_2,VR Headset for Nintendo Switch 2,Startrc Games,Wearables,Virtual Reality
+sultan_optics_auto_tinting_smart_glasses,Auto-Tinting Smart Glasses,Sultan Optics,Wearables,Glasses
+sultan_optics_black_wireless_audio_sunglasses,Black Wireless Audio Sunglasses,Sultan Optics,Wearables,Glasses
+titan_celestor,Celestor,Titan,Wearables,Smartwatches
+titan_maestro,Maestro,Titan,Wearables,Smartwatches
+titan_new_talk,New Talk,Titan,Wearables,Smartwatches
+tulbeys_unknown,unknown,Tulbeys,Wearables,Glasses
+vr_box_3d_adjust_glasses_vr_headset_black_white,3D Adjust Glasses VR Headset Black/White,Vr Box,Wearables,Virtual Reality
+vr_box_virtaul_reality_3d_glass_black_white,Virtaul Reality 3D Glass Black/White,Vr Box,Wearables,Virtual Reality
+vr_box_virtaul_reality_glasses_black_white,Virtaul Reality Glasses Black/White,Vr Box,Wearables,Virtual Reality
+vr_box_unknown,unknown,Vr Box,Wearables,Virtual Reality
+vr_shinecon_shinecon_g04e,SHINECON G04E,Vr Shinecon,Wearables,Virtual Reality
+vr_shinecon_shinecon_g05,SHINECON G05,Vr Shinecon,Wearables,Virtual Reality
+vr_shinecon_shinecon_g12,SHINECON G12,Vr Shinecon,Wearables,Virtual Reality
+vr_shinecon_shinecon_vr_headset,Shinecon VR Headset,Vr Shinecon,Wearables,Virtual Reality
+vr_shinecon_v7_android,V7 Android,Vr Shinecon,Wearables,Virtual Reality
+vrbox_3d_vr_headset_white_black,3D VR Headset White/Black,Vrbox,Wearables,Virtual Reality
+whoop_4_0,4.0,WHOOP,Wearables,Activity Trackers
+whoop_5_0_peak,5.0 Peak,WHOOP,Wearables,Activity Trackers
+whoop_life,Life,WHOOP,Wearables,Activity Trackers
+whoop_one,One,WHOOP,Wearables,Activity Trackers
+whoop_peak,Peak,WHOOP,Wearables,Activity Trackers
+xo_unknown,unknown,XO,Wearables,Glasses
+xiaomi_233_mah_smart_band_11,233 mAh Smart Band 11,Xiaomi,Wearables,Smartwatches
+xiaomi_233_mah_xiaomi_smart_band_11,233 mAh Xiaomi Smart Band 11,Xiaomi,Wearables,Smartwatches
+xiaomi_233_mah_xiaomi_smart_band_11_ceramic_edition,233 mAh Xiaomi Smart Band 11 Ceramic Edition,Xiaomi,Wearables,Smartwatches
+xiaomi_263_mah_ai_glasses_monochrome_electrochromic_version,263 mAh AI Glasses Monochrome Electrochromic Version,Xiaomi,Wearables,Glasses
+xiaomi_263_mah_xiaomi_ai_glasses_color_electrochromic_version,263 mAh Xiaomi AI Glasses Color Electrochromic Version,Xiaomi,Wearables,Glasses
+xiaomi_263_mah_xiaomi_ai_glasses_black,263 mAh Xiaomi Ai Glasses-Black,Xiaomi,Wearables,Glasses
+xiaomi_350_mah_smart_band_9_pro,350 mAh Smart Band 9 Pro,Xiaomi,Wearables,Smartwatches
+xiaomi_470_mah_redmi_watch_5_active,470 mAh Redmi Watch 5 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_470_mah_redmi_watch_5_lite,470 mAh Redmi Watch 5 Lite,Xiaomi,Wearables,Smartwatches
+xiaomi_480_mah_smart_band_8_pro,480 mAh Smart Band 8 Pro,Xiaomi,Wearables,Smartwatches
+xiaomi_486_mah_xiaomi_watch_s4,486 mAh Xiaomi Watch S4,Xiaomi,Wearables,Smartwatches
+xiaomi_495_mah_redmi_watch_4,495 mAh Redmi Watch 4,Xiaomi,Wearables,Smartwatches
+xiaomi_band_7_pro,Band 7 Pro,Xiaomi,Wearables,Smartwatches
+xiaomi_band_7_pro_smart_bracelet,Band 7 Pro Smart Bracelet,Xiaomi,Wearables,Smartwatches
+xiaomi_band_9_active,Band 9 Active,Xiaomi,Wearables,Activity Trackers
+xiaomi_mi,Mi,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_active_matte_silver_high_definition_visual_experience_redesigned,REDMI Watch 6 Active Matte Silver High-Definition visual experience Redesigned,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_active_midnight_black_high_definition_visual_experience_redesigned,REDMI Watch 6 Active Midnight Black High-Definition visual experience Redesigned,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_active_sunset_orange_high_definition_visual_experience_redesigned,REDMI Watch 6 Active Sunset Orange High-Definition visual experience Redesigned,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_lite,REDMI Watch 6 Lite,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_lite_black_ultra_hd_large_screen_experience_enhanced_sports,REDMI Watch 6 Lite Black Ultra-HD large-screen experience Enhanced Sports,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_lite_steel_gray_ultra_hd_large_screen_experience_enhanced_sports,REDMI Watch 6 Lite Steel Gray Ultra-HD large-screen experience Enhanced Sports,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi,Redmi,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_lite_2,Redmi Lite 2,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_2_lite,Redmi Watch 2 Lite,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_3_active,Redmi Watch 3 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_4,Redmi Watch 4,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5,Redmi Watch 5,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5_active,Redmi Watch 5 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5_active_bhr8790gl,Redmi Watch 5 Active BHR8790GL,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5_lite,Redmi Watch 5 Lite,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5_lite_stylish,Redmi Watch 5 Lite Stylish,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_5_obsidian,Redmi Watch 5 Obsidian,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6,Redmi Watch 6,Xiaomi,Wearables,Smartwatches
+xiaomi_redmi_watch_6_active,Redmi Watch 6 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_s1_active,S1 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_s4,S4,Xiaomi,Wearables,Smartwatches
+xiaomi_silicone_band_for_apple_watch,Silicone Band for Apple Watch,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_10,Smart Band 10,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_10_ceramic_edition,Smart Band 10 Ceramic Edition,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_10_pro,Smart Band 10 Pro,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_11,Smart Band 11,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_11_active_black_high_refresh_rate_large_screen_exquisite_appearance_upgrade_super_long_battery_life_supports_50_sports_modes,Smart Band 11 Active Black High-Refresh Rate & Large Screen Exquisite appearance upgrade Super Long Battery Life Supports 50 Sports Modes,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_11_active_gray_high_refresh_rate_large_screen_exquisite_appearance_upgrade_super_long_battery_life_supports_50_sports_modes,Smart Band 11 Active Gray High-Refresh Rate & Large Screen Exquisite appearance upgrade Super Long Battery Life Supports 50 Sports Modes,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_11_active_pomelo_pink_high_refresh_rate_large_screen_exquisite_appearance_upgrade_super_long_battery_life_supports_50_sports_modes,Smart Band 11 Active Pomelo Pink High-Refresh Rate & Large Screen Exquisite appearance upgrade Super Long Battery Life Supports 50 Sports Modes,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_7,Smart Band 7,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_8,Smart Band 8,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_8_pro,Smart Band 8 Pro,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_8_pro_sports_band,Smart Band 8 Pro Sports Band,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_9,Smart Band 9,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_9_active,Smart Band 9 Active,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_9_arctic,Smart Band 9 Arctic,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_9_pro,Smart Band 9 Pro,Xiaomi,Wearables,Smartwatches
+xiaomi_smart_band_9_pro_moonlight_silver,Smart Band 9 Pro Moonlight Silver,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_9_pro_obsidian_black,Smart Band 9 Pro Obsidian Black,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_band_9_pro_rose_gold,Smart Band 9 Pro Rose Gold,Xiaomi,Wearables,Activity Trackers
+xiaomi_smart_ceramic_pearl_edition_band_11,Smart Ceramic Pearl Edition Band 11,Xiaomi,Wearables,Smartwatches
+xiaomi_watch_2_black_case,Watch 2 Black Case,Xiaomi,Wearables,Smartwatches
+xiaomi_watch_5,Watch 5,Xiaomi,Wearables,Smartwatches
+xiaomi_watch_s1,Watch S1,Xiaomi,Wearables,Smartwatches
+xiaomi_watch_s1_active_1_43_touch_screen,"Watch S1 Active 1.43"" Touch Screen",Xiaomi,Wearables,Smartwatches
+xiaomi_watch_s4,Watch S4,Xiaomi,Wearables,Smartwatches
+xiaomi_watch_s5,Watch S5,Xiaomi,Wearables,Smartwatches
+xoomeer_ai_smart_glasses_color_changing,AI Smart Glasses Color Changing,Xoomeer,Wearables,Glasses
+xr_loud_smart_sunglasses,Smart Sunglasses,Xr Loud,Wearables,Glasses
