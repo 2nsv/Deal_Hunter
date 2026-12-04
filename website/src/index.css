@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  html[lang='en'] {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  html[lang='ar'] {
+    font-family: 'Cairo', 'Tajawal', 'Inter', system-ui, sans-serif;
+  }
+
+  /* Prevent positive letter-spacing from breaking Arabic ligatures */
+  html[dir='rtl'] * {
+    letter-spacing: 0 !important;
+  }
+
+  /* Custom subtle scrollbars */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-100 dark:bg-obsidian-900;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 dark:bg-obsidian-700 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
+  }
+}
+
+@layer components {
+  .dh-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .dh-card {
+    @apply bg-white dark:bg-obsidian-850 border border-slate-200/90 dark:border-obsidian-700/80 rounded-xl shadow-card dark:shadow-dark-card transition-all duration-200;
+  }
+
+  .dh-card-interactive {
+    @apply dh-card hover:border-slate-300 dark:hover:border-slate-600 hover:shadow-card-hover dark:hover:shadow-dark-hover hover:-translate-y-0.5;
+  }
+
+  .dh-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg font-semibold text-sm
+      bg-brand-500 hover:bg-brand-600 active:bg-brand-700 text-slate-950
+      dark:bg-brand-500 dark:hover:bg-brand-400 dark:text-obsidian-950
+      transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-obsidian-900;
+  }
+
+  .dh-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg font-medium text-sm
+      bg-white dark:bg-obsidian-800 border border-slate-200 dark:border-obsidian-700
+      text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-obsidian-700
+      transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500;
+  }
+
+  .dh-input {
+    @apply w-full rounded-lg bg-white dark:bg-obsidian-900 border border-slate-200 dark:border-obsidian-700
+      text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-500
+      text-sm px-3 py-2 transition-colors
+      focus:outline-none focus:border-brand-500 dark:focus:border-brand-400 focus:ring-2 focus:ring-brand-500/20;
+  }
+
+  .dh-badge {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs font-semibold;
+  }
+
+  .tabular-price {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Hide horizontal scrollbar on filter pill rails while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Isolate LTR product names & specs cleanly inside RTL layouts */
+.bidi-isolate {
+  unicode-bidi: isolate;
+}
+
+input[type='search']::-webkit-search-cancel-button,
+input[type='search']::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+  display: none;
+}
