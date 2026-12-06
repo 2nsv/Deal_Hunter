@@ -1,0 +1,53 @@
+name: Daily Deal Hunter Price Refresh
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 04:00 AM Cairo time daily
+  workflow_dispatch:
+    inputs:
+      stores:
+        description: "Stores to update (all, or comma-separated: dream2000,dubaiphone,noon,amazon)"
+        required: true
+        default: "all"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install pipeline dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Run daily price updaters & sync Databricks Bronze -> Silver -> Gold -> JSON
+        env:
+          DATABRICKS_HOST: ${{ secrets.DATABRICKS_HOST }}
+          DATABRICKS_TOKEN: ${{ secrets.DATABRICKS_TOKEN }}
+          DATABRICKS_WAREHOUSE_ID: ${{ secrets.DATABRICKS_WAREHOUSE_ID }}
+        run: |
+          STORES="${{ github.event.inputs.stores || 'all' }}"
+          python pipeline/sync_pipeline.py --stores "$STORES"
+
+      - name: Commit refreshed Gold JSON data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add website/public/data/
+          if git diff --cached --quiet; then
+            echo "No JSON data changes to commit."
+          else
+            git commit -m "chore(data): daily price refresh ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
