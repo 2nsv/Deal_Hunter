@@ -22,6 +22,8 @@
 
 **4 Marketplaces** &nbsp; | &nbsp; **8 Product Categories** &nbsp; | &nbsp; **Medallion Architecture** &nbsp; | &nbsp; **Cloud Data Platform**
 
+🌐 **Live Demo:** [Deal Hunter Website](https://turtle0shell.github.io/NHA-5-020/#/)
+
 </div>
 
 ---
