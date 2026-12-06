@@ -1,10 +1,6 @@
 """
-Unified fast daily price/stock/seller updater for Deal Hunter (all 4 stores).
-Uses curl_cffi with cached static specs + safe upsert + block circuit-breakers.
-
-Usage:
-  python pipeline/daily_price_updater.py --data-dir work/raw --stores all
-  python pipeline/daily_price_updater.py --data-dir work/raw --stores dream2000,dubaiphone --limit 10
+Unified fast parallel daily price/stock/seller updater for Deal Hunter (all 4 stores).
+Uses curl_cffi with cached static specs + safe upsert + circuit-breakers + 35-min soft deadline.
 """
 
 from __future__ import annotations
@@ -33,6 +29,8 @@ STRICT_CURRENCY_RE = re.compile(
 )
 RSC_SENTINEL_RE = re.compile(r"^\$(?:undefined|Infinity|-Infinity|NaN|[L@SFQ][A-Za-z0-9_]*|[0-9a-fA-F]{1,4})$")
 
+SOFT_DEADLINE_MINUTES = 35  # Stops scraping cleanly so Databricks sync ALWAYS finishes before timeout
+
 MIN_FLOOR_EGP = {
     "Mobile Phones": 400.0,
     "Tablets": 1500.0,
@@ -54,6 +52,10 @@ AMAZON_BLOCK_SIGS = (
     "type the characters you see in this image",
     "validatecaptcha",
 )
+
+
+def log(msg: str) -> None:
+    print(msg, flush=True)
 
 
 def now_stamp() -> tuple[str, str]:
@@ -111,12 +113,13 @@ def parse_count(val: Any) -> int | None:
 
 
 # ==================== 1. DREAM 2000 (Shopify .js) ====================
-def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 4) -> dict[str, int]:
+def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 5) -> dict[str, int]:
     df = pd.read_csv(csv_path, dtype={"variant_id": str, "sku": str, "parent_sku": str, "barcode": str})
     handles = df["product_handle"].dropna().astype(str).str.lower().unique().tolist()
     if limit:
         handles = handles[:limit]
 
+    log(f"[Dream 2000] Starting {len(handles)} handles ({workers} workers)...")
     headers = {
         "accept": "application/json, text/javascript, */*; q=0.01",
         "accept-language": "en-US,en;q=0.9",
@@ -136,20 +139,20 @@ def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 4)
         return tl.s
 
     def fetch_handle(handle: str):
-        time.sleep(random.uniform(0.25, 0.65))
+        time.sleep(random.uniform(0.15, 0.40))
         sess = get_sess()
         for url in (f"https://dream2000.com/en/products/{handle}.js", f"https://dream2000.com/products/{handle}.js"):
             for attempt in range(1, 3):
                 try:
-                    r = sess.get(url, headers=headers, timeout=18)
+                    r = sess.get(url, headers=headers, timeout=15)
                     if r.status_code == 200 and (r.text or "").strip().startswith("{"):
                         return handle, r.json()
                     if r.status_code in (403, 429):
-                        time.sleep(2.5 * attempt)
+                        time.sleep(2.0 * attempt)
                     elif r.status_code == 404:
                         break
                 except Exception:
-                    time.sleep(1.0 * attempt)
+                    time.sleep(0.8 * attempt)
         return handle, None
 
     updates_by_key: dict[tuple[str, str], dict[str, Any]] = {}
@@ -158,7 +161,9 @@ def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 4)
 
     try:
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            for handle, payload in ex.map(fetch_handle, handles):
+            futs = [ex.submit(fetch_handle, h) for h in handles]
+            for n, fut in enumerate(as_completed(futs), 1):
+                handle, payload = fut.result()
                 if not isinstance(payload, dict) or not payload.get("variants"):
                     fail_handles += 1
                     continue
@@ -184,6 +189,8 @@ def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 4)
                         "scrape_date": s_date,
                         "scrape_time": s_time,
                     }
+                if n % 100 == 0 or n == len(handles):
+                    log(f"[Dream 2000] {n}/{len(handles)} handles | ok={ok_handles} | fail={fail_handles}")
     finally:
         for s in sessions:
             try:
@@ -201,7 +208,7 @@ def update_dream2000(csv_path: Path, limit: int | None = None, workers: int = 4)
             updated_rows += 1
 
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    print(f"[Dream 2000] Handles ok={ok_handles}/{len(handles)} (fail={fail_handles}) | Updated rows={updated_rows}")
+    log(f"[Dream 2000] DONE | handles_ok={ok_handles}/{len(handles)} | rows_updated={updated_rows}")
     return {"handles_ok": ok_handles, "handles_fail": fail_handles, "rows_updated": updated_rows}
 
 
@@ -321,12 +328,13 @@ def _dp_parse_price(entry: Any, fallback_obj: Any = None):
     return finalize_pricing(orig, curr)
 
 
-def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 4) -> dict[str, int]:
+def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 5) -> dict[str, int]:
     df = pd.read_csv(csv_path, dtype={"variant_id": str, "sku": str, "parent_sku": str, "barcode": str})
     handles = df["product_handle"].dropna().astype(str).str.lower().unique().tolist()
     if limit:
         handles = handles[:limit]
 
+    log(f"[Dubai Phone] Starting {len(handles)} handles ({workers} workers)...")
     headers = {
         "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "accept-language": "en-US,en;q=0.9",
@@ -345,22 +353,22 @@ def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 4
         return tl.s
 
     def fetch_handle(handle: str):
-        time.sleep(random.uniform(0.25, 0.65))
+        time.sleep(random.uniform(0.15, 0.40))
         sess = get_sess()
         url = f"https://www.dubaiphone.net/en/shop/{handle}"
         for attempt in range(1, 3):
             try:
-                r = sess.get(url, headers=headers, timeout=22)
+                r = sess.get(url, headers=headers, timeout=18)
                 if r.status_code == 200 and "__next_f" in (r.text or ""):
                     props = _extract_dubaiphone_rsc(r.text)
                     if isinstance(props, dict) and isinstance(props.get("product"), dict):
                         return handle, props
                 if r.status_code in (403, 429):
-                    time.sleep(3.0 * attempt)
+                    time.sleep(2.5 * attempt)
                 elif r.status_code == 404:
                     break
             except Exception:
-                time.sleep(1.0 * attempt)
+                time.sleep(0.8 * attempt)
         return handle, None
 
     updates_by_key: dict[tuple[str, str], dict[str, Any]] = {}
@@ -369,7 +377,9 @@ def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 4
 
     try:
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            for handle, props in ex.map(fetch_handle, handles):
+            futs = [ex.submit(fetch_handle, h) for h in handles]
+            for n, fut in enumerate(as_completed(futs), 1):
+                handle, props = fut.result()
                 if not props:
                     fail_handles += 1
                     continue
@@ -411,6 +421,8 @@ def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 4
                         "scrape_date": s_date,
                         "scrape_time": s_time,
                     }
+                if n % 100 == 0 or n == len(handles):
+                    log(f"[Dubai Phone] {n}/{len(handles)} handles | ok={ok_handles} | fail={fail_handles}")
     finally:
         for s in sessions:
             try:
@@ -428,7 +440,7 @@ def update_dubaiphone(csv_path: Path, limit: int | None = None, workers: int = 4
             updated_rows += 1
 
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    print(f"[Dubai Phone] Handles ok={ok_handles}/{len(handles)} (fail={fail_handles}) | Updated rows={updated_rows}")
+    log(f"[Dubai Phone] DONE | handles_ok={ok_handles}/{len(handles)} | rows_updated={updated_rows}")
     return {"handles_ok": ok_handles, "handles_fail": fail_handles, "rows_updated": updated_rows}
 
 
@@ -444,10 +456,12 @@ def _noon_api_path(link: str, sku: str) -> str:
     return f"{sku}/p/"
 
 
-def update_noon(csv_path: Path, limit: int | None = None, workers: int = 4, max_consec_blocks: int = 25) -> dict[str, int]:
+def update_noon(csv_path: Path, limit: int | None = None, workers: int = 6, max_consec_blocks: int = 25) -> dict[str, int]:
     df = pd.read_csv(csv_path, dtype={"sku": str, "parent_sku": str})
     idxs = df.index.tolist()[:limit] if limit else df.index.tolist()
+    tasks = [(i, str(df.at[i, "sku"]).strip().upper(), str(df.at[i, "link"] or "")) for i in idxs]
 
+    log(f"[Noon] Starting {len(tasks)} SKUs ({workers} workers, {SOFT_DEADLINE_MINUTES}m soft cap)...")
     headers = {
         "accept": "application/json, text/plain, */*",
         "accept-language": "en-US,en;q=0.9",
@@ -462,6 +476,7 @@ def update_noon(csv_path: Path, limit: int | None = None, workers: int = 4, max_
     sessions: list[Any] = []
     lock = threading.Lock()
     stop_event = threading.Event()
+    deadline = time.time() + (SOFT_DEADLINE_MINUTES * 60)
     consec_blocks = 0
 
     def get_sess():
@@ -472,46 +487,48 @@ def update_noon(csv_path: Path, limit: int | None = None, workers: int = 4, max_
                 sessions.append(s)
         return tl.s
 
-    def fetch_row(idx: int):
+    def fetch_row(task: tuple[int, str, str]):
+        idx, sku, link = task
         if stop_event.is_set():
-            return idx, "skipped", None
-        time.sleep(random.uniform(0.35, 0.80))
-        sku = str(df.at[idx, "sku"]).strip().upper()
-        link = str(df.at[idx, "link"] or "")
+            return idx, sku, "skipped", None
+        if time.time() >= deadline:
+            stop_event.set()
+            return idx, sku, "skipped", None
+
+        time.sleep(random.uniform(0.15, 0.45))
         api_path = _noon_api_path(link, sku)
         sess = get_sess()
 
         for url in (f"https://www.noon.com/_svc/catalog/api/v3/u/{api_path}", f"https://www.noon.com/_svc/catalog/api/v3/u/{sku}/p/"):
             for attempt in range(1, 3):
-                if stop_event.is_set():
-                    return idx, "skipped", None
+                if stop_event.is_set() or time.time() >= deadline:
+                    return idx, sku, "skipped", None
                 try:
-                    r = sess.get(url, headers=headers, timeout=15)
+                    r = sess.get(url, headers=headers, timeout=12)
                     if r.status_code == 200:
                         data = r.json()
                         prod = data.get("product") if isinstance(data, dict) else None
                         if isinstance(prod, dict):
-                            return idx, "ok", prod
+                            return idx, sku, "ok", prod
                     elif r.status_code in (403, 429):
-                        time.sleep(2.5 * attempt)
-                        return idx, "blocked", None
+                        time.sleep(1.5 * attempt)
+                        return idx, sku, "blocked", None
                     elif r.status_code == 404:
                         break
                 except Exception:
-                    time.sleep(1.0 * attempt)
-        return idx, "failed", None
+                    time.sleep(0.8 * attempt)
+        return idx, sku, "failed", None
 
     updated, failed, blocked = 0, 0, 0
     s_date, s_time = now_stamp()
 
     try:
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = [ex.submit(fetch_row, i) for i in idxs]
+            futs = [ex.submit(fetch_row, t) for t in tasks]
             for n, fut in enumerate(as_completed(futs), 1):
-                idx, status, prod = fut.result()
+                idx, sku, status, prod = fut.result()
                 if status == "ok" and isinstance(prod, dict):
                     consec_blocks = 0
-                    sku = str(df.at[idx, "sku"]).strip().upper()
                     default_code = prod.get("offer_code")
                     variants = prod.get("variants") or []
                     mv = next((v for v in variants if isinstance(v, dict) and re.sub(r"-\d+$", "", str(v.get("sku", ""))).upper() == sku), None)
@@ -567,13 +584,13 @@ def update_noon(csv_path: Path, limit: int | None = None, workers: int = 4, max_
                     blocked += 1
                     consec_blocks += 1
                     if consec_blocks >= max_consec_blocks:
-                        print(f"[Noon] Circuit breaker triggered ({consec_blocks} consecutive blocks). Saving partial updates.")
+                        log(f"[Noon] Circuit breaker triggered ({consec_blocks} consecutive blocks). Saving partial updates.")
                         stop_event.set()
                 elif status == "failed":
                     failed += 1
 
-                if n % 250 == 0 or n == len(idxs):
-                    print(f"[Noon] {n}/{len(idxs)} | updated={updated} | blocked={blocked} | failed={failed}")
+                if n % 200 == 0 or n == len(tasks):
+                    log(f"[Noon] {n}/{len(tasks)} | updated={updated} | blocked={blocked} | failed={failed}")
     finally:
         for s in sessions:
             try:
@@ -582,7 +599,7 @@ def update_noon(csv_path: Path, limit: int | None = None, workers: int = 4, max_
                 pass
 
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    print(f"[Noon] Done | updated={updated}/{len(idxs)} | blocked={blocked} | failed={failed}")
+    log(f"[Noon] DONE | updated={updated}/{len(tasks)} | blocked={blocked} | failed={failed}")
     return {"rows_updated": updated, "blocked": blocked, "failed": failed}
 
 
@@ -640,10 +657,12 @@ def _amazon_parse_aod(aod_html: str) -> list[dict[str, Any]]:
     return parsed
 
 
-def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, max_consec_blocks: int = 20) -> dict[str, int]:
+def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 6, max_consec_blocks: int = 20) -> dict[str, int]:
     df = pd.read_csv(csv_path, dtype={"asin": str, "parent_asin": str})
     idxs = df.index.tolist()[:limit] if limit else df.index.tolist()
+    tasks = [(i, str(df.at[i, "asin"]).strip().upper(), str(df.at[i, "category"] or "")) for i in idxs]
 
+    log(f"[Amazon] Starting {len(tasks)} ASINs ({workers} workers, {SOFT_DEADLINE_MINUTES}m soft cap)...")
     headers = {
         "accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "accept-language": "en-US,en;q=0.9",
@@ -654,13 +673,14 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
     sessions: list[Any] = []
     lock = threading.Lock()
     stop_event = threading.Event()
+    deadline = time.time() + (SOFT_DEADLINE_MINUTES * 60)
     consec_blocks = 0
 
     def get_sess():
         if not hasattr(tl, "s"):
             s = cffi_requests.Session(impersonate=random.choice(profiles))
             try:
-                s.get("https://www.amazon.eg/-/en/", headers=headers, timeout=15)
+                s.get("https://www.amazon.eg/-/en/", headers=headers, timeout=12)
             except Exception:
                 pass
             tl.s = s
@@ -668,28 +688,31 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
                 sessions.append(s)
         return tl.s
 
-    def fetch_row(idx: int):
+    def fetch_row(task: tuple[int, str, str]):
+        idx, asin, cat = task
         if stop_event.is_set():
             return idx, "skipped", None
-        time.sleep(random.uniform(0.7, 1.5))
-        asin = str(df.at[idx, "asin"]).strip().upper()
-        cat = str(df.at[idx, "category"] or "")
+        if time.time() >= deadline:
+            stop_event.set()
+            return idx, "skipped", None
+
+        time.sleep(random.uniform(0.30, 0.75))
         sess = get_sess()
 
         html = None
         for attempt in range(1, 3):
-            if stop_event.is_set():
+            if stop_event.is_set() or time.time() >= deadline:
                 return idx, "skipped", None
             try:
-                r = sess.get(f"https://www.amazon.eg/-/en/dp/{asin}?th=1&psc=1", headers=headers, timeout=18)
+                r = sess.get(f"https://www.amazon.eg/-/en/dp/{asin}?th=1&psc=1", headers=headers, timeout=15)
                 if r.status_code == 200 and not _amazon_is_blocked(r.text):
                     html = r.text
                     break
                 if r.status_code == 404:
                     return idx, "failed", None
-                time.sleep(2.5 * attempt)
-            except Exception:
                 time.sleep(1.5 * attempt)
+            except Exception:
+                time.sleep(1.0 * attempt)
 
         if not html:
             return idx, "blocked", None
@@ -697,7 +720,6 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
         soup = BeautifulSoup(html, "lxml")
         curr, orig, seller, avail, source = None, None, "", "", "unavailable"
 
-        # Tier 1: Direct Buy Box
         for sel in ("#corePriceDisplay_desktop_feature_div", "#apex_desktop_newAccordionRow", "#apex_desktop", "#corePrice_feature_div"):
             area = soup.select_one(sel)
             if not area:
@@ -725,7 +747,6 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
         if seller_el:
             seller = clean_text(seller_el.get_text(" ", strip=True))
 
-        # Tier 2: Conditional AOD AJAX only if Buy Box missing AND buying options exist
         if curr is None and (
             soup.select_one("#buybox-see-all-buying-choices, span[data-action='show-all-offers-display'], #aod-ingress-link")
             or "see all buying options" in html.lower()
@@ -734,7 +755,7 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
                 ar = sess.get(
                     f"https://www.amazon.eg/-/en/gp/product/ajax/ref=dp_aod_NEW_mbc?asin={asin}&pc=dp&experienceId=aodAjaxMain",
                     headers={**headers, "x-requested-with": "XMLHttpRequest"},
-                    timeout=15,
+                    timeout=12,
                 )
                 if ar.status_code == 200 and ("aod-offer" in ar.text or "aod-price" in ar.text):
                     offers = _amazon_parse_aod(ar.text)
@@ -747,7 +768,6 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
             except Exception:
                 pass
 
-        # Sanity floor check
         if curr is not None and curr < MIN_FLOOR_EGP.get(cat, 0.0):
             curr, orig, source, avail = None, None, "unavailable", "Currently unavailable"
 
@@ -783,7 +803,7 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
 
     try:
         with ThreadPoolExecutor(max_workers=workers) as ex:
-            futs = [ex.submit(fetch_row, i) for i in idxs]
+            futs = [ex.submit(fetch_row, t) for t in tasks]
             for n, fut in enumerate(as_completed(futs), 1):
                 idx, status, upd = fut.result()
                 if status == "ok" and isinstance(upd, dict):
@@ -803,13 +823,13 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
                     blocked += 1
                     consec_blocks += 1
                     if consec_blocks >= max_consec_blocks:
-                        print(f"[Amazon] Circuit breaker triggered ({consec_blocks} consecutive blocks). Saving partial updates.")
+                        log(f"[Amazon] Circuit breaker triggered ({consec_blocks} consecutive blocks). Saving partial updates.")
                         stop_event.set()
                 elif status == "failed":
                     failed += 1
 
-                if n % 150 == 0 or n == len(idxs):
-                    print(f"[Amazon] {n}/{len(idxs)} | updated={updated} | blocked={blocked} | failed={failed}")
+                if n % 100 == 0 or n == len(tasks):
+                    log(f"[Amazon] {n}/{len(tasks)} | updated={updated} | blocked={blocked} | failed={failed}")
     finally:
         for s in sessions:
             try:
@@ -818,11 +838,11 @@ def update_amazon(csv_path: Path, limit: int | None = None, workers: int = 3, ma
                 pass
 
     df.to_csv(csv_path, index=False, encoding="utf-8-sig")
-    print(f"[Amazon] Done | updated={updated}/{len(idxs)} | blocked={blocked} | failed={failed}")
+    log(f"[Amazon] DONE | updated={updated}/{len(tasks)} | blocked={blocked} | failed={failed}")
     return {"rows_updated": updated, "blocked": blocked, "failed": failed}
 
 
-# ==================== CLI ENTRYPOINT ====================
+# ==================== PARALLEL STORE ORCHESTRATOR ====================
 STORE_FILES = {
     "dream2000": ("dream2000_enriched_products.csv", update_dream2000),
     "dubaiphone": ("dubaiphone_eg_enriched_products.csv", update_dubaiphone),
@@ -832,30 +852,36 @@ STORE_FILES = {
 
 
 def run_updates(data_dir: Path, stores: list[str], limit: int | None = None) -> dict[str, dict[str, int]]:
-    results = {}
-    for st in stores:
+    def _run_one(st: str):
         fname, fn = STORE_FILES[st]
         fpath = data_dir / fname
         if not fpath.exists():
-            print(f"[SKIP] {fpath} not found.")
-            continue
+            log(f"[SKIP] {fpath} not found.")
+            return st, {"rows_updated": 0, "skipped": 1}
         t0 = time.time()
         res = fn(fpath, limit=limit)
         res["elapsed_sec"] = round(time.time() - t0, 1)
-        results[st] = res
+        return st, res
+
+    results: dict[str, dict[str, int]] = {}
+    with ThreadPoolExecutor(max_workers=max(1, len(stores))) as ex:
+        futs = [ex.submit(_run_one, st) for st in stores]
+        for fut in as_completed(futs):
+            st, res = fut.result()
+            results[st] = res
     return results
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--data-dir", type=Path, default=Path("work/raw"))
-    parser.add_argument("--stores", default="all", help="Comma-separated: dream2000,dubaiphone,noon,amazon or all")
-    parser.add_argument("--limit", type=int, default=None, help="Optional per-store cap for quick testing")
+    parser.add_argument("--stores", default="all")
+    parser.add_argument("--limit", type=int, default=None)
     args = parser.parse_args()
 
     selected = list(STORE_FILES.keys()) if args.stores.strip().lower() == "all" else [
         s.strip().lower() for s in args.stores.split(",") if s.strip().lower() in STORE_FILES
     ]
     summary = run_updates(args.data_dir, selected, limit=args.limit)
-    print("\n=== DAILY UPDATE SUMMARY ===")
-    print(json.dumps(summary, indent=2))
+    log("\n=== DAILY UPDATE SUMMARY ===")
+    log(json.dumps(summary, indent=2))
